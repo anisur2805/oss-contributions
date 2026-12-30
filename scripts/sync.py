@@ -565,8 +565,19 @@ def main() -> int:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
 
+    existing_path = DATA_DIR / "contributions.json"
+    if existing_path.exists():
+        existing = json.loads(existing_path.read_text(encoding="utf-8"))
+        strip_meta = lambda d: {k: v for k, v in d.items() if k not in ("generated_at", "updated_date")}
+        if strip_meta(existing) == strip_meta(payload) and not os.environ.get("FORCE_REWRITE"):
+            print(
+                f"No changes in {summary['total']} external public PRs across {summary['repositories']} repos "
+                f"(merged={summary['merged']}, open={summary['open']}, closed={summary['closed']})."
+            )
+            return 0
+
     json_text = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
-    (DATA_DIR / "contributions.json").write_text(json_text, encoding="utf-8")
+    existing_path.write_text(json_text, encoding="utf-8")
     (DOCS_DIR / "contributions.json").write_text(json_text, encoding="utf-8")
     write_csv(DATA_DIR / "contributions.csv", items)
     (ROOT / "README.md").write_text(render_readme(author, summary, items, featured_ids, updated), encoding="utf-8")
