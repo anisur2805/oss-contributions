@@ -107,6 +107,10 @@
     .badge.MERGED { background: var(--merged-bg); color: var(--merged); }
     .badge.OPEN { background: var(--open-bg); color: var(--open); }
     .badge.CLOSED { background: var(--closed-bg); color: var(--closed); }
+    .badge.DRAFT { background: var(--closed-bg); color: var(--closed); border: 1px dashed var(--border); }
+    .badge.APPROVED { background: var(--merged-bg); color: var(--merged); }
+    .badge.CHANGES_REQUESTED { background: rgba(207, 34, 46, 0.14); color: #cf222e; }
+    .badge.REVIEW_REQUIRED { background: var(--open-bg); color: var(--open); }
     .chip {
       display: inline-block; padding: 2px 8px; border-radius: 6px;
       background: var(--surface-alt); border: 1px solid var(--border);
@@ -156,6 +160,14 @@
       <select id="repoFilter" aria-label="Filter by repository">
         <option value="">All repositories</option>
       </select>
+      <select id="reviewFilter" aria-label="Filter by review state">
+        <option value="">All review states</option>
+        <option value="DRAFT">Draft</option>
+        <option value="APPROVED">Approved</option>
+        <option value="CHANGES_REQUESTED">Changes Requested</option>
+        <option value="REVIEW_REQUIRED">Review Required</option>
+        <option value="AWAITING_REVIEW">Awaiting Review</option>
+      </select>
     </section>
 
     <main class="list" id="list"></main>
@@ -167,7 +179,23 @@
   </div>
 
   <script>
-    const state = { data: null, tab: 'HIGHLIGHTS', q: '', repo: '' };
+    const state = { data: null, tab: 'HIGHLIGHTS', q: '', repo: '', review: '' };
+
+    function reviewKey(x) {
+      if (x.state !== 'OPEN') return '';
+      if (x.is_draft) return 'DRAFT';
+      return x.review_decision || 'AWAITING_REVIEW';
+    }
+
+    function reviewLabel(key) {
+      return {
+        DRAFT: 'Draft',
+        APPROVED: 'Approved',
+        CHANGES_REQUESTED: 'Changes Requested',
+        REVIEW_REQUIRED: 'Review Required',
+        AWAITING_REVIEW: 'Awaiting Review',
+      }[key] || '';
+    }
 
     function esc(s) {
       return String(s ?? '').replace(/[&<>"']/g, c => ({
@@ -189,7 +217,7 @@
     }
 
     function renderList() {
-      const { data, tab, q, repo } = state;
+      const { data, tab, q, repo, review } = state;
       if (!data) return;
       const needle = q.trim().toLowerCase();
       let items = data.contributions;
@@ -200,9 +228,10 @@
         items = items.filter(x => x.state === tab);
       }
       if (repo) items = items.filter(x => x.repo === repo);
+      if (review) items = items.filter(x => reviewKey(x) === review);
       if (needle) {
         items = items.filter(x =>
-          [x.repo, x.title, x.category, x.approach, x.outcome, x.outcome_note, '#' + x.number]
+          [x.repo, x.title, x.category, x.approach, x.outcome, x.outcome_note, reviewLabel(reviewKey(x)), '#' + x.number]
             .join(' ').toLowerCase().includes(needle)
         );
       }
@@ -214,7 +243,13 @@
       }
 
       listEl.innerHTML = items.map(x => {
-        const statusLabel = x.state === 'MERGED' ? 'Merged' : (x.state === 'OPEN' ? 'Open' : (x.outcome || 'Closed'));
+        const rk = reviewKey(x);
+        const rLabel = reviewLabel(rk);
+        const statusLabel = x.state === 'MERGED' ? 'Merged' : (x.state === 'OPEN' ? (x.is_draft ? 'Draft' : 'Open') : (x.outcome || 'Closed'));
+        const badgeClass = x.state === 'OPEN' && x.is_draft ? 'DRAFT' : x.state;
+        const reviewBadge = (x.state === 'OPEN' && !x.is_draft && rLabel)
+          ? `<span class="badge ${esc(rk === 'AWAITING_REVIEW' ? 'CLOSED' : rk)}">${esc(rLabel)}</span>`
+          : '';
         const dateStr = x.merged_at || x.closed_at || x.created_at;
         const issueHtml = x.issues && x.issues.length
           ? `<span class="issues">Issue: ${x.issues.map(i => `<a href="${esc(i.url)}" target="_blank" rel="noopener">#${esc(i.number)}</a>`).join(', ')}</span>`
@@ -228,7 +263,10 @@
               <h2 class="card-title">
                 <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>
               </h2>
-              <span class="badge ${esc(x.state)}">${esc(statusLabel)}</span>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">
+                <span class="badge ${esc(badgeClass)}">${esc(statusLabel)}</span>
+                ${reviewBadge}
+              </div>
             </div>
             <div class="meta">
               <a class="chip" href="https://github.com/${esc(x.repo)}" target="_blank" rel="noopener" style="text-decoration:none">${esc(x.repo)}#${esc(x.number)}</a>
@@ -281,6 +319,10 @@
         });
         sel.addEventListener('change', e => {
           state.repo = e.target.value;
+          renderList();
+        });
+        document.getElementById('reviewFilter').addEventListener('change', e => {
+          state.review = e.target.value;
           renderList();
         });
 

@@ -38,31 +38,31 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 - **Impact:** Shipped requested mini-cart UX improvement in bootScore.
 
 ### [Yoast/wordpress-seo#23935](https://github.com/Yoast/wordpress-seo/pull/23935) — fix: hide restricted meta from autosave REST responses
-🟡 Open · Security · `+7/-1` · 2026-12-11 · Issue: [#23930](https://github.com/Yoast/wordpress-seo/issues/23930)
+🟡 Open · Awaiting Review · Security · `+7/-1` · 2026-12-11 · Issue: [#23930](https://github.com/Yoast/wordpress-seo/issues/23930)
 
 - **Approach:** `hide_meta_from_unauthorized_rest_response()` only hooked `rest_prepare_{post_type}`, missing `rest_prepare_autosave`. Authors without `wpseo_edit_advanced_metadata` received restricted fields in autosave payloads, causing subsequent saves to fail with `403 rest_cannot_update`.
 - **Impact:** Prevents leaking restricted SEO meta in REST autosave responses and stops spurious 403 save errors.
 
 ### [woocommerce/woocommerce#72756](https://github.com/woocommerce/woocommerce/pull/72756) — Bound FilterData product IDs object cache and hit empty results
-🟡 Open · Performance · `+807/-13` · 2026-12-29 · Issue: [#72697](https://github.com/woocommerce/woocommerce/issues/72697)
+🟡 Open · Awaiting Review · Performance · `+807/-13` · 2026-12-29 · Issue: [#72697](https://github.com/woocommerce/woocommerce/issues/72697)
 
 - **Approach:** Changed `FilterData::get_cached_product_ids()` to check `false !== $cache` so empty-string results hit the object cache, added `DAY_IN_SECONDS` TTLs, and capped cache entries via `woocommerce_product_filter_cache_max_entries` with unit tests.
 - **Impact:** Eliminates repeated empty-result DB queries and prevents unbounded object cache growth.
 
 ### [johnbillion/query-monitor#1216](https://github.com/johnbillion/query-monitor/pull/1216) — Don't suppress doing_it_wrong errors on REST, JSON and AJAX requests
-🟡 Open · Bug Fix · `+28/-1` · 2026-12-09 · Issue: [#1079](https://github.com/johnbillion/query-monitor/issues/1079)
+🟡 Open · Awaiting Review · Bug Fix · `+28/-1` · 2026-12-09 · Issue: [#1079](https://github.com/johnbillion/query-monitor/issues/1079)
 
 - **Approach:** `QM_Collector_Doing_It_Wrong::maybe_prevent_error()` suppressed `*_trigger_error` hooks for users with `view_query_monitor` even on REST, JSON, and AJAX requests where QM cannot render. Scoped suppression to HTML requests where QM displays output.
 - **Impact:** Stops silently swallowing `doing_it_wrong` warnings in API/AJAX debug logs.
 
 ### [Automattic/jetpack#56645](https://github.com/Automattic/jetpack/pull/56645) — Code Block: Prevent shortcodes in code examples from running
-🟡 Open · Bug Fix · `+26/-1` · 2026-12-29 · Issue: [#56636](https://github.com/Automattic/jetpack/issues/56636)
+🟡 Open · Awaiting Review · Bug Fix · `+26/-1` · 2026-12-29 · Issue: [#56636](https://github.com/Automattic/jetpack/issues/56636)
 
 - **Approach:** Encoded `[` as `&#091;` in rendered Code block content after normalization (matching Core saved HTML) and in the copy button's `data-copy-text` attribute, plus added a regression test and changelog entry.
 - **Impact:** Prevents shortcodes inside code examples from executing on published pages.
 
 ### [johngodley/redirection#4323](https://github.com/johngodley/redirection/pull/4323) — Fix .htaccess rules for error actions without a target
-🟡 Open · Bug Fix · `+72/-1` · 2026-12-10 · Issue: [#4322](https://github.com/johngodley/redirection/issues/4322)
+🟡 Open · Awaiting Review · Bug Fix · `+72/-1` · 2026-12-10 · Issue: [#4322](https://github.com/johngodley/redirection/issues/4322)
 
 - **Approach:** `HtaccessRuleBuilder::add_url()` skipped any rule with an empty `$target_url`, dropping error actions like `410 Gone` / `403` even though `HtaccessTargetBuilder` already supported them. Allowed error actions through while keeping the target requirement for redirects, with unit tests.
 - **Impact:** Restores Apache `.htaccess` generation for error actions without a redirect target.
@@ -109,7 +109,14 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 
 Currently **72** open PRs across major WordPress & WooCommerce ecosystem repositories (including `WordPress/gutenberg`, `woocommerce/woocommerce`, `elementor/elementor`, `Automattic/jetpack`, `Yoast/wordpress-seo`, `johnbillion/query-monitor`, `johngodley/redirection`, `Automattic/wp-super-cache`, and more).
 
-→ Browse the full list with linked issues, diffs, and approaches in **[`CONTRIBUTIONS.md`](CONTRIBUTIONS.md#open--pending-review)** or the **[interactive dashboard](https://anisur2805.github.io/oss-contributions/)**.
+| Review / Draft State | Count |
+| --- | ---: |
+| Awaiting Review | 36 |
+| Review Required | 34 |
+| Changes Requested | 1 |
+| Approved | 1 |
+
+→ Browse the full list with linked issues, diffs, review state, and approaches in **[`CONTRIBUTIONS.md`](CONTRIBUTIONS.md#open--pending-review)** or the **[interactive dashboard](https://anisur2805.github.io/oss-contributions/)**.
 
 ## Closed / Not Merged (18)
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:45:39+00:00",
+  "generated_at": "2026-12-30T13:00:53+00:00",
   "updated_date": "2026-12-30",
   "author": {
     "github": "anisur2805",
@@ -302,6 +302,12 @@
       "Accessibility": 1,
       "Feature": 1
     },
+    "open_review_states": {
+      "Awaiting Review": 36,
+      "Review Required": 34,
+      "Changes Requested": 1,
+      "Approved": 1
+    },
     "closed_outcomes": {
       "Superseded": 8,
       "Intentional / Won't Fix": 2,
@@ -352,7 +358,7 @@
         }
       ],
       "category": "Enhancement",
-      "approach": "Add a hidden _wpcf7_url field to normal form renders with the current page URL (omitted for REST and AJAX renders). For REST submissions, prefer the validated _wpcf7_url value over HTTP_REFERER when building [_url]...",
+      "approach": "Add a hidden _wpcf7_url field to normal form renders with the current page URL (omitted for REST and AJAX renders).",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -420,7 +426,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "Normalized the \"Exclude User Roles\" setting to a zero-indexed list of role slugs and used it for both the author query and the author sitemap index query. The sitemap.exclude_roles CMB2 multicheck setting is stored...",
+      "approach": "Normalized the \"Exclude User Roles\" setting to a zero-indexed list of role slugs and used it for both the author query and the author sitemap index query.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -454,7 +460,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "Redirection::get_home_domain() now takes the host from home_url(), keeps any port, and strips the leading www. instead of using $_SERVER['HTTP_HOST']. Url::get_host() takes no URL argument and returns the current...",
+      "approach": "Redirection::get_home_domain() now takes the host from home_url(), keeps any port, and strips the leading www. instead of using $_SERVER['HTTP_HOST'].",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -488,7 +494,7 @@
         }
       ],
       "category": "Performance",
-      "approach": "Removed the unconditional wp_cache_flush() call from Permalink_Watcher::add_rewrite_rules(). add_rewrite_rules() runs on the rewrite_rules_array filter. The unconditional wp_cache_flush() emptied the full persistent...",
+      "approach": "Removed the unconditional wp_cache_flush() call from Permalink_Watcher::add_rewrite_rules(). add_rewrite_rules() runs on the rewrite_rules_array filter.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -550,7 +556,7 @@
       "labels": [],
       "issues": [],
       "category": "Enhancement",
-      "approach": "Follow-up to #1155 (review suggestion in https://github.com/litespeedtech/lscache_wp/pull/1155#issuecomment-8185011715). Register an early template_redirect callback for valid lsesi=nonce ESI requests. Load the nonce...",
+      "approach": "Register an early template_redirect callback for valid lsesi=nonce ESI requests. Load the nonce block via load_esi_block() and exit before other template_redirect callbacks can print a full page on the home page or send…",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -584,7 +590,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "DB::copy_elementor_meta() now unslashes/unserializes every copied meta value and then slashes it before update_metadata(). The previous code special-cased _elementor_data, so only that meta value was slashed before...",
+      "approach": "DB::copy_elementor_meta() now unslashes/unserializes every copied meta value and then slashes it before update_metadata().",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -618,7 +624,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "Removed the string return type from TemplateLibrary\\Manager::template_screenshot_failed(). The method forwards the cloud source's mark_preview_as_failed() response. That response can be empty or an array, so the ...",
+      "approach": "Removed the string return type from TemplateLibrary\\Manager::template_screenshot_failed(). The method forwards the cloud source's mark_preview_as_failed() response.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -652,7 +658,7 @@
         }
       ],
       "category": "Performance",
-      "approach": "Elementor element caching is now skipped for feed requests. When an RSS feed request is the first request to render a post after its element cache expires, should_store_cache_elements() returns true. The...",
+      "approach": "Elementor element caching is now skipped for feed requests. When an RSS feed request is the first request to render a post after its element cache expires, should_store_cache_elements() returns true.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -720,7 +726,7 @@
         }
       ],
       "category": "Accessibility",
-      "approach": "The cookie banner focus trap no longer cancels Tab when the banner has no visible focusable elements. Content blockers and browser cookie-notice blocking can hide the cookie banner with CSS such as display: none. The...",
+      "approach": "The cookie banner focus trap no longer cancels Tab when the banner has no visible focusable elements. Content blockers and browser cookie-notice blocking can hide the cookie banner with CSS such as display: none.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -754,7 +760,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "Cookie cleanup data loading now checks the HTTP status, handles malformed JSON and invalid cached data safely, and tolerates sessionStorage failures. When /wp-json/complianz/v1/cookie_data returned an HTTP error with...",
+      "approach": "Cookie cleanup data loading now checks the HTTP status, handles malformed JSON and invalid cached data safely, and tolerates sessionStorage failures.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -822,7 +828,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "The cmplz_wsc_checks_retrieve_results cron event is now always scheduled with the required $retry argument. cmplz_wsc_scanner::wsc_checks_retrieve( int $retry ) requires one argument, but the max-retries branch...",
+      "approach": "The cmplz_wsc_checks_retrieve_results cron event is now always scheduled with the required $retry argument.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -975,7 +981,7 @@
         }
       ],
       "category": "Performance",
-      "approach": "guide/intents.md: Add page caching must-haves and a “page cache” search term, and point to Tools → Site Health for detection. guide/core/architecture.md: Note that WP-Cron runs when WordPress builds a page, so mostly...",
+      "approach": "guide/intents.md: Add page caching must-haves and a “page cache” search term, and point to Tools → Site Health for detection.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1009,7 +1015,7 @@
         }
       ],
       "category": "Enhancement",
-      "approach": "guide/intents.md: Remove the 404 log from the redirects answer and mention the old sitemap, server logs, Search Console and 404 logs as ways to find old URLs. guide/sites/software-product.md: Move the 404 log from...",
+      "approach": "guide/intents.md: Remove the 404 log from the redirects answer and mention the old sitemap, server logs, Search Console and 404 logs as ways to find old URLs.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1043,7 +1049,7 @@
         }
       ],
       "category": "Enhancement",
-      "approach": "Update the Playground CLI Node.js requirement from 20.18+ to 24.18+ in guide/skill.md, guide/core/testing.md, and guide/sites/index.md, plus MAINTAINING.md and README.md. Bump updated on the three guide files and...",
+      "approach": "Update the Playground CLI Node.js requirement from 20.18+ to 24.18+ in guide/skill.md, guide/core/testing.md, and guide/sites/index.md, plus MAINTAINING.md and README.md.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1080,7 +1086,7 @@
         }
       ],
       "category": "Performance",
-      "approach": "Replace deprecated unload listeners in @woocommerce/customer-effort-score (customer-effort-score-exit-page.ts) with pagehide and pageshow so admin screens do not block back/forward cache (bfcache). Extract...",
+      "approach": "Replace deprecated unload listeners in @woocommerce/customer-effort-score (customer-effort-score-exit-page.ts) with pagehide and pageshow so admin screens do not block back/forward cache (bfcache).",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1151,7 +1157,7 @@
         }
       ],
       "category": "Performance",
-      "approach": "Position the cloudflare-turnstile inline wpcf7submit reset script 'before' the external script so WordPress preserves strategy => 'async' instead of dropping it on an inline 'after' script. Guard turnstile.reset()...",
+      "approach": "Position the cloudflare-turnstile inline wpcf7submit reset script 'before' the external script so WordPress preserves strategy => 'async' instead of dropping it on an inline 'after' script.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1185,7 +1191,7 @@
         }
       ],
       "category": "Feature / Enhancement",
-      "approach": "Resolve submenu visibility (openSubmenusOnClick with fallback to submenuVisibility) in Navigation\\Block::render_custom_attributes() so submenuVisibility: 'click' does not seek onto child <a> links or leave...",
+      "approach": "Resolve submenu visibility (openSubmenusOnClick with fallback to submenuVisibility) in Navigation\\Block::render_custom_attributes() so submenuVisibility: 'click' does not seek onto child <a> links or leave placeholder…",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1219,7 +1225,7 @@
         }
       ],
       "category": "Enhancement",
-      "approach": "Treat as_async_request_queue_runner in Polylang::is_ajax_on_front() as non-frontend AJAX (matching upload-attachment and customize_save, with strict in_array comparison). Return $mofile unchanged in...",
+      "approach": "Treat as_async_request_queue_runner in Polylang::is_ajax_on_front() as non-frontend AJAX (matching upload-attachment and customize_save, with strict in_array comparison).",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1253,7 +1259,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "Skip overwriting $_SERVER['REQUEST_URI'] (and $_SERVER['SCRIPT_URI']) from $_SERVER['ESI_REFERER'] in ESI::_register_esi_actions() when $_GET[self::QS_ACTION] is 'nonce'. Context-free nonce ESI blocks already return...",
+      "approach": "Skip overwriting $_SERVER['REQUEST_URI'] (and $_SERVER['SCRIPT_URI']) from $_SERVER['ESI_REFERER'] in ESI::_register_esi_actions() when $_GET[self::QS_ACTION] is 'nonce'.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1287,7 +1293,7 @@
         }
       ],
       "category": "Feature / Enhancement",
-      "approach": "Skip event.stopPropagation() inside cmplz_add_twitter_js() when the click originates from Complianz consent accept controls (.cmplz-accept-service, .cmplz-accept-category, .cmplz-accept-marketing, .cmplz-accept).",
+      "approach": "Skip event.stopPropagation() inside cmplz_add_twitter_js() when the click originates from Complianz consent accept controls (.cmplz-accept-service,.cmplz-accept-category,.cmplz-accept-marketing,.cmplz-accept).",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1355,7 +1361,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "Make WP_Filesystem_Adapter::$fs nullable (?WP_Filesystem_Base = null) and validate (bool) WP_Filesystem(), instanceof WP_Filesystem_Base, and WP_Filesystem_Base::$errors before storing $this->fs. Return false cleanly...",
+      "approach": "Make WP_Filesystem_Adapter::$fs nullable (?WP_Filesystem_Base = null) and validate (bool) WP_Filesystem(), instanceof WP_Filesystem_Base, and WP_Filesystem_Base::$errors before storing $this->fs.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1389,7 +1395,7 @@
         }
       ],
       "category": "Enhancement",
-      "approach": "Move self::sort_active_snippets( $active_snippets, $db ); out of the if ( is_multisite() ) branch in Snippet_Files::get_active_snippets_from_flat_files() so single-site flat-file snippets also sort by priority (with...",
+      "approach": "Move self::sort_active_snippets( $active_snippets, $db ); out of the if ( is_multisite() ) branch in Snippet_Files::get_active_snippets_from_flat_files() so single-site flat-file snippets also sort by priority (with id…",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1423,7 +1429,7 @@
         }
       ],
       "category": "Security",
-      "approach": "Run self::sanitizeStrings( $data ) at the end of Post::sanitizeTruseo() and Post::sanitizeAdditionalKeywords(), matching sanitizeKeyphrases() and sanitizePageAnalysis(). Strips HTML/script payloads inside string...",
+      "approach": "Run self::sanitizeStrings( $data ) at the end of Post::sanitizeTruseo() and Post::sanitizeAdditionalKeywords(), matching sanitizeKeyphrases() and sanitizePageAnalysis().",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1491,7 +1497,7 @@
         }
       ],
       "category": "Enhancement",
-      "approach": "Settings that contain a backslash (date formats like j F Y \\a\\t H:i, regular expressions, namespaced callbacks) were damaged when a field group or field was duplicated or imported, when an internal post type was...",
+      "approach": "Settings that contain a backslash (date formats like j F Y \\a\\t H:i, regular expressions, namespaced callbacks) were damaged when a field group or field was duplicated or imported, when an internal post type was…",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1525,7 +1531,7 @@
         }
       ],
       "category": "Enhancement",
-      "approach": "guide/sites/recipes.md: Recipe schema makes the site eligible for rich search results. It does not guarantee them, and Google says its AI features do not require structured data. guide/sites/reference.md: Remove FAQ...",
+      "approach": "guide/sites/recipes.md: Recipe schema makes the site eligible for rich search results. It does not guarantee them, and Google says its AI features do not require structured data.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1559,7 +1565,7 @@
         }
       ],
       "category": "Feature / Enhancement",
-      "approach": "Adds a \"Handle privacy requests\" entry under Site essentials in guide/intents.md. It names the core privacy policy page and the export and erase tools, asks the agent to check that plugins add their data to them, and...",
+      "approach": "Adds a \"Handle privacy requests\" entry under Site essentials in guide/intents.md. It names the core privacy policy page and the export and erase tools, asks the agent to check that plugins add their data to them, and…",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1729,7 +1735,7 @@
         }
       ],
       "category": "Performance",
-      "approach": "Add a Remove button for each entry in Directly Cached Files. Remove the selected entry from $cached_direct_pages and rewrite the config, even when ABSPATH is read-only. Reuse the existing expired-file cleanup path...",
+      "approach": "Add a Remove button for each entry in Directly Cached Files. Remove the selected entry from $cached_direct_pages and rewrite the config, even when ABSPATH is read-only.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1876,7 +1882,7 @@
         }
       ],
       "category": "Enhancement",
-      "approach": "openstation_games_rest_list_challenges() reused openstation_games_get_challenges_for_user( $user_id, 0, 100 ), which is the Heartbeat delta query that fetches the 100 oldest changes and reverses them in PHP. Once a...",
+      "approach": "openstation_games_rest_list_challenges() reused openstation_games_get_challenges_for_user( $user_id, 0, 100 ), which is the Heartbeat delta query that fetches the 100 oldest changes and reverses them in PHP.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1910,7 +1916,7 @@
         }
       ],
       "category": "Enhancement",
-      "approach": "openstation_default_os_settings() hard-coded 'wallpaper' => 'galaxy', bypassing openstation_get_default_wallpaper(). Filters hooked to openstation_default_wallpaper were therefore ignored for newly seeded or...",
+      "approach": "openstation_default_os_settings() hard-coded 'wallpaper' => 'galaxy', bypassing openstation_get_default_wallpaper().",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1946,7 +1952,7 @@
         }
       ],
       "category": "Enhancement",
-      "approach": "DimensionsPanel called setStyle() and setSettings() separately, both from the same user config. The second update overwrote the first, so a style change was lost when the layout also changed, and Reset all left...",
+      "approach": "DimensionsPanel called setStyle() and setSettings() separately, both from the same user config.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -2020,7 +2026,7 @@
         }
       ],
       "category": "Docs",
-      "approach": "Adds a Registering custom entities section to the @wordpress/core-data README. It documents how to register an entity for a custom REST API endpoint with the addEntities action: the entity configuration, when to...",
+      "approach": "Adds a Registering custom entities section to the @wordpress/core-data README. It documents how to register an entity for a custom REST API endpoint with the addEntities action: the entity configuration, when to…",
       "impact": null,
       "outcome": "Superseded",
       "outcome_note": "After maintainer retargeted to #59325, discovered an earlier open PR (#68802) modifying the same section of `packages/core-data/README.md`. Closed voluntarily to avoid duplicate work.",
@@ -2054,7 +2060,7 @@
         }
       ],
       "category": "Enhancement",
-      "approach": "In CBT_Theme_Utils::clone_theme_to_folder(), the directory branch called wp_mkdir_p() and then fell through to file_get_contents() / file_put_contents(), which raised file_put_contents(.../parts): Is a directory for...",
+      "approach": "In CBT_Theme_Utils::clone_theme_to_folder(), the directory branch called wp_mkdir_p() and then fell through to file_get_contents() / file_put_contents(), which raised file_put_contents(.../parts): Is a directory for…",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -2088,7 +2094,7 @@
         }
       ],
       "category": "Security",
-      "approach": "When creating or updating a payment intent fails, the WC_Stripe_Exception message was print_r( $payment_intent, true ). The raw Stripe object can include the customer's billing details and ends up in the log even...",
+      "approach": "When creating or updating a payment intent fails, the WC_Stripe_Exception message was print_r( $payment_intent, true ).",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -2156,7 +2162,7 @@
         }
       ],
       "category": "Security",
-      "approach": "pre_term_description receives slashed data, but wp_kses_post() expects unslashed data. On WordPress 7.2 the HTML API based wp_kses() reads href=\\\"/page/\\\" as an unquoted value, so saving a term description removed...",
+      "approach": "pre_term_description receives slashed data, but wp_kses_post() expects unslashed data. On WordPress 7.2 the HTML API based wp_kses() reads href=\\\"/page/\\\" as an unquoted value, so saving a term description removed style…",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -2190,7 +2196,7 @@
         }
       ],
       "category": "Enhancement",
-      "approach": "STRAIGHT_JOIN joins and most SELECT modifiers were passed through to SQLite unchanged. Joins and modifier queries failed with a syntax error, and SELECT HIGH_PRIORITY id FROM q could return the wrong column when the...",
+      "approach": "STRAIGHT_JOIN joins and most SELECT modifiers were passed through to SQLite unchanged. Joins and modifier queries failed with a syntax error, and SELECT HIGH_PRIORITY id FROM q could return the wrong column when the…",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -2258,7 +2264,7 @@
         }
       ],
       "category": "Enhancement",
-      "approach": "MySQL accepts && as a synonym for AND and || as a synonym for OR (unless the PIPES_AS_CONCAT SQL mode is active). The driver passed both tokens to SQLite unchanged. && failed with near \"&\": syntax error, and || was...",
+      "approach": "MySQL accepts && as a synonym for AND and || as a synonym for OR (unless the PIPES_AS_CONCAT SQL mode is active). The driver passed both tokens to SQLite unchanged.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -2292,7 +2298,7 @@
         }
       ],
       "category": "Enhancement",
-      "approach": "Excludes E_DEPRECATED from error_reporting() while PHP_CodeSniffer runs and throws an exception when PHPCS output is not a valid JSON report. Also fixes the Minified Files check requesting an invalid --sniffs filter...",
+      "approach": "Excludes E_DEPRECATED from error_reporting() while PHP_CodeSniffer runs and throws an exception when PHPCS output is not a valid JSON report.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -2326,7 +2332,7 @@
         }
       ],
       "category": "Enhancement",
-      "approach": "The service worker no longer intercepts ordinary wp-admin navigations such as admin-post.php, and no longer replaces a failed online navigation with the offline page. Asset requests that fail at the network layer are...",
+      "approach": "The service worker no longer intercepts ordinary wp-admin navigations such as admin-post.php, and no longer replaces a failed online navigation with the offline page.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -2360,7 +2366,7 @@
         }
       ],
       "category": "Enhancement",
-      "approach": "A failed desktop theme update now leaves the installed theme, its assets and its library entry in place. Before, a failure after validation (for example, a failed asset move or stylesheet write) deleted the theme...",
+      "approach": "A failed desktop theme update now leaves the installed theme, its assets and its library entry in place.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -2396,7 +2402,7 @@
         }
       ],
       "category": "Enhancement",
-      "approach": "Archive feeds served by Markdown Feeds now name the archive in the H1 heading, for example Category: News — Example Site, Author: Jane Doe — Example Site or Archives: Books — Example Site. The main feed keeps the...",
+      "approach": "Archive feeds served by Markdown Feeds now name the archive in the H1 heading, for example Category: News — Example Site, Author: Jane Doe — Example Site or Archives: Books — Example Site.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -2430,7 +2436,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "Fixes the text-align: left|right case from #38715: the physical keywords now map to the logical start/end values the style schema accepts. text-align only accepted the logical start/end keywords, so left and right...",
+      "approach": "Fixes the text-align: left|right case from #38715: the physical keywords now map to the logical start/end values the style schema accepts.",
       "impact": null,
       "outcome": "Closed Without Merge",
       "outcome_note": "Closed without a maintainer review comment (CSS Converter `text-align` logical mapping).",
@@ -2458,7 +2464,7 @@
       "labels": [],
       "issues": [],
       "category": "Bug Fix",
-      "approach": "Fixes a bug where the V4 CSS converter sent linear-gradient(to right, ...) and the other to <side> keywords to Custom CSS instead of the background gradient overlay prop.",
+      "approach": "Fixes a bug where the V4 CSS converter sent linear-gradient(to right,...) and the other to <side> keywords to Custom CSS instead of the background gradient overlay prop.",
       "impact": null,
       "outcome": "Superseded",
       "outcome_note": "Closed in favor of #38828, which included the same linear-gradient direction keyword mapping.",
@@ -2486,7 +2492,7 @@
       "labels": [],
       "issues": [],
       "category": "Bug Fix",
-      "approach": "Fixes a bug where the V4 CSS converter sent fit-content, min-content, max-content and none to Custom CSS although the size prop can hold them. Size_Value_Parser only accepted auto, number-plus-unit values and the...",
+      "approach": "Fixes a bug where the V4 CSS converter sent fit-content, min-content, max-content and none to Custom CSS although the size prop can hold them.",
       "impact": null,
       "outcome": "Superseded",
       "outcome_note": "Closed in favor of #38828, which consolidated sizing keywords alongside related CSS converter fixes.",
@@ -2520,7 +2526,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "Fixes the Undefined array key \"@type\" PHP warning logged on every request for a post whose custom schema is saved as a JSON array of entities. Closes #364. A custom schema can be a list of entities:",
+      "approach": "Fixes the Undefined array key \"@type\" PHP warning logged on every request for a post whose custom schema is saved as a JSON array of entities. Frontend::add_schema() filters WooCommerce/EDD products by @type.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -2554,7 +2560,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "Fixes a bug where a font-family stack was quoted as a single family, so neither the requested font nor its fallbacks applied. Font_Family_Transformer wrapped any value containing whitespace in quotes. A stack such as...",
+      "approach": "Fixes a bug where a font-family stack was quoted as a single family, so neither the requested font nor its fallbacks applied. Font_Family_Transformer wrapped any value containing whitespace in quotes.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -2588,7 +2594,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "Fixes the flex shorthand conversion for none, initial, and the two-number forms. Flex_Property_Converter mapped flex: none to grow 0, shrink 1, basis auto. The spec defines none as 0 0 auto, so an element that should...",
+      "approach": "Fixes the flex shorthand conversion for none, initial, and the two-number forms. flex: initial was declined even though it means 0 1 auto.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -2656,7 +2662,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "Fixes a bug where migrating a URL dropped the encoding of query values, so %26, %2B and %23 turned into &, + and #. Url::migrate() decodes the query with parse_str() and hands the values to add_query_arg()....",
+      "approach": "Fixes a bug where migrating a URL dropped the encoding of query values, so %26, %2B and %23 turned into &, + and #. Url::migrate() decodes the query with parse_str() and hands the values to add_query_arg().",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -2690,7 +2696,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "Fixes a bug where a Counter with an ending number of 0 rendered no number in its Markdown output. Widget_Counter::render_markdown() used empty() on the combined value and the default array_filter() on the parts. Both...",
+      "approach": "Fixes a bug where a Counter with an ending number of 0 rendered no number in its Markdown output. Widget_Counter::render_markdown() used empty() on the combined value and the default array_filter() on the parts.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -2760,7 +2766,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "React 19's react-dom client is no longer reported as inlined_react_dom. React 19's renderer still declares the React 18 element symbol (\"react.element\") so it can recognize elements created by an older React and fail...",
+      "approach": "React 19's react-dom client is no longer reported as inlined_react_dom. React 19's renderer still declares the React 18 element symbol (\"react.element\") so it can recognize elements created by an older React and fail…",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -2797,7 +2803,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "Typing a pair of backticks inside a Code block now leaves them as text instead of wrapping the content in an inline <code> element. Closes #28926. The Code block's RichText did not pass allowedFormats, so every...",
+      "approach": "Typing a pair of backticks inside a Code block now leaves them as text instead of wrapping the content in an inline <code> element.",
       "impact": null,
       "outcome": "Superseded",
       "outcome_note": "Opened minutes before #88483, which fixed input rules directly at the source while preserving other inline formats. Closed in favor of #88483.",
@@ -2834,7 +2840,7 @@
         }
       ],
       "category": "Feature / Enhancement",
-      "approach": "Allows calc(), min(), max() and clamp() in block gap values. Closes #88467. gutenberg_sanitize_block_gap_value() rejected any value containing (, except a bare var(--x). A Group with \"blockGap\":\"clamp(1rem, 4vw...",
+      "approach": "Allows calc(), min(), max() and clamp() in block gap values. gutenberg_sanitize_block_gap_value() rejected any value containing (, except a bare var(--x).",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -2902,7 +2908,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "Migrations::init_migrations_on_request() is hooked to admin_init and returns early when wp_doing_cron() is true. admin_init never fires on a WP-Cron request, so that check can only produce false negatives: on sites...",
+      "approach": "Migrations::init_migrations_on_request() is hooked to admin_init and returns early when wp_doing_cron() is true.",
       "impact": null,
       "outcome": "Fixed Upstream",
       "outcome_note": "Maintainer confirmed the same migration fix landed in their private repo and shipped in WP Mail SMTP 4.11.0.",
@@ -2939,7 +2945,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "I have followed the WooCommerce Contributing Guidelines and the WordPress Coding Standards. I have checked to ensure there aren't other open Pull Requests for the same update/change. I have reviewed my code for...",
+      "approach": "OrdersTableDataStore::update_meta() updates the HPOS row by meta ID, then backfills the posts table with update_post_meta( $order_id, $meta->key, $meta->value ).",
       "impact": null,
       "outcome": "Superseded",
       "outcome_note": "Maintainer closed in favor of an earlier PR (#71887) solving the same HPOS multi-value order meta sync bug.",
@@ -3010,7 +3016,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "Calendar and RangeCalendar no longer crash when the timeZone prop is a value that the environment's Intl implementation doesn't accept (for example, a UTC offset in browsers older than Chrome 120, Firefox 121 and...",
+      "approach": "Calendar and RangeCalendar no longer crash when the timeZone prop is a value that the environment's Intl implementation doesn't accept (for example, a UTC offset in browsers older than Chrome 120, Firefox 121 and Safari…",
       "impact": null,
       "outcome": "Superseded",
       "outcome_note": "Closed voluntarily in favor of #88310, which handled UTC offset days and `TZDate` string inputs more completely.",
@@ -3084,7 +3090,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "I have followed the WooCommerce Contributing Guidelines and the WordPress Coding Standards. I have checked to ensure there aren't other open Pull Requests for the same update/change. I have reviewed my code for...",
+      "approach": "Centres the Checkout shipping and payment radio inputs on the first line of their labels.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -3121,7 +3127,7 @@
         }
       ],
       "category": "Docs",
-      "approach": "Splits the Interactivity API \"Directives and Store\" reference page (~1,600 lines) into five pages under docs/reference-guides/interactivity-api/, each dedicated to one topic:",
+      "approach": "Splits the Interactivity API \"Directives and Store\" reference page (~1,600 lines) into five pages under docs/reference-guides/interactivity-api/, each dedicated to one topic.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -3151,7 +3157,7 @@
       ],
       "issues": [],
       "category": "Docs",
-      "approach": "Updates the data-basics tutorial (1-data-basics-setup.md, 2-building-a-list-of-pages.md) and the custom block editor guide (platform/custom-block-editor.md) to import createRoot from @wordpress/element instead of...",
+      "approach": "Updates the data-basics tutorial (1-data-basics-setup.md, 2-building-a-list-of-pages.md) and the custom block editor guide (platform/custom-block-editor.md) to import createRoot from @wordpress/element instead of…",
       "impact": null,
       "outcome": "Intentional / Won't Fix",
       "outcome_note": "Maintainer confirmed the existing guide import was intentional (ref #54908) and closed as not applicable.",
@@ -3187,7 +3193,7 @@
         }
       ],
       "category": "Docs",
-      "approach": "Adds docs/how-to-guides/moving-away-from-metaboxes.md, a how-to guide for migrating legacy meta boxes to the block editor. It presents a decision table for choosing an approach (Block Bindings, plugin sidebar, block...",
+      "approach": "Adds docs/how-to-guides/moving-away-from-metaboxes.md, a how-to guide for migrating legacy meta boxes to the block editor.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -3221,7 +3227,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "1. Order::is_receipt_hash_valid() now also accepts the legacy md5( order_id . payment_key . email ) form, as a fallback when the signed Tokenizer check fails. Since 3.7.1 switched receipt links to the signed hash...",
+      "approach": "Order::is_receipt_hash_valid() now also accepts the legacy md5( order_id. payment_key. email ) form, as a fallback when the signed Tokenizer check fails.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -3249,7 +3255,7 @@
       "labels": [],
       "issues": [],
       "category": "Bug Fix",
-      "approach": "Trac ticket: https://core.trac.wordpress.org/ticket/31790 sanitize_title_with_dashes() only converted non-breaking spaces (%c2%a0, &nbsp;, &#160;) to hyphens in the save context. In the default display context:",
+      "approach": "Move the non-breaking space replacement above the context branch so it runs in all contexts, before the blanket entity removal. &ndash;, &mdash;, and the non-breaking hyphen remain save-only (unchanged).",
       "impact": null,
       "outcome": "Closed Without Merge",
       "outcome_note": "Submitted against the WordPress core Trac mirror to convert non-breaking spaces to hyphens consistently in `sanitize_title_with_dashes()`. Closed without a maintainer comment.",
@@ -3283,7 +3289,7 @@
         }
       ],
       "category": "Bug Fix",
-      "approach": "Searching Downloads > Customers by a full email address only queried the edd_customer_email_addresses table. A customer whose email is stored in edd_customers.email but has no matching row in that table returned no...",
+      "approach": "Searching Downloads > Customers by a full email address only queried the edd_customer_email_addresses table.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -3401,7 +3407,7 @@
       "labels": [],
       "issues": [],
       "category": "Bug Fix",
-      "approach": "I have checked this currency position, and it is not updated according to woo-commerce backend settings without product quantity update or added to the cart. I have RnD about it and found a notice in the admin panel....",
+      "approach": "Please share your thoughts.",
       "impact": null,
       "outcome": "Superseded by Own PR",
       "outcome_note": "Reviewer requested using WooCommerce's `wc_price()` helper instead of manual currency formatting. Addressed in follow-up merged PR #718.",

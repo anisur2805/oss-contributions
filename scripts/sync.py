@@ -108,12 +108,55 @@ def clean_markdown_line(text: str) -> str:
     text = re.sub(r"<!--.*?-->", " ", text, flags=re.S)
     text = re.sub(r"`([^`]+)`", r"\1", text)
     text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
+    text = re.sub(r"\(\s*(?:https?://\S+|review suggestion in https?://\S+)\s*\)", "", text, flags=re.I)
+    text = re.sub(r"https?://\S+", "", text)
     text = re.sub(r"^\s*[#>]+\s*", "", text)
+    text = re.sub(r"^\s*\d+\.\s+", "", text)
     text = re.sub(r"\*\*([^*]+)\*\*", r"\1", text)
     text = re.sub(r"(?<!\w)__([^_]+)__(?!\w)", r"\1", text)
     text = re.sub(r"(?<!\w)\*([^*]+)\*(?!\w)", r"\1", text)
+    # Remove inline "Closes #123." / "Fixes #123." / "Resolves #123." fragments
+    text = re.sub(r"\s*(?:fixes|closes|resolves)\s+(?:#\d+|https?://\S+)\.?", "", text, flags=re.I)
+    # Clean dangling punctuation/parens left after stripping URLs/refs (preserve fn() calls)
+    text = re.sub(r"\s+([,.;:])", r"\1", text)
+    text = re.sub(r"(?<!\w)\(\s*\)", "", text)
     text = re.sub(r"\s+", " ", text).strip()
     return text
+
+
+def is_boilerplate_line(line: str) -> bool:
+    patterns = (
+        r"^i have (?:followed|checked|reviewed|assessed|read|tested|verified|added|updated)\b",
+        r"^following the above guidelines\b",
+        r"^by submitting this (?:pr|pull request)\b",
+        r"^this pr (?:is|was) ai[- ]assisted\b",
+        r"^ai[- ]assisted\s*:",
+        r"^not run\s*:",
+        r"^issue no\b",
+        r"^follow-up to #\d+",
+        r"^@\w+\s+please review",
+        r"^(?:fixes|closes|resolves|refs?|related to|part of)\s+(?:#\d+|https?://\S+)",
+        r"^[-*]\s*\[[ xX]\]",
+        r"^[-*]\s*i have (?:followed|checked|reviewed|assessed|read)\b",
+    )
+    return any(re.match(p, line.strip(), re.I) for p in patterns)
+
+
+def truncate_clean(summary: str, limit: int = 220) -> str:
+    summary = summary.strip()
+    if not summary:
+        return ""
+    if summary.endswith(":"):
+        summary = summary[:-1].rstrip() + "."
+    if len(summary) <= limit:
+        return summary
+    # Prefer ending on a sentence boundary within [90, limit]
+    window = summary[:limit]
+    m = list(re.finditer(r"[.!?](?:\s|$)", window))
+    if m and m[-1].end() >= 90:
+        return window[: m[-1].end()].strip()
+    cut = window.rsplit(" ", 1)[0].rstrip(",;:(")
+    return cut + "…"
 
 
 def extract_approach_from_body(body: str | None) -> str:
@@ -123,17 +166,23 @@ def extract_approach_from_body(body: str | None) -> str:
     lines = [ln.strip() for ln in text.splitlines()]
     collected: list[str] = []
     skip_heading = re.compile(
-        r"^(?:#{1,4}\s*)?(?:testing|test plan|how to test|screenshots?|checklist|related|before|after|type of change|changelog|notes? for reviewers|ai disclosure|how to reproduce|verification)\b",
+        r"^(?:#{1,4}\s*)?(?:submission review guidelines|review guidelines|contributing guidelines|checklist|testing|test plan|how to test|screenshots?|screencasts?|related|before|after|type of change|changelog|notes? for reviewers|ai disclosure|ai-assisted|how to reproduce|verification|issue no\b|does this pull request change|proposed testing)\b",
         re.I,
     )
     useful_heading = re.compile(
-        r"^(?:#{1,4}\s*)?(?:what\??|why\??|summary|description|root cause|approach|fix|solution|changes?|context)\b",
+        r"^(?:#{1,4}\s*)?(?:what(?:\s+it\s+does)?\??|why\??|summary|description|root cause|approach|fix|solution|changes?(?:\s+proposed)?|proposed changes|implementation|rationale|how\??|context)\b",
         re.I,
     )
     in_skip = False
+    in_code = False
     for ln in lines:
+        if ln.startswith("```"):
+            in_code = not in_code
+            continue
+        if in_code:
+            continue
         if not ln:
-            if collected and len(" ".join(collected)) > 160:
+            if collected and len(" ".join(collected)) > 150:
                 break
             continue
         if ln.startswith("#"):
@@ -142,27 +191,43 @@ def extract_approach_from_body(body: str | None) -> str:
             elif useful_heading.match(ln):
                 in_skip = False
             else:
-                in_skip = False
+                in_skip = True
             continue
         if in_skip:
             continue
-        if re.match(r"^(?:fixes|closes|resolves|refs?|related to|part of)\s+(?:#\d+|https?://\S+)", ln, re.I):
+        if ln.startswith("|") or ln.startswith("!"):
             continue
-        if re.match(r"^[-*]\s*\[[ xX]\]", ln):
+        if is_boilerplate_line(ln):
             continue
-        if ln.startswith("```") or ln.startswith("|") or ln.startswith("!"):
+        stripped_bullet = re.sub(r"^[-*]\s+", "", ln)
+        if is_boilerplate_line(stripped_bullet):
             continue
-        if re.match(r"^@\w+\s+please review", ln, re.I):
+        cleaned = clean_markdown_line(stripped_bullet)
+        if not cleaned or len(cleaned) <= 15:
             continue
-        cleaned = clean_markdown_line(re.sub(r"^[-*]\s+", "", ln))
-        if cleaned and len(cleaned) > 15:
-            collected.append(cleaned)
-        if len(" ".join(collected)) >= 210:
+        # Skip heading-like intro lines ending in ":" when we already have content or it introduces a list/snippet
+        if cleaned.endswith(":") and not collected:
+            # Keep meaningful lead sentence minus the colon only if no better line follows
+            cleaned = cleaned[:-1].rstrip() + "."
+        elif cleaned.endswith(":"):
+            continue
+        collected.append(cleaned)
+        if len(" ".join(collected)) >= 200:
             break
-    summary = " ".join(collected).strip()
-    if len(summary) > 220:
-        summary = summary[:217].rsplit(" ", 1)[0].rstrip(",;:") + "..."
-    return summary
+    return truncate_clean(" ".join(collected), 220)
+
+
+def format_review_state(item: dict[str, Any]) -> str:
+    if item["state"] != "OPEN":
+        return ""
+    if item.get("is_draft"):
+        return "Draft"
+    rd = item.get("review_decision")
+    return {
+        "APPROVED": "Approved",
+        "CHANGES_REQUESTED": "Changes Requested",
+        "REVIEW_REQUIRED": "Review Required",
+    }.get(rd or "", "Awaiting Review")
 
 
 def infer_category(title: str, labels: list[str]) -> str:
@@ -280,6 +345,9 @@ def build_summary(items: list[dict[str, Any]]) -> dict[str, Any]:
     outcome_counts: dict[str, int] = defaultdict(int)
     for x in closed:
         outcome_counts[x["outcome"] or "Closed"] += 1
+    review_counts: dict[str, int] = defaultdict(int)
+    for x in opened:
+        review_counts[format_review_state(x)] += 1
     return {
         "total": len(items),
         "merged": len(merged),
@@ -292,6 +360,7 @@ def build_summary(items: list[dict[str, Any]]) -> dict[str, Any]:
         "merged_deletions": sum(x["deletions"] for x in merged),
         "by_repo": repos_sorted,
         "by_category": dict(sorted(by_category.items(), key=lambda kv: -kv[1])),
+        "open_review_states": dict(sorted(review_counts.items(), key=lambda kv: -kv[1])),
         "closed_outcomes": dict(sorted(outcome_counts.items(), key=lambda kv: -kv[1])),
     }
 
@@ -348,7 +417,11 @@ def render_readme(author: dict[str, Any], summary: dict[str, Any], items: list[d
         badge = "✅ Merged" if item["state"] == "MERGED" else ("🟡 Open" if item["state"] == "OPEN" else "⚪ Closed")
         date_str = item["merged_at"] or item["closed_at"] or item["created_at"]
         lines.append(f"### [{item['repo']}#{item['number']}]({item['url']}) — {item['title']}")
-        meta = [badge, item["category"], fmt_diff(item), date_str]
+        meta = [badge]
+        review_state = format_review_state(item)
+        if review_state:
+            meta.append(review_state)
+        meta.extend([item["category"], fmt_diff(item), date_str])
         if item["issues"]:
             meta.append("Issue: " + fmt_issues(item["issues"]))
         if item.get("merged_by"):
@@ -401,7 +474,14 @@ def render_readme(author: dict[str, Any], summary: dict[str, Any], items: list[d
         "",
         f"Currently **{len(opened)}** open PRs across major WordPress & WooCommerce ecosystem repositories (including `WordPress/gutenberg`, `woocommerce/woocommerce`, `elementor/elementor`, `Automattic/jetpack`, `Yoast/wordpress-seo`, `johnbillion/query-monitor`, `johngodley/redirection`, `Automattic/wp-super-cache`, and more).",
         "",
-        "→ Browse the full list with linked issues, diffs, and approaches in **[`CONTRIBUTIONS.md`](CONTRIBUTIONS.md#open--pending-review)** or the **[interactive dashboard](" + pages_url + ")**.",
+        "| Review / Draft State | Count |",
+        "| --- | ---: |",
+    ]
+    for k, v in summary["open_review_states"].items():
+        lines.append(f"| {k} | {v} |")
+    lines += [
+        "",
+        "→ Browse the full list with linked issues, diffs, review state, and approaches in **[`CONTRIBUTIONS.md`](CONTRIBUTIONS.md#open--pending-review)** or the **[interactive dashboard](" + pages_url + ")**.",
         "",
         f"## Closed / Not Merged ({len(closed)})",
         "",
@@ -467,14 +547,15 @@ def render_contributions_md(author: dict[str, Any], summary: dict[str, Any], ite
         "",
         f"Total open: **{len(opened)}** (sorted by newest first).",
         "",
-        "| Opened | Repository | PR | Issue | Category | Diff | Approach |",
-        "| --- | --- | --- | --- | --- | --- | --- |",
+        "| Opened | Repository | PR | Review | Issue | Category | Diff | Approach |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- |",
     ]
     for x in sorted(opened, key=lambda i: (i["created_at"], i["repo"], i["number"]), reverse=True):
         lines.append(
             f"| {x['created_at']} "
             f"| [{x['repo']}](https://github.com/{x['repo']}) "
             f"| [#{x['number']}]({x['url']}) {md_escape(x['title'])} "
+            f"| {format_review_state(x)} "
             f"| {fmt_issues(x['issues'])} "
             f"| {x['category']} "
             f"| {fmt_diff(x)} "
