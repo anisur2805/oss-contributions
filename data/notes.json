@@ -1,0 +1,166 @@
+{
+  "author": {
+    "github": "anisur2805",
+    "name": "Anisur Rahman",
+    "role": "WordPress & JavaScript Engineer",
+    "portfolio": "https://portfolio.clandevs.cc/",
+    "location": "Dhaka, Bangladesh"
+  },
+  "featured": [
+    "wp-cli/wp-cli#6572",
+    "woocommerce/woocommerce-google-analytics-integration#774",
+    "bootscore/bootscore#703",
+    "Yoast/wordpress-seo#23935",
+    "woocommerce/woocommerce#72756",
+    "johnbillion/query-monitor#1216",
+    "Automattic/jetpack#56645",
+    "johngodley/redirection#4323"
+  ],
+  "notes": {
+    "wp-cli/wp-cli#6572": {
+      "category": "Bug Fix",
+      "approach": "Root-caused an unescaped hyphen in `Configurator::ALIAS_REGEX` (`[A-Za-z0-9-_\\.\\-]`) where PCRE interpreted `9-_` as an ASCII range allowing invalid chars (`:`, `@`, `?`, `[`). Moved the hyphen to the end (`^@[A-Za-z0-9._-]+$`) and added focused unit tests (`ConfiguratorTest::testAliasRegex`).",
+      "impact": "Hardens CLI alias validation against unintended ASCII characters; merged by @swissspidy."
+    },
+    "woocommerce/woocommerce-google-analytics-integration#774": {
+      "category": "Performance",
+      "approach": "Identified that `main.js` listed `google-tag-manager` (`gtag.js`) as a dependency without a loading strategy, causing WordPress to strip the `async` attribute and block rendering. Because the tracker only invokes the inline stub on `gtag_script_handle`, removed the hard dependency so `gtag.js` loads asynchronously.",
+      "impact": "Restores non-blocking `async` loading for `gtag.js` on WooCommerce storefronts; merged by @triple0t."
+    },
+    "bootscore/bootscore#703": {
+      "category": "Feature",
+      "approach": "Implemented AJAX quantity increment/decrement controls for the WooCommerce mini-cart sidebar without full page reloads, updating cart fragments cleanly.",
+      "impact": "Shipped requested mini-cart UX improvement in bootScore."
+    },
+    "bootscore/bootscore#711": {
+      "category": "Bug Fix",
+      "approach": "Standardized the AJAX endpoint path globally so storefront cart requests resolve consistently across subdirectory and custom permalink setups.",
+      "impact": "Merged into bootScore."
+    },
+    "bootscore/bootscore#718": {
+      "category": "Bug Fix",
+      "approach": "Followed up on review feedback from #716 (which used manual symbol assembly) and updated dynamic WooCommerce currency position handling on the correct `v6.0.0-beta1` base branch.",
+      "impact": "Cleanly applied maintainer feedback; merged into bootScore."
+    },
+    "bootscore/bootscore#737": {
+      "category": "Bug Fix",
+      "approach": "Fixed tax-inclusive vs tax-exclusive subtotal display inside the WooCommerce mini-cart to respect store tax settings.",
+      "impact": "Merged into bootScore."
+    },
+    "bootscore/bootscore#714": {
+      "category": "Bug Fix",
+      "outcome": "Wrong Base Branch",
+      "outcome_note": "Opened against `main` instead of `v6.0.0-beta1`. Closed and resubmitted cleanly on the target branch (later merged as #718)."
+    },
+    "bootscore/bootscore#716": {
+      "category": "Bug Fix",
+      "outcome": "Superseded by Own PR",
+      "outcome_note": "Reviewer requested using WooCommerce's `wc_price()` helper instead of manual currency formatting. Addressed in follow-up merged PR #718."
+    },
+    "WordPress/gutenberg#87966": {
+      "category": "Docs",
+      "outcome": "Superseded",
+      "outcome_note": "After maintainer retargeted to #59325, discovered an earlier open PR (#68802) modifying the same section of `packages/core-data/README.md`. Closed voluntarily to avoid duplicate work."
+    },
+    "WordPress/gutenberg#87968": {
+      "category": "Docs",
+      "outcome": "Intentional / Won't Fix",
+      "outcome_note": "Maintainer confirmed the existing guide import was intentional (ref #54908) and closed as not applicable."
+    },
+    "WordPress/gutenberg#88217": {
+      "category": "Bug Fix",
+      "outcome": "Superseded",
+      "outcome_note": "Reviewer spotted that an earlier PR (#88030) guarded inside the non-legacy branch, preserving the password prompt for legacy Comments blocks. Closed in favor of #88030."
+    },
+    "WordPress/gutenberg#88307": {
+      "category": "Bug Fix",
+      "outcome": "Superseded",
+      "outcome_note": "Closed voluntarily in favor of #88310, which handled UTC offset days and `TZDate` string inputs more completely."
+    },
+    "WordPress/gutenberg#88481": {
+      "category": "Bug Fix",
+      "outcome": "Superseded",
+      "outcome_note": "Opened minutes before #88483, which fixed input rules directly at the source while preserving other inline formats. Closed in favor of #88483."
+    },
+    "WordPress/gutenberg#89176": {
+      "category": "Bug Fix",
+      "outcome": "Intentional / Won't Fix",
+      "outcome_note": "Closed following maintainer consensus on #46219 to treat nested `<code>` markup as valid and leave it unchanged."
+    },
+    "WordPress/gutenberg#89188": {
+      "category": "Performance",
+      "outcome": "Needs Repro / Existing PR",
+      "outcome_note": "Maintainers noted an existing pagination PR (#85233) and requested confirming whether the reported iOS crash still reproduces on latest Gutenberg."
+    },
+    "WordPress/wordpress-develop#12419": {
+      "category": "Bug Fix",
+      "outcome": "Closed Without Merge",
+      "outcome_note": "Submitted against the WordPress core Trac mirror to convert non-breaking spaces to hyphens consistently in `sanitize_title_with_dashes()`. Closed without a maintainer comment."
+    },
+    "awesomemotive/WP-Mail-SMTP#179": {
+      "category": "Bug Fix",
+      "outcome": "Fixed Upstream",
+      "outcome_note": "Maintainer confirmed the same migration fix landed in their private repo and shipped in WP Mail SMTP 4.11.0."
+    },
+    "elementor/elementor#38756": {
+      "category": "Bug Fix",
+      "outcome": "Superseded",
+      "outcome_note": "Closed in favor of #38828, which consolidated sizing keywords alongside related CSS converter fixes."
+    },
+    "elementor/elementor#38759": {
+      "category": "Bug Fix",
+      "outcome": "Superseded",
+      "outcome_note": "Closed in favor of #38828, which included the same linear-gradient direction keyword mapping."
+    },
+    "elementor/elementor#38760": {
+      "category": "Bug Fix",
+      "outcome": "Closed Without Merge",
+      "outcome_note": "Closed without a maintainer review comment (CSS Converter `text-align` logical mapping)."
+    },
+    "hasinhayder/WordPress-Code-Snippets#2": {
+      "category": "Enhancement",
+      "outcome": "Stale / Closed",
+      "outcome_note": "Early 2023 snippet contribution closed after 6 months of inactivity."
+    },
+    "hasinhayder/wpvue#2": {
+      "category": "Bug Fix",
+      "outcome": "Stale / Closed",
+      "outcome_note": "Early 2023 WordPress 6.3 sidebar menu fix closed after 6 months of inactivity."
+    },
+    "woocommerce/action-scheduler#1453": {
+      "category": "Enhancement",
+      "outcome": "Superseded",
+      "outcome_note": "Missed an earlier open PR (#1445) during triage. Closed in favor of #1445 and tightened pre-PR duplicate checks afterward."
+    },
+    "woocommerce/woocommerce#71979": {
+      "category": "Bug Fix",
+      "outcome": "Superseded",
+      "outcome_note": "Maintainer closed in favor of an earlier PR (#71887) solving the same HPOS multi-value order meta sync bug."
+    },
+    "Yoast/wordpress-seo#23935": {
+      "category": "Security",
+      "approach": "`hide_meta_from_unauthorized_rest_response()` only hooked `rest_prepare_{post_type}`, missing `rest_prepare_autosave`. Authors without `wpseo_edit_advanced_metadata` received restricted fields in autosave payloads, causing subsequent saves to fail with `403 rest_cannot_update`.",
+      "impact": "Prevents leaking restricted SEO meta in REST autosave responses and stops spurious 403 save errors."
+    },
+    "woocommerce/woocommerce#72756": {
+      "category": "Performance",
+      "approach": "Changed `FilterData::get_cached_product_ids()` to check `false !== $cache` so empty-string results hit the object cache, added `DAY_IN_SECONDS` TTLs, and capped cache entries via `woocommerce_product_filter_cache_max_entries` with unit tests.",
+      "impact": "Eliminates repeated empty-result DB queries and prevents unbounded object cache growth."
+    },
+    "johnbillion/query-monitor#1216": {
+      "category": "Bug Fix",
+      "approach": "`QM_Collector_Doing_It_Wrong::maybe_prevent_error()` suppressed `*_trigger_error` hooks for users with `view_query_monitor` even on REST, JSON, and AJAX requests where QM cannot render. Scoped suppression to HTML requests where QM displays output.",
+      "impact": "Stops silently swallowing `doing_it_wrong` warnings in API/AJAX debug logs."
+    },
+    "Automattic/jetpack#56645": {
+      "category": "Bug Fix",
+      "approach": "Encoded `[` as `&#091;` in rendered Code block content after normalization (matching Core saved HTML) and in the copy button's `data-copy-text` attribute, plus added a regression test and changelog entry.",
+      "impact": "Prevents shortcodes inside code examples from executing on published pages."
+    },
+    "johngodley/redirection#4323": {
+      "category": "Bug Fix",
+      "approach": "`HtaccessRuleBuilder::add_url()` skipped any rule with an empty `$target_url`, dropping error actions like `410 Gone` / `403` even though `HtaccessTargetBuilder` already supported them. Allowed error actions through while keeping the target requirement for redirects, with unit tests.",
+      "impact": "Restores Apache `.htaccess` generation for error actions without a redirect target."
+    }
+  }
+}

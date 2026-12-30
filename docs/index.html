@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anisur Rahman — Open Source Contributions</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --surface-alt: #f0f3f6;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #59636e;
+      --accent: #0969da;
+      --merged: #1a7f37;
+      --merged-bg: #dafbe1;
+      --open: #9a6700;
+      --open-bg: #fff8c5;
+      --closed: #59636e;
+      --closed-bg: #eaeef2;
+      --radius: 10px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --surface: #161b22;
+        --surface-alt: #1f242c;
+        --border: #30363d;
+        --text: #e6edf3;
+        --muted: #8b949e;
+        --accent: #58a6ff;
+        --merged: #3fb950;
+        --merged-bg: rgba(46, 160, 67, 0.16);
+        --open: #d29922;
+        --open-bg: rgba(187, 128, 9, 0.18);
+        --closed: #9198a1;
+        --closed-bg: rgba(110, 118, 129, 0.2);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 24px; }
+    h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.02em; }
+    .subtitle { margin: 0; color: var(--muted); font-size: 14px; }
+    .header-links { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 7px 14px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--text); border-radius: 8px;
+      text-decoration: none; font-size: 13px; font-weight: 500;
+    }
+    .btn:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .btn-primary:hover { opacity: 0.92; color: #fff; }
+    .kpis {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px; margin-bottom: 24px;
+    }
+    .kpi {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 14px 16px;
+    }
+    .kpi-label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi-val { font-size: 26px; font-weight: 700; margin-top: 4px; }
+    .kpi-val.merged { color: var(--merged); }
+    .kpi-val.open { color: var(--open); }
+    .kpi-val.closed { color: var(--closed); }
+    .controls {
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 12px; margin-bottom: 18px;
+    }
+    .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+    .tab {
+      border: 1px solid transparent; background: transparent; color: var(--muted);
+      padding: 6px 12px; border-radius: 7px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .tab:hover { background: var(--surface-alt); color: var(--text); }
+    .tab.active { background: var(--accent); color: #fff; }
+    .controls input, .controls select {
+      border: 1px solid var(--border); background: var(--bg); color: var(--text);
+      padding: 7px 10px; border-radius: 7px; font-size: 13px;
+    }
+    .controls input { flex: 1 1 200px; min-width: 180px; }
+    .list { display: grid; gap: 12px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 16px 18px;
+    }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+    .card-title { font-size: 15px; font-weight: 600; margin: 0; }
+    .card-title a { color: var(--text); text-decoration: none; }
+    .card-title a:hover { color: var(--accent); text-decoration: underline; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; font-size: 12px; color: var(--muted); }
+    .badge {
+      display: inline-block; padding: 2px 8px; border-radius: 999px;
+      font-size: 11px; font-weight: 600; white-space: nowrap;
+    }
+    .badge.MERGED { background: var(--merged-bg); color: var(--merged); }
+    .badge.OPEN { background: var(--open-bg); color: var(--open); }
+    .badge.CLOSED { background: var(--closed-bg); color: var(--closed); }
+    .chip {
+      display: inline-block; padding: 2px 8px; border-radius: 6px;
+      background: var(--surface-alt); border: 1px solid var(--border);
+      font-size: 11px; color: var(--muted);
+    }
+    .diff { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+    .add { color: var(--merged); }
+    .del { color: #cf222e; }
+    .approach { margin: 10px 0 0; font-size: 13px; color: var(--text); opacity: 0.92; }
+    .outcome { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
+    .issues a { color: var(--accent); text-decoration: none; }
+    .issues a:hover { text-decoration: underline; }
+    .empty { text-align: center; padding: 48px 16px; color: var(--muted); }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+    footer a { color: var(--accent); text-decoration: none; }
+    @media (max-width: 600px) {
+      .wrap { padding: 20px 14px 48px; }
+      h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Open Source Contributions</h1>
+        <p class="subtitle" id="subtitle">Loading public contribution ledger…</p>
+      </div>
+      <div class="header-links">
+        <a class="btn btn-primary" id="portfolioLink" href="https://portfolio.clandevs.cc/" target="_blank" rel="noopener">Portfolio</a>
+        <a class="btn" href="https://github.com/anisur2805/oss-contributions" target="_blank" rel="noopener">GitHub Repo</a>
+        <a class="btn" href="https://github.com/anisur2805/oss-contributions/blob/main/APPROACH.md" target="_blank" rel="noopener">Approach</a>
+      </div>
+    </header>
+
+    <section class="kpis" id="kpis"></section>
+
+    <section class="controls">
+      <div class="tabs" id="tabs">
+        <button class="tab active" data-tab="HIGHLIGHTS">Highlights</button>
+        <button class="tab" data-tab="MERGED">Merged</button>
+        <button class="tab" data-tab="OPEN">Open</button>
+        <button class="tab" data-tab="CLOSED">Closed</button>
+        <button class="tab" data-tab="ALL">All</button>
+      </div>
+      <input type="search" id="search" placeholder="Search repo, title, or approach…" aria-label="Search contributions" />
+      <select id="repoFilter" aria-label="Filter by repository">
+        <option value="">All repositories</option>
+      </select>
+    </section>
+
+    <main class="list" id="list"></main>
+
+    <footer>
+      <span id="footerMeta">Only public external repositories are included.</span>
+      <span>Auto-synced via GitHub Actions · <a href="contributions.json">JSON</a></span>
+    </footer>
+  </div>
+
+  <script>
+    const state = { data: null, tab: 'HIGHLIGHTS', q: '', repo: '' };
+
+    function esc(s) {
+      return String(s ?? '').replace(/[&<>"']/g, c => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      })[c]);
+    }
+
+    function renderKPIs(summary) {
+      const kpis = [
+        { label: 'Total PRs', val: summary.total, cls: '' },
+        { label: 'Merged', val: summary.merged, cls: 'merged' },
+        { label: 'Open / Pending', val: summary.open, cls: 'open' },
+        { label: 'Closed', val: summary.closed, cls: 'closed' },
+        { label: 'Repositories', val: summary.repositories, cls: '' },
+      ];
+      document.getElementById('kpis').innerHTML = kpis.map(k =>
+        `<div class="kpi"><div class="kpi-label">${esc(k.label)}</div><div class="kpi-val ${k.cls}">${esc(k.val)}</div></div>`
+      ).join('');
+    }
+
+    function renderList() {
+      const { data, tab, q, repo } = state;
+      if (!data) return;
+      const needle = q.trim().toLowerCase();
+      let items = data.contributions;
+      if (tab === 'HIGHLIGHTS') {
+        const order = new Map(data.featured_ids.map((id, idx) => [id, idx]));
+        items = items.filter(x => order.has(x.id)).sort((a, b) => order.get(a.id) - order.get(b.id));
+      } else if (tab !== 'ALL') {
+        items = items.filter(x => x.state === tab);
+      }
+      if (repo) items = items.filter(x => x.repo === repo);
+      if (needle) {
+        items = items.filter(x =>
+          [x.repo, x.title, x.category, x.approach, x.outcome, x.outcome_note, '#' + x.number]
+            .join(' ').toLowerCase().includes(needle)
+        );
+      }
+
+      const listEl = document.getElementById('list');
+      if (!items.length) {
+        listEl.innerHTML = `<div class="empty">No matching pull requests found.</div>`;
+        return;
+      }
+
+      listEl.innerHTML = items.map(x => {
+        const statusLabel = x.state === 'MERGED' ? 'Merged' : (x.state === 'OPEN' ? 'Open' : (x.outcome || 'Closed'));
+        const dateStr = x.merged_at || x.closed_at || x.created_at;
+        const issueHtml = x.issues && x.issues.length
+          ? `<span class="issues">Issue: ${x.issues.map(i => `<a href="${esc(i.url)}" target="_blank" rel="noopener">#${esc(i.number)}</a>`).join(', ')}</span>`
+          : '';
+        const approachHtml = x.approach ? `<p class="approach"><strong>Approach:</strong> ${esc(x.approach)}</p>` : '';
+        const impactHtml = x.impact ? `<p class="outcome"><strong>Impact:</strong> ${esc(x.impact)}</p>` : '';
+        const outcomeHtml = x.outcome_note ? `<p class="outcome"><strong>Outcome:</strong> ${esc(x.outcome_note)}</p>` : '';
+        return `
+          <article class="card">
+            <div class="card-top">
+              <h2 class="card-title">
+                <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>
+              </h2>
+              <span class="badge ${esc(x.state)}">${esc(statusLabel)}</span>
+            </div>
+            <div class="meta">
+              <a class="chip" href="https://github.com/${esc(x.repo)}" target="_blank" rel="noopener" style="text-decoration:none">${esc(x.repo)}#${esc(x.number)}</a>
+              <span class="chip">${esc(x.category)}</span>
+              <span class="diff"><span class="add">+${esc(x.additions)}</span>/<span class="del">-${esc(x.deletions)}</span></span>
+              <span>${esc(dateStr)}</span>
+              ${issueHtml}
+              ${x.merged_by ? `<span>merged by @${esc(x.merged_by)}</span>` : ''}
+            </div>
+            ${approachHtml}
+            ${impactHtml}
+            ${outcomeHtml}
+          </article>
+        `;
+      }).join('');
+    }
+
+    async function init() {
+      try {
+        const res = await fetch('contributions.json', { cache: 'no-store' });
+        const data = await res.json();
+        state.data = data;
+        document.getElementById('subtitle').textContent =
+          `${data.author.name} (${data.author.role}) · ${data.summary.total} external public PRs across ${data.summary.repositories} repositories`;
+        document.getElementById('portfolioLink').href = data.author.portfolio;
+        document.getElementById('footerMeta').textContent =
+          `Last synced ${data.updated_date} · Excludes personal (${data.author.github}/*) and private repos.`;
+
+        renderKPIs(data.summary);
+
+        const sel = document.getElementById('repoFilter');
+        data.summary.by_repo.forEach(r => {
+          const opt = document.createElement('option');
+          opt.value = r.repo;
+          opt.textContent = `${r.repo} (${r.total})`;
+          sel.appendChild(opt);
+        });
+
+        document.querySelectorAll('#tabs .tab').forEach(btn => {
+          btn.addEventListener('click', () => {
+            document.querySelectorAll('#tabs .tab').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            state.tab = btn.dataset.tab;
+            renderList();
+          });
+        });
+        document.getElementById('search').addEventListener('input', e => {
+          state.q = e.target.value;
+          renderList();
+        });
+        sel.addEventListener('change', e => {
+          state.repo = e.target.value;
+          renderList();
+        });
+
+        renderList();
+      } catch (err) {
+        document.getElementById('list').innerHTML =
+          `<div class="empty">Failed to load contributions.json: ${esc(err.message)}</div>`;
+      }
+    }
+    init();
+  </script>
+</body>
+</html>
