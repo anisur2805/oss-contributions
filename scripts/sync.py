@@ -385,10 +385,11 @@ def render_readme(author: dict[str, Any], summary: dict[str, Any], items: list[d
     repo_url = f"https://github.com/{author['github']}/oss-contributions"
     pages_url = f"https://{author['github']}.github.io/oss-contributions/"
 
+    wporg_link = f" · [WordPress.org]({author['wordpress_profile']})" if author.get("wordpress_profile") else ""
     lines = [
         "# Open Source Contributions",
         "",
-        f"Curated, auto-synced engineering log of public open-source pull requests by **{author['name']}** ([Portfolio]({author['portfolio']}) · [GitHub](https://github.com/{author['github']}) · [Interactive Dashboard]({pages_url})).",
+        f"Curated, auto-synced engineering log of public open-source pull requests by **{author['name']}** ([Portfolio]({author['portfolio']}) · [GitHub](https://github.com/{author['github']}){wporg_link} · [Interactive Dashboard]({pages_url})).",
         "",
         f"![Merged PRs](https://img.shields.io/badge/Merged-{summary['merged']}-2da44e?style=flat-square) "
         f"![Open PRs](https://img.shields.io/badge/Open-{summary['open']}-d29922?style=flat-square) "

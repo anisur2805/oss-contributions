@@ -1,6 +1,6 @@
 # Open Source Contributions
 
-Curated, auto-synced engineering log of public open-source pull requests by **Anisur Rahman** ([Portfolio](https://portfolio.clandevs.cc/) · [GitHub](https://github.com/anisur2805) · [Interactive Dashboard](https://anisur2805.github.io/oss-contributions/)).
+Curated, auto-synced engineering log of public open-source pull requests by **Anisur Rahman** ([Portfolio](https://portfolio.clandevs.cc/) · [GitHub](https://github.com/anisur2805) · [WordPress.org](https://profiles.wordpress.org/anisur8294/) · [Interactive Dashboard](https://anisur2805.github.io/oss-contributions/)).
 
 ![Merged PRs](https://img.shields.io/badge/Merged-6-2da44e?style=flat-square) ![Open PRs](https://img.shields.io/badge/Open-72-d29922?style=flat-square) ![Closed PRs](https://img.shields.io/badge/Closed-18-6e7781?style=flat-square) ![Repositories](https://img.shields.io/badge/Repos-34-0969da?style=flat-square) ![Last Synced](https://img.shields.io/badge/Synced-2026-12-30-57606a?style=flat-square)
 
