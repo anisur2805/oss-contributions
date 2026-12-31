@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:50:03+00:00",
+  "generated_at": "2026-12-31T13:43:34+00:00",
   "updated_date": "2026-12-31",
   "author": {
     "github": "anisur2805",
@@ -11,13 +11,13 @@
     "location": "Dhaka, Bangladesh"
   },
   "summary": {
-    "total": 96,
+    "total": 99,
     "merged": 7,
-    "open": 70,
+    "open": 73,
     "closed": 19,
-    "repositories": 34,
-    "additions": 8068,
-    "deletions": 1596,
+    "repositories": 35,
+    "additions": 8454,
+    "deletions": 1696,
     "merged_additions": 651,
     "merged_deletions": 199,
     "by_repo": [
@@ -132,6 +132,14 @@
         "merged": 0,
         "open": 0,
         "closed": 1
+      },
+      {
+        "repo": "WebDevStudios/custom-post-type-ui",
+        "stars": 640,
+        "total": 3,
+        "merged": 0,
+        "open": 3,
+        "closed": 0
       },
       {
         "repo": "Automattic/wp-super-cache",
@@ -295,17 +303,17 @@
       }
     ],
     "by_category": {
-      "Bug Fix": 43,
+      "Bug Fix": 44,
       "Enhancement": 28,
       "Performance": 10,
+      "Feature / Enhancement": 5,
       "Security": 5,
       "Docs": 5,
-      "Feature / Enhancement": 3,
       "Accessibility": 1,
       "Feature": 1
     },
     "open_review_states": {
-      "Awaiting Review": 34,
+      "Awaiting Review": 37,
       "Review Required": 33,
       "Changes Requested": 2,
       "Approved": 1
@@ -362,6 +370,108 @@
       ],
       "category": "Enhancement",
       "approach": "WC_Stripe_Webhook_Handler divided refund amounts by 100 for every currency that is not zero-decimal. Three-decimal currencies (BHD, JOD, KWD, OMR, TND) use 1000 minor units, so a KWD refund of 5.000 was recorded as 50.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "WebDevStudios/custom-post-type-ui#1061",
+      "repo": "WebDevStudios/custom-post-type-ui",
+      "repo_stars": 640,
+      "repo_description": "Admin UI settings for creating custom post types and taxonomies in WordPress",
+      "number": 1061,
+      "title": "Support {{singular}} and {{plural}} placeholders in label autofill",
+      "url": "https://github.com/WebDevStudios/custom-post-type-ui/pull/1061",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2026-12-31",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 102,
+      "deletions": 58,
+      "changed_files": 4,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 921,
+          "title": "Add support for secondary placeholders for singular and plural specification in label autofill",
+          "url": "https://github.com/WebDevStudios/custom-post-type-ui/issues/921"
+        }
+      ],
+      "category": "Feature / Enhancement",
+      "approach": "Adds support for {{singular}} and {{plural}} placeholders when the label autofill runs, alongside the existing placeholders.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "WebDevStudios/custom-post-type-ui#1060",
+      "repo": "WebDevStudios/custom-post-type-ui",
+      "repo_stars": 640,
+      "repo_description": "Admin UI settings for creating custom post types and taxonomies in WordPress",
+      "number": 1060,
+      "title": "Prevent post type and taxonomy slug collisions",
+      "url": "https://github.com/WebDevStudios/custom-post-type-ui/pull/1060",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2026-12-31",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 36,
+      "deletions": 35,
+      "changed_files": 2,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 808,
+          "title": "CPTUI allow non unique slug",
+          "url": "https://github.com/WebDevStudios/custom-post-type-ui/issues/808"
+        }
+      ],
+      "category": "Bug Fix",
+      "approach": "Validates post type slugs against CPTUI-saved and registered taxonomies, and taxonomy slugs against CPTUI-saved and registered post types. This includes built-in, public, and private registrations.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "WebDevStudios/custom-post-type-ui#1059",
+      "repo": "WebDevStudios/custom-post-type-ui",
+      "repo_stars": 640,
+      "repo_description": "Admin UI settings for creating custom post types and taxonomies in WordPress",
+      "number": 1059,
+      "title": "Add active status toggle for post types and taxonomies",
+      "url": "https://github.com/WebDevStudios/custom-post-type-ui/pull/1059",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2026-12-31",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 248,
+      "deletions": 7,
+      "changed_files": 6,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 987,
+          "title": "Add ability to mark content types as \"active\" or not.",
+          "url": "https://github.com/WebDevStudios/custom-post-type-ui/issues/987"
+        }
+      ],
+      "category": "Feature / Enhancement",
+      "approach": "Adds an Active selector on the CPTUI add/edit forms so post types and taxonomies can be paused without deleting their saved settings.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,

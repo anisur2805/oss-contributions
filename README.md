@@ -2,7 +2,7 @@
 
 Curated, auto-synced engineering log of public open-source pull requests by **Anisur Rahman** ([Portfolio](https://portfolio.clandevs.cc/) · [GitHub](https://github.com/anisur2805) · [WordPress.org](https://profiles.wordpress.org/anisur8294/) · [Interactive Dashboard](https://anisur2805.github.io/oss-contributions/)).
 
-![Merged PRs](https://img.shields.io/badge/Merged-7-2da44e?style=flat-square) ![Open PRs](https://img.shields.io/badge/Open-70-d29922?style=flat-square) ![Closed PRs](https://img.shields.io/badge/Closed-19-6e7781?style=flat-square) ![Repositories](https://img.shields.io/badge/Repos-34-0969da?style=flat-square) ![Last Synced](https://img.shields.io/badge/Synced-2026-12-31-57606a?style=flat-square)
+![Merged PRs](https://img.shields.io/badge/Merged-7-2da44e?style=flat-square) ![Open PRs](https://img.shields.io/badge/Open-73-d29922?style=flat-square) ![Closed PRs](https://img.shields.io/badge/Closed-19-6e7781?style=flat-square) ![Repositories](https://img.shields.io/badge/Repos-35-0969da?style=flat-square) ![Last Synced](https://img.shields.io/badge/Synced-2026-12-31-57606a?style=flat-square)
 
 > **Scope & Transparency:** Only **public external repositories** are counted. Personal repos (`anisur2805/*`) and private repositories are excluded. Every PR status, diff stat, and issue link is synced directly from the GitHub GraphQL API. See [`APPROACH.md`](APPROACH.md) for engineering methodology and [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) for the complete ledger.
 
@@ -10,11 +10,11 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 
 | Metric | Value |
 | --- | ---: |
-| Total External Public PRs | **96** |
+| Total External Public PRs | **99** |
 | Merged | **7** |
-| Open (Pending Review) | **70** |
+| Open (Pending Review) | **73** |
 | Closed (Not Merged) | **19** |
-| Repositories Contributed To | **34** |
+| Repositories Contributed To | **35** |
 | Lines Changed (Merged) | `+651 / -199` |
 
 ## Highlighted Work
@@ -97,22 +97,22 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 | [awesomemotive/easy-digital-downloads](https://github.com/awesomemotive/easy-digital-downloads) | 892 | 2 | 0 | 2 | 0 |
 | [woocommerce/action-scheduler](https://github.com/woocommerce/action-scheduler) | 729 | 1 | 0 | 0 | 1 |
 | [johngodley/redirection](https://github.com/johngodley/redirection) | 644 | 1 | 0 | 0 | 1 |
+| [WebDevStudios/custom-post-type-ui](https://github.com/WebDevStudios/custom-post-type-ui) | 640 | 3 | 0 | 3 | 0 |
 | [Automattic/wp-super-cache](https://github.com/Automattic/wp-super-cache) | 436 | 1 | 0 | 1 | 0 |
 | [WordPress/create-block-theme](https://github.com/WordPress/create-block-theme) | 425 | 1 | 0 | 1 | 0 |
 | [WordPress/ai](https://github.com/WordPress/ai) | 419 | 1 | 0 | 1 | 0 |
 | [polylang/polylang](https://github.com/polylang/polylang) | 394 | 3 | 0 | 3 | 0 |
 | [WordPress/sqlite-database-integration](https://github.com/WordPress/sqlite-database-integration) | 374 | 3 | 0 | 3 | 0 |
-| [awesomemotive/all-in-one-seo-pack](https://github.com/awesomemotive/all-in-one-seo-pack) | 373 | 2 | 0 | 2 | 0 |
 
-*Showing top 20 of 34 repositories. Full breakdown in [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) and [`data/contributions.json`](data/contributions.json).*
+*Showing top 20 of 35 repositories. Full breakdown in [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) and [`data/contributions.json`](data/contributions.json).*
 
-## Open / Pending Review (70)
+## Open / Pending Review (73)
 
-Currently **70** open PRs across major WordPress & WooCommerce ecosystem repositories (including `WordPress/gutenberg`, `woocommerce/woocommerce`, `elementor/elementor`, `Automattic/jetpack`, `Yoast/wordpress-seo`, `johnbillion/query-monitor`, `johngodley/redirection`, `Automattic/wp-super-cache`, and more).
+Currently **73** open PRs across major WordPress & WooCommerce ecosystem repositories (including `WordPress/gutenberg`, `woocommerce/woocommerce`, `elementor/elementor`, `Automattic/jetpack`, `Yoast/wordpress-seo`, `johnbillion/query-monitor`, `johngodley/redirection`, `Automattic/wp-super-cache`, and more).
 
 | Review / Draft State | Count |
 | --- | ---: |
-| Awaiting Review | 34 |
+| Awaiting Review | 37 |
 | Review Required | 33 |
 | Changes Requested | 2 |
 | Approved | 1 |

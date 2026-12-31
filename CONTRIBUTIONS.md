@@ -2,7 +2,7 @@
 
 Auto-synced on **2026-12-31** for [`anisur2805`](https://github.com/anisur2805). Excludes personal and private repositories.
 
-- **Merged:** 7 · **Open:** 70 · **Closed:** 19 · **Total:** 96 across 34 repositories
+- **Merged:** 7 · **Open:** 73 · **Closed:** 19 · **Total:** 99 across 35 repositories
 
 ## Merged (7)
 
@@ -18,10 +18,13 @@ Auto-synced on **2026-12-31** for [`anisur2805`](https://github.com/anisur2805).
 
 ## Open / Pending Review
 
-Total open: **70** (sorted by newest first).
+Total open: **73** (sorted by newest first).
 
 | Opened | Repository | PR | Review | Issue | Category | Diff | Approach |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-31 | [WebDevStudios/custom-post-type-ui](https://github.com/WebDevStudios/custom-post-type-ui) | [#1061](https://github.com/WebDevStudios/custom-post-type-ui/pull/1061) Support {{singular}} and {{plural}} placeholders in label autofill | Awaiting Review | [#921](https://github.com/WebDevStudios/custom-post-type-ui/issues/921) | Feature / Enhancement | `+102/-58` | Adds support for {{singular}} and {{plural}} placeholders when the label autofill runs, alongside the existing placeholders. |
+| 2026-12-31 | [WebDevStudios/custom-post-type-ui](https://github.com/WebDevStudios/custom-post-type-ui) | [#1060](https://github.com/WebDevStudios/custom-post-type-ui/pull/1060) Prevent post type and taxonomy slug collisions | Awaiting Review | [#808](https://github.com/WebDevStudios/custom-post-type-ui/issues/808) | Bug Fix | `+36/-35` | Validates post type slugs against CPTUI-saved and registered taxonomies, and taxonomy slugs against CPTUI-saved and registered post types. This includes built-in, public, and private registrations. |
+| 2026-12-31 | [WebDevStudios/custom-post-type-ui](https://github.com/WebDevStudios/custom-post-type-ui) | [#1059](https://github.com/WebDevStudios/custom-post-type-ui/pull/1059) Add active status toggle for post types and taxonomies | Awaiting Review | [#987](https://github.com/WebDevStudios/custom-post-type-ui/issues/987) | Feature / Enhancement | `+248/-7` | Adds an Active selector on the CPTUI add/edit forms so post types and taxonomies can be paused without deleting their saved settings. |
 | 2026-12-30 | [rocklobster-in/contact-form-7](https://github.com/rocklobster-in/contact-form-7) | [#1982](https://github.com/rocklobster-in/contact-form-7/pull/1982) Use submitted page URL before HTTP_REFERER for [_url] | Awaiting Review | [#1493](https://github.com/rocklobster-in/contact-form-7/issues/1493) | Enhancement | `+22/-3` | Add a hidden _wpcf7_url field to normal form renders with the current page URL (omitted for REST and AJAX renders). |
 | 2026-12-30 | [rankmath/seo-by-rank-math](https://github.com/rankmath/seo-by-rank-math) | [#376](https://github.com/rankmath/seo-by-rank-math/pull/376) Fix: Compute post sitemap index dates in newest-first page order | Review Required | [#370](https://github.com/rankmath/seo-by-rank-math/issues/370) | Bug Fix | `+36/-10` | Fixed the per-page lastmod query for paginated post type sitemap index entries so it returns the newest date of each page and uses the same filters and ordering as the child sitemap query. |
 | 2026-12-30 | [rankmath/seo-by-rank-math](https://github.com/rankmath/seo-by-rank-math) | [#375](https://github.com/rankmath/seo-by-rank-math/pull/375) Fix: Normalize excluded author role slugs for sitemap queries | Review Required | [#352](https://github.com/rankmath/seo-by-rank-math/issues/352) | Bug Fix | `+34/-7` | Normalized the "Exclude User Roles" setting to a zero-indexed list of role slugs and used it for both the author query and the author sitemap index query. |
