@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T05:00:55+00:00",
+  "generated_at": "2026-12-31T10:50:03+00:00",
   "updated_date": "2026-12-31",
   "author": {
     "github": "anisur2805",
@@ -12,14 +12,14 @@
   },
   "summary": {
     "total": 96,
-    "merged": 6,
-    "open": 71,
+    "merged": 7,
+    "open": 70,
     "closed": 19,
     "repositories": 34,
     "additions": 8068,
     "deletions": 1596,
-    "merged_additions": 543,
-    "merged_deletions": 172,
+    "merged_additions": 651,
+    "merged_deletions": 199,
     "by_repo": [
       {
         "repo": "bootscore/bootscore",
@@ -31,10 +31,18 @@
       },
       {
         "repo": "wp-cli/wp-cli",
-        "stars": 5194,
+        "stars": 5195,
         "total": 1,
         "merged": 1,
         "open": 0,
+        "closed": 0
+      },
+      {
+        "repo": "woocommerce/woocommerce-gateway-stripe",
+        "stars": 294,
+        "total": 2,
+        "merged": 1,
+        "open": 1,
         "closed": 0
       },
       {
@@ -71,7 +79,7 @@
       },
       {
         "repo": "WordPress/wordpress-develop",
-        "stars": 3539,
+        "stars": 3540,
         "total": 1,
         "merged": 0,
         "open": 0,
@@ -119,7 +127,7 @@
       },
       {
         "repo": "johngodley/redirection",
-        "stars": 643,
+        "stars": 644,
         "total": 1,
         "merged": 0,
         "open": 0,
@@ -192,14 +200,6 @@
       {
         "repo": "codesnippetspro/code-snippets",
         "stars": 351,
-        "total": 2,
-        "merged": 0,
-        "open": 2,
-        "closed": 0
-      },
-      {
-        "repo": "woocommerce/woocommerce-gateway-stripe",
-        "stars": 294,
         "total": 2,
         "merged": 0,
         "open": 2,
@@ -305,9 +305,9 @@
       "Feature": 1
     },
     "open_review_states": {
-      "Awaiting Review": 35,
-      "Review Required": 34,
-      "Changes Requested": 1,
+      "Awaiting Review": 34,
+      "Review Required": 33,
+      "Changes Requested": 2,
       "Approved": 1
     },
     "closed_outcomes": {
@@ -333,6 +333,40 @@
     "Automattic/jetpack#56645"
   ],
   "contributions": [
+    {
+      "id": "woocommerce/woocommerce-gateway-stripe#6368",
+      "repo": "woocommerce/woocommerce-gateway-stripe",
+      "repo_stars": 294,
+      "repo_description": "The official Stripe Payment Gateway for WooCommerce",
+      "number": 6368,
+      "title": "Use currency decimal places for Stripe Dashboard refund amounts",
+      "url": "https://github.com/woocommerce/woocommerce-gateway-stripe/pull/6368",
+      "state": "MERGED",
+      "is_draft": false,
+      "created_at": "2026-12-27",
+      "merged_at": "2026-12-31",
+      "closed_at": "2026-12-31",
+      "additions": 108,
+      "deletions": 27,
+      "changed_files": 4,
+      "merged_by": "daledupreez",
+      "review_decision": "APPROVED",
+      "comments_count": 2,
+      "labels": [],
+      "issues": [
+        {
+          "number": 6366,
+          "title": "Dashboard refunds in three-decimal currencies are recorded ten times too high",
+          "url": "https://github.com/woocommerce/woocommerce-gateway-stripe/issues/6366"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "WC_Stripe_Webhook_Handler divided refund amounts by 100 for every currency that is not zero-decimal. Three-decimal currencies (BHD, JOD, KWD, OMR, TND) use 1000 minor units, so a KWD refund of 5.000 was recorded as 50.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
     {
       "id": "rocklobster-in/contact-form-7#1982",
       "repo": "rocklobster-in/contact-form-7",
@@ -568,7 +602,7 @@
     {
       "id": "johngodley/redirection#4323",
       "repo": "johngodley/redirection",
-      "repo_stars": 643,
+      "repo_stars": 644,
       "repo_description": "Manage all your WordPress 301 redirects and monitor 404 errors",
       "number": 4323,
       "title": "Fix .htaccess rules for error actions without a target",
@@ -1795,9 +1829,10 @@
       "deletions": 1,
       "changed_files": 4,
       "merged_by": null,
-      "review_decision": null,
+      "review_decision": "CHANGES_REQUESTED",
       "comments_count": 1,
       "labels": [
+        "[Status] Needs Author Reply",
         "OSS Citizen",
         "[Package] Jetpack mu wpcom",
         "[Tests] Includes Tests",
@@ -1820,7 +1855,7 @@
     {
       "id": "wp-cli/wp-cli#6572",
       "repo": "wp-cli/wp-cli",
-      "repo_stars": 5194,
+      "repo_stars": 5195,
       "repo_description": "⚙️ WP-CLI framework",
       "number": 6572,
       "title": "Fix alias regex character range",
@@ -2132,40 +2167,6 @@
       ],
       "category": "Security",
       "approach": "When creating or updating a payment intent fails, the WC_Stripe_Exception message was print_r( $payment_intent, true ).",
-      "impact": null,
-      "outcome": null,
-      "outcome_note": null,
-      "featured": false
-    },
-    {
-      "id": "woocommerce/woocommerce-gateway-stripe#6368",
-      "repo": "woocommerce/woocommerce-gateway-stripe",
-      "repo_stars": 294,
-      "repo_description": "The official Stripe Payment Gateway for WooCommerce",
-      "number": 6368,
-      "title": "Use currency decimal places for Stripe Dashboard refund amounts",
-      "url": "https://github.com/woocommerce/woocommerce-gateway-stripe/pull/6368",
-      "state": "OPEN",
-      "is_draft": false,
-      "created_at": "2026-12-27",
-      "merged_at": null,
-      "closed_at": null,
-      "additions": 108,
-      "deletions": 27,
-      "changed_files": 4,
-      "merged_by": null,
-      "review_decision": "REVIEW_REQUIRED",
-      "comments_count": 2,
-      "labels": [],
-      "issues": [
-        {
-          "number": 6366,
-          "title": "Dashboard refunds in three-decimal currencies are recorded ten times too high",
-          "url": "https://github.com/woocommerce/woocommerce-gateway-stripe/issues/6366"
-        }
-      ],
-      "category": "Enhancement",
-      "approach": "WC_Stripe_Webhook_Handler divided refund amounts by 100 for every currency that is not zero-decimal. Three-decimal currencies (BHD, JOD, KWD, OMR, TND) use 1000 minor units, so a KWD refund of 5.000 was recorded as 50.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -3239,7 +3240,7 @@
     {
       "id": "WordPress/wordpress-develop#12419",
       "repo": "WordPress/wordpress-develop",
-      "repo_stars": 3539,
+      "repo_stars": 3540,
       "repo_description": "WordPress Develop, Git-ified. Synced from git://develop.git.wordpress.org/, including branches and tags! This repository is just a mirror of the WordPress subversion repository. Please include a link to a pre-existing ticket on https://core.trac.wordpress.org/ with every pull request.",
       "number": 12419,
       "title": "Formatting: Convert non-breaking spaces to hyphens in all contexts in sanitize_title_with_dashes()",
