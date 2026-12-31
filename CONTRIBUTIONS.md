@@ -1,8 +1,8 @@
 # Complete Open Source Contributions Ledger
 
-Auto-synced on **2026-12-30** for [`anisur2805`](https://github.com/anisur2805). Excludes personal and private repositories.
+Auto-synced on **2026-12-31** for [`anisur2805`](https://github.com/anisur2805). Excludes personal and private repositories.
 
-- **Merged:** 6 · **Open:** 72 · **Closed:** 18 · **Total:** 96 across 34 repositories
+- **Merged:** 6 · **Open:** 71 · **Closed:** 19 · **Total:** 96 across 34 repositories
 
 ## Merged (6)
 
@@ -17,7 +17,7 @@ Auto-synced on **2026-12-30** for [`anisur2805`](https://github.com/anisur2805).
 
 ## Open / Pending Review
 
-Total open: **72** (sorted by newest first).
+Total open: **71** (sorted by newest first).
 
 | Opened | Repository | PR | Review | Issue | Category | Diff | Approach |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -83,8 +83,7 @@ Total open: **72** (sorted by newest first).
 | 2026-12-11 | [elementor/elementor](https://github.com/elementor/elementor) | [#38701](https://github.com/elementor/elementor/pull/38701) fix(Counter): Keep a zero ending number in Markdown output | Review Required | [#38584](https://github.com/elementor/elementor/issues/38584) | Bug Fix | `+57/-2` | Fixes a bug where a Counter with an ending number of 0 rendered no number in its Markdown output. Widget_Counter::render_markdown() used empty() on the combined value and the default array_filter() on the parts. |
 | 2026-12-11 | [Yoast/wordpress-seo](https://github.com/Yoast/wordpress-seo) | [#23935](https://github.com/Yoast/wordpress-seo/pull/23935) fix: hide restricted meta from autosave REST responses | Awaiting Review | [#23930](https://github.com/Yoast/wordpress-seo/issues/23930) | Security | `+7/-1` | `hide_meta_from_unauthorized_rest_response()` only hooked `rest_prepare_{post_type}`, missing `rest_prepare_autosave`. Authors without `wpseo_edit_advanced_metadata` received restricted fields in autosave payloads, causing subsequent saves to fail with `403 rest_cannot_update`. |
 | 2026-12-11 | [WordPress/plugin-check](https://github.com/WordPress/plugin-check) | [#1582](https://github.com/WordPress/plugin-check/pull/1582) Don't report React 19's react-dom as a pre-19 bundle | Review Required | [#1548](https://github.com/WordPress/plugin-check/issues/1548) | Bug Fix | `+54/-1` | React 19's react-dom client is no longer reported as inlined_react_dom. React 19's renderer still declares the React 18 element symbol ("react.element") so it can recognize elements created by an older React and fail… |
-| 2026-12-11 | [WordPress/gutenberg](https://github.com/WordPress/gutenberg) | [#88476](https://github.com/WordPress/gutenberg/pull/88476) Block Supports: Allow CSS math functions in block gap values | Changes Requested | [#88467](https://github.com/WordPress/gutenberg/issues/88467) | Feature / Enhancement | `+132/-19` | Allows calc(), min(), max() and clamp() in block gap values. gutenberg_sanitize_block_gap_value() rejected any value containing (, except a bare var(--x). |
-| 2026-12-10 | [johngodley/redirection](https://github.com/johngodley/redirection) | [#4323](https://github.com/johngodley/redirection/pull/4323) Fix .htaccess rules for error actions without a target | Awaiting Review | [#4322](https://github.com/johngodley/redirection/issues/4322) | Bug Fix | `+72/-1` | `HtaccessRuleBuilder::add_url()` skipped any rule with an empty `$target_url`, dropping error actions like `410 Gone` / `403` even though `HtaccessTargetBuilder` already supported them. Allowed error actions through while keeping the target requirement for redirects, with unit tests. |
+| 2026-12-11 | [WordPress/gutenberg](https://github.com/WordPress/gutenberg) | [#88476](https://github.com/WordPress/gutenberg/pull/88476) Block Supports: Allow CSS math functions in block gap values | Changes Requested | [#88467](https://github.com/WordPress/gutenberg/issues/88467) | Bug Fix | `+132/-19` | Replaced strip-then-check sanitization in `gutenberg_sanitize_block_gap_value()` with whole-value validation (`^[\w\s.,%+*/(),-]+$`, no `/*`, balanced parentheses, allowlisted `calc`/`clamp`/`min`/`max`/`var` functions), plus quote-injection and Grid `fallback_gap_value` tests. |
 | 2026-12-09 | [johnbillion/query-monitor](https://github.com/johnbillion/query-monitor) | [#1216](https://github.com/johnbillion/query-monitor/pull/1216) Don't suppress doing_it_wrong errors on REST, JSON and AJAX requests | Awaiting Review | [#1079](https://github.com/johnbillion/query-monitor/issues/1079) | Bug Fix | `+28/-1` | `QM_Collector_Doing_It_Wrong::maybe_prevent_error()` suppressed `*_trigger_error` hooks for users with `view_query_monitor` even on REST, JSON, and AJAX requests where QM cannot render. Scoped suppression to HTML requests where QM displays output. |
 | 2026-12-08 | [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce) | [#71976](https://github.com/woocommerce/woocommerce/pull/71976) Fix vertical alignment of Checkout radio inputs | Awaiting Review | [#71749](https://github.com/woocommerce/woocommerce/issues/71749) | Bug Fix | `+40/-4` | Centres the Checkout shipping and payment radio inputs on the first line of their labels. |
 | 2026-12-05 | [WordPress/gutenberg](https://github.com/WordPress/gutenberg) | [#88056](https://github.com/WordPress/gutenberg/pull/88056) Docs: Split the Interactivity API reference into focused pages | Review Required | [#62920](https://github.com/WordPress/gutenberg/issues/62920) | Docs | `+949/-813` | Splits the Interactivity API "Directives and Store" reference page (~1,600 lines) into five pages under docs/reference-guides/interactivity-api/, each dedicated to one topic. |
@@ -96,10 +95,11 @@ Total open: **72** (sorted by newest first).
 
 ## Closed / Not Merged
 
-Total closed: **18**.
+Total closed: **19**.
 
 | Closed | Repository | PR | Issue | Outcome | Notes |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-30 | [johngodley/redirection](https://github.com/johngodley/redirection) | [#4323](https://github.com/johngodley/redirection/pull/4323) Fix .htaccess rules for error actions without a target | [#4322](https://github.com/johngodley/redirection/issues/4322) | Repo Disabled PRs | Closed by @johngodley on 2026-12-30 after disabling PRs on the repository due to high volume of agent-generated PRs; asked contributors to open issues instead. |
 | 2026-12-30 | [WordPress/gutenberg](https://github.com/WordPress/gutenberg) | [#89188](https://github.com/WordPress/gutenberg/pull/89188) Block Patterns List: Defer and unmount offscreen pattern previews | [#75019](https://github.com/WordPress/gutenberg/issues/75019) | Needs Repro / Existing PR | Maintainers noted an existing pagination PR (#85233) and requested confirming whether the reported iOS crash still reproduces on latest Gutenberg. |
 | 2026-12-30 | [WordPress/gutenberg](https://github.com/WordPress/gutenberg) | [#89176](https://github.com/WordPress/gutenberg/pull/89176) Code: Strip wrapping <code> tag when transforming from Paragraph | [#46219](https://github.com/WordPress/gutenberg/issues/46219) | Intentional / Won't Fix | Closed following maintainer consensus on #46219 to treat nested `<code>` markup as valid and leave it unchanged. |
 | 2026-12-28 | [WordPress/gutenberg](https://github.com/WordPress/gutenberg) | [#87966](https://github.com/WordPress/gutenberg/pull/87966) Docs: Document registering custom entities in @wordpress/core-data | [#59325](https://github.com/WordPress/gutenberg/issues/59325) | Superseded | After maintainer retargeted to #59325, discovered an earlier open PR (#68802) modifying the same section of `packages/core-data/README.md`. Closed voluntarily to avoid duplicate work. |

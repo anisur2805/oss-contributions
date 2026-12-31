@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T13:09:01+00:00",
-  "updated_date": "2026-12-30",
+  "generated_at": "2026-12-31T05:00:55+00:00",
+  "updated_date": "2026-12-31",
   "author": {
     "github": "anisur2805",
     "wordpress_org": "anisur8294",
@@ -13,8 +13,8 @@
   "summary": {
     "total": 96,
     "merged": 6,
-    "open": 72,
-    "closed": 18,
+    "open": 71,
+    "closed": 19,
     "repositories": 34,
     "additions": 8068,
     "deletions": 1596,
@@ -31,7 +31,7 @@
       },
       {
         "repo": "wp-cli/wp-cli",
-        "stars": 5195,
+        "stars": 5194,
         "total": 1,
         "merged": 1,
         "open": 0,
@@ -47,7 +47,7 @@
       },
       {
         "repo": "WordPress/gutenberg",
-        "stars": 11810,
+        "stars": 11812,
         "total": 14,
         "merged": 0,
         "open": 7,
@@ -55,7 +55,7 @@
       },
       {
         "repo": "woocommerce/woocommerce",
-        "stars": 10658,
+        "stars": 10656,
         "total": 4,
         "merged": 0,
         "open": 3,
@@ -71,7 +71,7 @@
       },
       {
         "repo": "WordPress/wordpress-develop",
-        "stars": 3541,
+        "stars": 3539,
         "total": 1,
         "merged": 0,
         "open": 0,
@@ -79,7 +79,7 @@
       },
       {
         "repo": "Yoast/wordpress-seo",
-        "stars": 2042,
+        "stars": 2040,
         "total": 1,
         "merged": 0,
         "open": 1,
@@ -122,8 +122,8 @@
         "stars": 643,
         "total": 1,
         "merged": 0,
-        "open": 1,
-        "closed": 0
+        "open": 0,
+        "closed": 1
       },
       {
         "repo": "Automattic/wp-super-cache",
@@ -143,7 +143,7 @@
       },
       {
         "repo": "WordPress/ai",
-        "stars": 418,
+        "stars": 419,
         "total": 1,
         "merged": 0,
         "open": 1,
@@ -183,7 +183,7 @@
       },
       {
         "repo": "rocklobster-in/contact-form-7",
-        "stars": 364,
+        "stars": 362,
         "total": 2,
         "merged": 0,
         "open": 2,
@@ -295,17 +295,17 @@
       }
     ],
     "by_category": {
-      "Bug Fix": 42,
+      "Bug Fix": 43,
       "Enhancement": 28,
       "Performance": 10,
       "Security": 5,
       "Docs": 5,
-      "Feature / Enhancement": 4,
+      "Feature / Enhancement": 3,
       "Accessibility": 1,
       "Feature": 1
     },
     "open_review_states": {
-      "Awaiting Review": 36,
+      "Awaiting Review": 35,
       "Review Required": 34,
       "Changes Requested": 1,
       "Approved": 1
@@ -315,6 +315,7 @@
       "Intentional / Won't Fix": 2,
       "Closed Without Merge": 2,
       "Stale / Closed": 2,
+      "Repo Disabled PRs": 1,
       "Needs Repro / Existing PR": 1,
       "Fixed Upstream": 1,
       "Superseded by Own PR": 1,
@@ -325,17 +326,17 @@
     "wp-cli/wp-cli#6572",
     "woocommerce/woocommerce-google-analytics-integration#774",
     "bootscore/bootscore#703",
+    "WordPress/gutenberg#88476",
     "Yoast/wordpress-seo#23935",
     "woocommerce/woocommerce#72756",
     "johnbillion/query-monitor#1216",
-    "Automattic/jetpack#56645",
-    "johngodley/redirection#4323"
+    "Automattic/jetpack#56645"
   ],
   "contributions": [
     {
       "id": "rocklobster-in/contact-form-7#1982",
       "repo": "rocklobster-in/contact-form-7",
-      "repo_stars": 364,
+      "repo_stars": 362,
       "repo_description": "Contact Form 7 - Just another contact form plugin for WordPress.",
       "number": 1982,
       "title": "Use submitted page URL before HTTP_REFERER for [_url]",
@@ -562,6 +563,40 @@
       "impact": null,
       "outcome": null,
       "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "johngodley/redirection#4323",
+      "repo": "johngodley/redirection",
+      "repo_stars": 643,
+      "repo_description": "Manage all your WordPress 301 redirects and monitor 404 errors",
+      "number": 4323,
+      "title": "Fix .htaccess rules for error actions without a target",
+      "url": "https://github.com/johngodley/redirection/pull/4323",
+      "state": "CLOSED",
+      "is_draft": false,
+      "created_at": "2026-12-10",
+      "merged_at": null,
+      "closed_at": "2026-12-30",
+      "additions": 72,
+      "deletions": 1,
+      "changed_files": 3,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 2,
+      "labels": [],
+      "issues": [
+        {
+          "number": 4322,
+          "title": "Bug: 410 Gone redirects are not written to the .htaccess file in the Apache group",
+          "url": "https://github.com/johngodley/redirection/issues/4322"
+        }
+      ],
+      "category": "Bug Fix",
+      "approach": "`HtaccessRuleBuilder::add_url()` skipped any rule with an empty `$target_url`, dropping error actions like `410 Gone` / `403` even though `HtaccessTargetBuilder` already supported them. Allowed error actions through while keeping the target requirement for redirects, with unit tests.",
+      "impact": null,
+      "outcome": "Repo Disabled PRs",
+      "outcome_note": "Closed by @johngodley on 2026-12-30 after disabling PRs on the repository due to high volume of agent-generated PRs; asked contributors to open issues instead.",
       "featured": false
     },
     {
@@ -839,7 +874,7 @@
     {
       "id": "WordPress/gutenberg#89188",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11810,
+      "repo_stars": 11812,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 89188,
       "title": "Block Patterns List: Defer and unmount offscreen pattern previews",
@@ -878,7 +913,7 @@
     {
       "id": "WordPress/gutenberg#89187",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11810,
+      "repo_stars": 11812,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 89187,
       "title": "Command Palette: Hide duplicate Transform to Group command",
@@ -918,7 +953,7 @@
     {
       "id": "WordPress/gutenberg#89176",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11810,
+      "repo_stars": 11812,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 89176,
       "title": "Code: Strip wrapping <code> tag when transforming from Paragraph",
@@ -1060,7 +1095,7 @@
     {
       "id": "woocommerce/woocommerce#72757",
       "repo": "woocommerce/woocommerce",
-      "repo_stars": 10658,
+      "repo_stars": 10656,
       "repo_description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
       "number": 72757,
       "title": "Replace deprecated unload listeners with pagehide in CES and email editor",
@@ -1097,7 +1132,7 @@
     {
       "id": "woocommerce/woocommerce#72756",
       "repo": "woocommerce/woocommerce",
-      "repo_stars": 10658,
+      "repo_stars": 10656,
       "repo_description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
       "number": 72756,
       "title": "Bound FilterData product IDs object cache and hit empty results",
@@ -1134,7 +1169,7 @@
     {
       "id": "rocklobster-in/contact-form-7#1981",
       "repo": "rocklobster-in/contact-form-7",
-      "repo_stars": 364,
+      "repo_stars": 362,
       "repo_description": "Contact Form 7 - Just another contact form plugin for WordPress.",
       "number": 1981,
       "title": "Turnstile: Preserve async strategy on cloudflare-turnstile script",
@@ -1785,7 +1820,7 @@
     {
       "id": "wp-cli/wp-cli#6572",
       "repo": "wp-cli/wp-cli",
-      "repo_stars": 5195,
+      "repo_stars": 5194,
       "repo_description": "⚙️ WP-CLI framework",
       "number": 6572,
       "title": "Fix alias regex character range",
@@ -1927,7 +1962,7 @@
     {
       "id": "WordPress/gutenberg#89137",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11810,
+      "repo_stars": 11812,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 89137,
       "title": "Global Styles: keep style and layout changes in Dimensions panel",
@@ -1963,7 +1998,7 @@
     {
       "id": "WordPress/gutenberg#89136",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11810,
+      "repo_stars": 11812,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 89136,
       "title": "api-fetch: retry nonce refresh for unparsed 403 responses",
@@ -2000,7 +2035,7 @@
     {
       "id": "WordPress/gutenberg#87966",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11810,
+      "repo_stars": 11812,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 87966,
       "title": "Docs: Document registering custom entities in @wordpress/core-data",
@@ -2377,7 +2412,7 @@
     {
       "id": "WordPress/ai#1602",
       "repo": "WordPress/ai",
-      "repo_stars": 418,
+      "repo_stars": 419,
       "repo_description": "AI features and experiments for WordPress. Modular framework for testing AI capabilities.",
       "number": 1602,
       "title": "Markdown Feeds: name the archive in the feed heading",
@@ -2707,7 +2742,7 @@
     {
       "id": "Yoast/wordpress-seo#23935",
       "repo": "Yoast/wordpress-seo",
-      "repo_stars": 2042,
+      "repo_stars": 2040,
       "repo_description": "Yoast SEO for WordPress",
       "number": 23935,
       "title": "fix: hide restricted meta from autosave REST responses",
@@ -2777,7 +2812,7 @@
     {
       "id": "WordPress/gutenberg#88481",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11810,
+      "repo_stars": 11812,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 88481,
       "title": "Code block: Keep backticks as text",
@@ -2814,7 +2849,7 @@
     {
       "id": "WordPress/gutenberg#88476",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11810,
+      "repo_stars": 11812,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 88476,
       "title": "Block Supports: Allow CSS math functions in block gap values",
@@ -2841,43 +2876,9 @@
           "url": "https://github.com/WordPress/gutenberg/issues/88467"
         }
       ],
-      "category": "Feature / Enhancement",
-      "approach": "Allows calc(), min(), max() and clamp() in block gap values. gutenberg_sanitize_block_gap_value() rejected any value containing (, except a bare var(--x).",
-      "impact": null,
-      "outcome": null,
-      "outcome_note": null,
-      "featured": false
-    },
-    {
-      "id": "johngodley/redirection#4323",
-      "repo": "johngodley/redirection",
-      "repo_stars": 643,
-      "repo_description": "Manage all your WordPress 301 redirects and monitor 404 errors",
-      "number": 4323,
-      "title": "Fix .htaccess rules for error actions without a target",
-      "url": "https://github.com/johngodley/redirection/pull/4323",
-      "state": "OPEN",
-      "is_draft": false,
-      "created_at": "2026-12-10",
-      "merged_at": null,
-      "closed_at": null,
-      "additions": 72,
-      "deletions": 1,
-      "changed_files": 3,
-      "merged_by": null,
-      "review_decision": null,
-      "comments_count": 1,
-      "labels": [],
-      "issues": [
-        {
-          "number": 4322,
-          "title": "Bug: 410 Gone redirects are not written to the .htaccess file in the Apache group",
-          "url": "https://github.com/johngodley/redirection/issues/4322"
-        }
-      ],
       "category": "Bug Fix",
-      "approach": "`HtaccessRuleBuilder::add_url()` skipped any rule with an empty `$target_url`, dropping error actions like `410 Gone` / `403` even though `HtaccessTargetBuilder` already supported them. Allowed error actions through while keeping the target requirement for redirects, with unit tests.",
-      "impact": "Restores Apache `.htaccess` generation for error actions without a redirect target.",
+      "approach": "Replaced strip-then-check sanitization in `gutenberg_sanitize_block_gap_value()` with whole-value validation (`^[\\w\\s.,%+*/(),-]+$`, no `/*`, balanced parentheses, allowlisted `calc`/`clamp`/`min`/`max`/`var` functions), plus quote-injection and Grid `fallback_gap_value` tests.",
+      "impact": "Allows CSS math functions in block gap and `theme.json` Grid column math while preventing CSS injection; all CI checks passing.",
       "outcome": null,
       "outcome_note": null,
       "featured": true
@@ -2919,7 +2920,7 @@
     {
       "id": "woocommerce/woocommerce#71979",
       "repo": "woocommerce/woocommerce",
-      "repo_stars": 10658,
+      "repo_stars": 10656,
       "repo_description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
       "number": 71979,
       "title": "Fix HPOS sync overwriting multi-value order meta",
@@ -2990,7 +2991,7 @@
     {
       "id": "WordPress/gutenberg#88307",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11810,
+      "repo_stars": 11812,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 88307,
       "title": "Calendar: don't throw on unsupported timeZone values",
@@ -3027,7 +3028,7 @@
     {
       "id": "WordPress/gutenberg#88217",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11810,
+      "repo_stars": 11812,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 88217,
       "title": "Comments block: don't render for password-protected posts",
@@ -3064,7 +3065,7 @@
     {
       "id": "woocommerce/woocommerce#71976",
       "repo": "woocommerce/woocommerce",
-      "repo_stars": 10658,
+      "repo_stars": 10656,
       "repo_description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
       "number": 71976,
       "title": "Fix vertical alignment of Checkout radio inputs",
@@ -3101,7 +3102,7 @@
     {
       "id": "WordPress/gutenberg#88056",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11810,
+      "repo_stars": 11812,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 88056,
       "title": "Docs: Split the Interactivity API reference into focused pages",
@@ -3138,7 +3139,7 @@
     {
       "id": "WordPress/gutenberg#87968",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11810,
+      "repo_stars": 11812,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 87968,
       "title": "Docs: Import createRoot from @wordpress/element in guides",
@@ -3168,7 +3169,7 @@
     {
       "id": "WordPress/gutenberg#87967",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11810,
+      "repo_stars": 11812,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 87967,
       "title": "Docs: Add a guide for moving away from meta boxes",
@@ -3238,7 +3239,7 @@
     {
       "id": "WordPress/wordpress-develop#12419",
       "repo": "WordPress/wordpress-develop",
-      "repo_stars": 3541,
+      "repo_stars": 3539,
       "repo_description": "WordPress Develop, Git-ified. Synced from git://develop.git.wordpress.org/, including branches and tags! This repository is just a mirror of the WordPress subversion repository. Please include a link to a pre-existing ticket on https://core.trac.wordpress.org/ with every pull request.",
       "number": 12419,
       "title": "Formatting: Convert non-breaking spaces to hyphens in all contexts in sanitize_title_with_dashes()",
@@ -3300,7 +3301,7 @@
     {
       "id": "WordPress/gutenberg#61724",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11810,
+      "repo_stars": 11812,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 61724,
       "title": "Make the DOM ready before executing the Script",
@@ -3315,7 +3316,7 @@
       "changed_files": 2,
       "merged_by": null,
       "review_decision": "APPROVED",
-      "comments_count": 8,
+      "comments_count": 9,
       "labels": [
         "[Type] Developer Documentation",
         "[Status] Stale",

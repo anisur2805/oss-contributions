@@ -12,11 +12,11 @@
     "wp-cli/wp-cli#6572",
     "woocommerce/woocommerce-google-analytics-integration#774",
     "bootscore/bootscore#703",
+    "WordPress/gutenberg#88476",
     "Yoast/wordpress-seo#23935",
     "woocommerce/woocommerce#72756",
     "johnbillion/query-monitor#1216",
-    "Automattic/jetpack#56645",
-    "johngodley/redirection#4323"
+    "Automattic/jetpack#56645"
   ],
   "notes": {
     "wp-cli/wp-cli#6572": {
@@ -162,7 +162,13 @@
     "johngodley/redirection#4323": {
       "category": "Bug Fix",
       "approach": "`HtaccessRuleBuilder::add_url()` skipped any rule with an empty `$target_url`, dropping error actions like `410 Gone` / `403` even though `HtaccessTargetBuilder` already supported them. Allowed error actions through while keeping the target requirement for redirects, with unit tests.",
-      "impact": "Restores Apache `.htaccess` generation for error actions without a redirect target."
+      "outcome": "Repo Disabled PRs",
+      "outcome_note": "Closed by @johngodley on 2026-12-30 after disabling PRs on the repository due to high volume of agent-generated PRs; asked contributors to open issues instead."
+    },
+    "WordPress/gutenberg#88476": {
+      "category": "Bug Fix",
+      "approach": "Replaced strip-then-check sanitization in `gutenberg_sanitize_block_gap_value()` with whole-value validation (`^[\\w\\s.,%+*/(),-]+$`, no `/*`, balanced parentheses, allowlisted `calc`/`clamp`/`min`/`max`/`var` functions), plus quote-injection and Grid `fallback_gap_value` tests.",
+      "impact": "Allows CSS math functions in block gap and `theme.json` Grid column math while preventing CSS injection; all CI checks passing."
     }
   }
 }
