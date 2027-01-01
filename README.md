@@ -2,7 +2,7 @@
 
 Curated, auto-synced engineering log of public open-source pull requests by **Anisur Rahman** ([Portfolio](https://portfolio.clandevs.cc/) · [GitHub](https://github.com/anisur2805) · [WordPress.org](https://profiles.wordpress.org/anisur8294/) · [Interactive Dashboard](https://anisur2805.github.io/oss-contributions/)).
 
-![Merged PRs](https://img.shields.io/badge/Merged-15-2da44e?style=flat-square) ![Open PRs](https://img.shields.io/badge/Open-68-d29922?style=flat-square) ![Closed PRs](https://img.shields.io/badge/Closed-19-6e7781?style=flat-square) ![Repositories](https://img.shields.io/badge/Repos-37-0969da?style=flat-square) ![Last Synced](https://img.shields.io/badge/Synced-2027-01-01-57606a?style=flat-square)
+![Merged PRs](https://img.shields.io/badge/Merged-15-2da44e?style=flat-square) ![Open PRs](https://img.shields.io/badge/Open-85-d29922?style=flat-square) ![Closed PRs](https://img.shields.io/badge/Closed-19-6e7781?style=flat-square) ![Repositories](https://img.shields.io/badge/Repos-46-0969da?style=flat-square) ![Last Synced](https://img.shields.io/badge/Synced-2027-01-01-57606a?style=flat-square)
 
 > **Scope & Transparency:** Only **public external repositories** are counted. Personal repos (`anisur2805/*`) and private repositories are excluded. Every PR status, diff stat, and issue link is synced directly from the GitHub GraphQL API. See [`APPROACH.md`](APPROACH.md) for engineering methodology and [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) for the complete ledger.
 
@@ -10,11 +10,11 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 
 | Metric | Value |
 | --- | ---: |
-| Total External Public PRs | **102** |
+| Total External Public PRs | **119** |
 | Merged | **15** |
-| Open (Pending Review) | **68** |
+| Open (Pending Review) | **85** |
 | Closed (Not Merged) | **19** |
-| Repositories Contributed To | **37** |
+| Repositories Contributed To | **46** |
 | Lines Changed (Merged) | `+902 / -440` |
 
 ## Highlighted Work
@@ -107,21 +107,21 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 | [woocommerce/action-scheduler](https://github.com/woocommerce/action-scheduler) | 729 | 1 | 0 | 0 | 1 |
 | [johngodley/redirection](https://github.com/johngodley/redirection) | 644 | 1 | 0 | 0 | 1 |
 | [WebDevStudios/custom-post-type-ui](https://github.com/WebDevStudios/custom-post-type-ui) | 640 | 3 | 0 | 3 | 0 |
-| [Automattic/wp-super-cache](https://github.com/Automattic/wp-super-cache) | 436 | 1 | 0 | 1 | 0 |
+| [siteorigin/siteorigin-panels](https://github.com/siteorigin/siteorigin-panels) | 619 | 1 | 0 | 1 | 0 |
+| [Automattic/wp-super-cache](https://github.com/Automattic/wp-super-cache) | 436 | 3 | 0 | 3 | 0 |
 | [WordPress/create-block-theme](https://github.com/WordPress/create-block-theme) | 425 | 1 | 0 | 1 | 0 |
 | [WordPress/ai](https://github.com/WordPress/ai) | 419 | 1 | 0 | 1 | 0 |
-| [polylang/polylang](https://github.com/polylang/polylang) | 394 | 3 | 0 | 3 | 0 |
 
-*Showing top 20 of 37 repositories. Full breakdown in [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) and [`data/contributions.json`](data/contributions.json).*
+*Showing top 20 of 46 repositories. Full breakdown in [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) and [`data/contributions.json`](data/contributions.json).*
 
-## Open / Pending Review (68)
+## Open / Pending Review (85)
 
-Currently **68** open PRs across major WordPress & WooCommerce ecosystem repositories (including `WordPress/gutenberg`, `woocommerce/woocommerce`, `elementor/elementor`, `Automattic/jetpack`, `Yoast/wordpress-seo`, `johnbillion/query-monitor`, `johngodley/redirection`, `Automattic/wp-super-cache`, and more).
+Currently **85** open PRs across major WordPress & WooCommerce ecosystem repositories (including `WordPress/gutenberg`, `woocommerce/woocommerce`, `elementor/elementor`, `Automattic/jetpack`, `Yoast/wordpress-seo`, `johnbillion/query-monitor`, `johngodley/redirection`, `Automattic/wp-super-cache`, and more).
 
 | Review / Draft State | Count |
 | --- | ---: |
-| Awaiting Review | 39 |
-| Review Required | 26 |
+| Awaiting Review | 52 |
+| Review Required | 30 |
 | Changes Requested | 2 |
 | Approved | 1 |
 

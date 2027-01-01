@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:27:22+00:00",
+  "generated_at": "2027-01-01T09:58:53+00:00",
   "updated_date": "2027-01-01",
   "author": {
     "github": "anisur2805",
@@ -11,13 +11,13 @@
     "location": "Dhaka, Bangladesh"
   },
   "summary": {
-    "total": 102,
+    "total": 119,
     "merged": 15,
-    "open": 68,
+    "open": 85,
     "closed": 19,
-    "repositories": 37,
-    "additions": 8593,
-    "deletions": 1828,
+    "repositories": 46,
+    "additions": 8686,
+    "deletions": 1875,
     "merged_additions": 902,
     "merged_deletions": 440,
     "by_repo": [
@@ -150,11 +150,19 @@
         "closed": 0
       },
       {
-        "repo": "Automattic/wp-super-cache",
-        "stars": 436,
+        "repo": "siteorigin/siteorigin-panels",
+        "stars": 619,
         "total": 1,
         "merged": 0,
         "open": 1,
+        "closed": 0
+      },
+      {
+        "repo": "Automattic/wp-super-cache",
+        "stars": 436,
+        "total": 3,
+        "merged": 0,
+        "open": 3,
         "closed": 0
       },
       {
@@ -216,14 +224,22 @@
       {
         "repo": "codesnippetspro/code-snippets",
         "stars": 351,
+        "total": 3,
+        "merged": 0,
+        "open": 3,
+        "closed": 0
+      },
+      {
+        "repo": "10up/safe-svg",
+        "stars": 350,
         "total": 2,
         "merged": 0,
         "open": 2,
         "closed": 0
       },
       {
-        "repo": "10up/safe-svg",
-        "stars": 350,
+        "repo": "stellarwp/kadence-blocks",
+        "stars": 324,
         "total": 1,
         "merged": 0,
         "open": 1,
@@ -248,17 +264,17 @@
       {
         "repo": "litespeedtech/lscache_wp",
         "stars": 259,
-        "total": 2,
+        "total": 3,
         "merged": 0,
-        "open": 2,
+        "open": 3,
         "closed": 0
       },
       {
         "repo": "Really-Simple-Plugins/really-simple-ssl",
         "stars": 163,
-        "total": 1,
+        "total": 2,
         "merged": 0,
-        "open": 1,
+        "open": 2,
         "closed": 0
       },
       {
@@ -278,11 +294,43 @@
         "closed": 0
       },
       {
+        "repo": "Automattic/regenerate-thumbnails",
+        "stars": 136,
+        "total": 1,
+        "merged": 0,
+        "open": 1,
+        "closed": 0
+      },
+      {
+        "repo": "WPDevelopers/disable-comments",
+        "stars": 132,
+        "total": 1,
+        "merged": 0,
+        "open": 1,
+        "closed": 0
+      },
+      {
         "repo": "complianz/complianz-gdpr",
         "stars": 108,
         "total": 7,
         "merged": 0,
         "open": 7,
+        "closed": 0
+      },
+      {
+        "repo": "siteorigin/so-widgets-bundle",
+        "stars": 98,
+        "total": 1,
+        "merged": 0,
+        "open": 1,
+        "closed": 0
+      },
+      {
+        "repo": "woocommerce/woocommerce-paypal-payments",
+        "stars": 81,
+        "total": 1,
+        "merged": 0,
+        "open": 1,
         "closed": 0
       },
       {
@@ -294,12 +342,28 @@
         "closed": 1
       },
       {
+        "repo": "Yoast/duplicate-post",
+        "stars": 55,
+        "total": 1,
+        "merged": 0,
+        "open": 1,
+        "closed": 0
+      },
+      {
         "repo": "hasinhayder/wpvue",
         "stars": 30,
         "total": 1,
         "merged": 0,
         "open": 0,
         "closed": 1
+      },
+      {
+        "repo": "brainstormforce/wp-spectra",
+        "stars": 28,
+        "total": 2,
+        "merged": 0,
+        "open": 2,
+        "closed": 0
       },
       {
         "repo": "hasinhayder/image-search",
@@ -316,21 +380,29 @@
         "merged": 0,
         "open": 0,
         "closed": 1
+      },
+      {
+        "repo": "publishpress/publishpress-future",
+        "stars": 9,
+        "total": 2,
+        "merged": 0,
+        "open": 2,
+        "closed": 0
       }
     ],
     "by_category": {
-      "Bug Fix": 44,
-      "Enhancement": 30,
-      "Performance": 10,
-      "Feature / Enhancement": 6,
-      "Security": 5,
+      "Bug Fix": 48,
+      "Enhancement": 38,
+      "Performance": 13,
+      "Feature / Enhancement": 7,
+      "Security": 6,
       "Docs": 5,
       "Accessibility": 1,
       "Feature": 1
     },
     "open_review_states": {
-      "Awaiting Review": 39,
-      "Review Required": 26,
+      "Awaiting Review": 52,
+      "Review Required": 30,
       "Changes Requested": 2,
       "Approved": 1
     },
@@ -357,6 +429,346 @@
     "Automattic/jetpack#56645"
   ],
   "contributions": [
+    {
+      "id": "woocommerce/woocommerce-paypal-payments#4995",
+      "repo": "woocommerce/woocommerce-paypal-payments",
+      "repo_stars": 81,
+      "repo_description": "",
+      "number": 4995,
+      "title": "Enqueue Mini Cart buttons CSS only when the buttons render",
+      "url": "https://github.com/woocommerce/woocommerce-paypal-payments/pull/4995",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 10,
+      "deletions": 15,
+      "changed_files": 2,
+      "merged_by": null,
+      "review_decision": "REVIEW_REQUIRED",
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 4993,
+          "title": "Mini Cart Buttons CSS should not be enqueued when PayPal buttons are disabled in Mini-Cart",
+          "url": "https://github.com/woocommerce/woocommerce-paypal-payments/issues/4993"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "The Mini Cart buttons stylesheet was enqueued on every page through enqueue_block_assets, even when PayPal buttons were disabled for the Mini Cart location.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "stellarwp/kadence-blocks#1751",
+      "repo": "stellarwp/kadence-blocks",
+      "repo_stars": 324,
+      "repo_description": "Advanced Page Building Blocks for Gutenberg. Create custom column layouts, backgrounds, dual buttons, icons etc.",
+      "number": 1751,
+      "title": "Fix dark color detection for palette and hex values in Advanced Form",
+      "url": "https://github.com/stellarwp/kadence-blocks/pull/1751",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 5,
+      "deletions": 3,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 1,
+      "labels": [],
+      "issues": [
+        {
+          "number": 1747,
+          "title": "Advanced Form: light Input Background colors are detected as dark, adding kb-form-is-dark",
+          "url": "https://github.com/stellarwp/kadence-blocks/issues/1747"
+        }
+      ],
+      "category": "Bug Fix",
+      "approach": "In getReadableColor(), the palette check matched any trailing digits, so hex values like #fff8f7 were treated as palette indexes.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "siteorigin/so-widgets-bundle#2548",
+      "repo": "siteorigin/so-widgets-bundle",
+      "repo_stars": 98,
+      "repo_description": "The SiteOrigin Widgets Bundle gives you all the elements you need to build modern, responsive, and engaging website pages. Using the Widgets Bundle, you can quickly and effortlessly add buttons, sliders, heroes, maps, images, carousels, features, icons, and so much more.",
+      "number": 2548,
+      "title": "Declare SiteOrigin Widgets Bundle to the WP Consent API",
+      "url": "https://github.com/siteorigin/so-widgets-bundle/pull/2548",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 3,
+      "deletions": 0,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 1986,
+          "title": "Integrate Support for the WP Consent API Plugin",
+          "url": "https://github.com/siteorigin/so-widgets-bundle/issues/1986"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "SiteOrigin Widgets Bundle does not set cookies or collect visitor data. This adds the WP Consent API registration filter so Site Health does not list the plugin as not conforming when the WP Consent API is active.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "siteorigin/siteorigin-panels#1507",
+      "repo": "siteorigin/siteorigin-panels",
+      "repo_stars": 619,
+      "repo_description": "SiteOrigin Page Builder is a powerful content creation interface, instantly recognizable, astonishingly different. SiteOrigin Page Builder makes it easy to create responsive column-based content using the widgets you know and love. Your content will accurately adapt to all mobile devices, ensuring your site is mobile-ready.",
+      "number": 1507,
+      "title": "Apply a kses floor to block editor previews for users without unfiltered_html",
+      "url": "https://github.com/siteorigin/siteorigin-panels/pull/1507",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 3,
+      "deletions": 0,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 1488,
+          "title": "Layout Block: Audit the Editor Preview Handler for a Missing kses Floor",
+          "url": "https://github.com/siteorigin/siteorigin-panels/issues/1488"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "The Layout Block editor preview handler checked the nonce and ran process_raw_widgets() and sanitize_all(), but did not apply the kses_deep() floor that the save path applies to widgets for users without unfiltered_html.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "publishpress/publishpress-future#1846",
+      "repo": "publishpress/publishpress-future",
+      "repo_stars": 9,
+      "repo_description": "This plugin was known as \"Post Expirator\", and now it is called \"PublishPress Future\".",
+      "number": 1846,
+      "title": "Return an error when a REST future action change is refused or fails",
+      "url": "https://github.com/publishpress/publishpress-future/pull/1846",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 12,
+      "deletions": 8,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 1839,
+          "title": "REST API: a refused publishpress_future_action change returns HTTP 200",
+          "url": "https://github.com/publishpress/publishpress-future/issues/1839"
+        }
+      ],
+      "category": "Bug Fix",
+      "approach": "The REST update callback returned false when the user lacked permission or when an exception was thrown.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "publishpress/publishpress-future#1845",
+      "repo": "publishpress/publishpress-future",
+      "repo_stars": 9,
+      "repo_description": "This plugin was known as \"Post Expirator\", and now it is called \"PublishPress Future\".",
+      "number": 1845,
+      "title": "Treat missing terms as an empty list in the REST future action field",
+      "url": "https://github.com/publishpress/publishpress-future/pull/1845",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 10,
+      "deletions": 6,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 1838,
+          "title": "REST API: publishpress_future_action without terms causes a fatal error",
+          "url": "https://github.com/publishpress/publishpress-future/issues/1838"
+        }
+      ],
+      "category": "Bug Fix",
+      "approach": "",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "litespeedtech/lscache_wp#1158",
+      "repo": "litespeedtech/lscache_wp",
+      "repo_stars": 259,
+      "repo_description": "LiteSpeed Cache for WordPress",
+      "number": 1158,
+      "title": "Use the frontend path as document root when rewriting CSS URLs under WP-CLI",
+      "url": "https://github.com/litespeedtech/lscache_wp/pull/1158",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 5,
+      "deletions": 1,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 1148,
+          "title": "Relative url() paths in optimized CSS resolve against the current directory when DOCUMENT_ROOT is empty (WP-CLI)",
+          "url": "https://github.com/litespeedtech/lscache_wp/issues/1148"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "Under WP-CLI, $_SERVER['DOCUMENT_ROOT'] is empty. UriRewriter::rewrite() then resolves relative url() paths in optimized CSS against the current directory, so fonts and images get wrong paths.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "codesnippetspro/code-snippets#696",
+      "repo": "codesnippetspro/code-snippets",
+      "repo_stars": 351,
+      "repo_description": "Code Snippets WordPress Plugin",
+      "number": 696,
+      "title": "Sort active flat-file snippets by priority on single sites",
+      "url": "https://github.com/codesnippetspro/code-snippets/pull/696",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 2,
+      "deletions": 1,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 662,
+          "title": "File-based execution ignores snippet priority on single sites (snippets run in ID order)",
+          "url": "https://github.com/codesnippetspro/code-snippets/issues/662"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "With file-based execution enabled on a single site, active snippets ran in ID order and ignored their priority. Database mode runs them in priority order.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "brainstormforce/wp-spectra#165",
+      "repo": "brainstormforce/wp-spectra",
+      "repo_stars": 28,
+      "repo_description": "Power-up the Gutenberg editor with advanced and powerful blocks that help you build websites in minutes!",
+      "number": 165,
+      "title": "Treat empty cached CSS as a valid cached state",
+      "url": "https://github.com/brainstormforce/wp-spectra/pull/165",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 2,
+      "deletions": 1,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": "REVIEW_REQUIRED",
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 56,
+          "title": "Empty CSS causes repeated asset regeneration",
+          "url": "https://github.com/brainstormforce/wp-spectra/issues/56"
+        }
+      ],
+      "category": "Performance",
+      "approach": "When a page has no Spectra CSS, file_write() returns early and does not store a _uag_css_file_name. allow_assets_generation() then treats the missing file as uncached and regenerates assets on every request.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "brainstormforce/wp-spectra#164",
+      "repo": "brainstormforce/wp-spectra",
+      "repo_stars": 28,
+      "repo_description": "Power-up the Gutenberg editor with advanced and powerful blocks that help you build websites in minutes!",
+      "number": 164,
+      "title": "Remove stray byte-order marks from block CSS files",
+      "url": "https://github.com/brainstormforce/wp-spectra/pull/164",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 6,
+      "deletions": 6,
+      "changed_files": 6,
+      "merged_by": null,
+      "review_decision": "REVIEW_REQUIRED",
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 128,
+          "title": "Stray BOM in block CSS files breaks Table of Contents width (2.19.23 to 2.20.7)",
+          "url": "https://github.com/brainstormforce/wp-spectra/issues/128"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "Several block CSS files start with a UTF-8 byte-order mark. When File Generation combines them into one stylesheet, each BOM lands in the middle of the file and breaks the rule that follows it, such as the Table of…",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
     {
       "id": "awesomemotive/all-in-one-seo-pack#3243",
       "repo": "awesomemotive/all-in-one-seo-pack",
@@ -386,6 +798,40 @@
       ],
       "category": "Feature / Enhancement",
       "approach": "Adds Nano (XNO) to CURRENCY_LIST, in alphabetical order between Myanma Kyat and Namibian Dollar.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "Yoast/duplicate-post#617",
+      "repo": "Yoast/duplicate-post",
+      "repo_stars": 55,
+      "repo_description": "Yoast Duplicate Post plugin for WordPress",
+      "number": 617,
+      "title": "Slash post data before wp_update_post during Rewrite and Republish",
+      "url": "https://github.com/Yoast/duplicate-post/pull/617",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 3,
+      "deletions": 3,
+      "changed_files": 2,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 537,
+          "title": "Rewrite & Republish corrupts HTML/newlines in block content (missing wp_slash() before wp_update_post())",
+          "url": "https://github.com/Yoast/duplicate-post/issues/537"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "wp_update_post() unslashes its input. Passing the unslashed WP_Post object during Rewrite and Republish stripped escaping from block content, so HTML tags and newlines in saved block attributes were corrupted.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -494,6 +940,40 @@
       "featured": false
     },
     {
+      "id": "WPDevelopers/disable-comments#174",
+      "repo": "WPDevelopers/disable-comments",
+      "repo_stars": 132,
+      "repo_description": "Disable Comments plugin for WordPress (development version - see wordpress.org for the latest stable)",
+      "number": 174,
+      "title": "Add input schema to the get-status ability",
+      "url": "https://github.com/WPDevelopers/disable-comments/pull/174",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 4,
+      "deletions": 0,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 163,
+          "title": "disable-comments/get-status ability registers without input_schema, breaking get-ability-info in MCP clients",
+          "url": "https://github.com/WPDevelopers/disable-comments/issues/163"
+        }
+      ],
+      "category": "Feature / Enhancement",
+      "approach": "disable-comments/get-status registers without an input_schema. The MCP Adapter requires an input_schema object in get-ability-info output, and clients that validate structured content reject the response.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
       "id": "TablePress/TablePress#233",
       "repo": "TablePress/TablePress",
       "repo_stars": 295,
@@ -522,6 +1002,176 @@
       ],
       "category": "Enhancement",
       "approach": "TablePress does not set cookies or collect visitor data. This adds the WP Consent API registration filter so Site Health stops listing the plugin as not conforming when the WP Consent API is active.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "Really-Simple-Plugins/really-simple-ssl#623",
+      "repo": "Really-Simple-Plugins/really-simple-ssl",
+      "repo_stars": 163,
+      "repo_description": "Easily improve site security with WordPress Hardening, Two-Factor Authentication (2FA), Login Protection, Vulnerability Detection and SSL certificate generation.",
+      "number": 623,
+      "title": "Show the two-factor login error message",
+      "url": "https://github.com/Really-Simple-Plugins/really-simple-ssl/pull/623",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 5,
+      "deletions": 1,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 621,
+          "title": "2FA login: no error message for a wrong or rate-limited verification code",
+          "url": "https://github.com/Really-Simple-Plugins/really-simple-ssl/issues/621"
+        }
+      ],
+      "category": "Bug Fix",
+      "approach": "login_html() passes $error_msg to the login template, but the template never printed it. A wrong verification code, or a correct code rejected during the waiting period, only showed the general failed-login warning.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "Automattic/wp-super-cache#1213",
+      "repo": "Automattic/wp-super-cache",
+      "repo_stars": 436,
+      "repo_description": "A fast caching engine for WordPress.",
+      "number": 1213,
+      "title": "Keep subdirectory path when removing the port from the supercache directory",
+      "url": "https://github.com/Automattic/wp-super-cache/pull/1213",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 4,
+      "deletions": 1,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 1164,
+          "title": "Cache isn't cleared on subdirectory sites whose home URL has a port",
+          "url": "https://github.com/Automattic/wp-super-cache/issues/1164"
+        }
+      ],
+      "category": "Performance",
+      "approach": "get_supercache_dir() removed the port with /:.*$/, which also removed a subdirectory after a port ( became localhost). Cache deletion then missed the cached files.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "Automattic/wp-super-cache#1212",
+      "repo": "Automattic/wp-super-cache",
+      "repo_stars": 436,
+      "repo_description": "A fast caching engine for WordPress.",
+      "number": 1212,
+      "title": "Declare WP Super Cache to the WP Consent API",
+      "url": "https://github.com/Automattic/wp-super-cache/pull/1212",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 3,
+      "deletions": 0,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 1208,
+          "title": "Enhancement: Declare the plugin to the WP Consent API",
+          "url": "https://github.com/Automattic/wp-super-cache/issues/1208"
+        }
+      ],
+      "category": "Performance",
+      "approach": "WP Super Cache does not set cookies or collect visitor data. This adds the WP Consent API registration filter so Site Health stops listing the plugin as not conforming when the WP Consent API is active.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "Automattic/regenerate-thumbnails#163",
+      "repo": "Automattic/regenerate-thumbnails",
+      "repo_stars": 136,
+      "repo_description": "WordPress plugin for regenerating thumbnails of uploaded images. Over 1 million active users and counting.",
+      "number": 163,
+      "title": "Use the original image dimensions when checking for existing thumbnails",
+      "url": "https://github.com/Automattic/regenerate-thumbnails/pull/163",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 9,
+      "deletions": 0,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 148,
+          "title": "Check for existing images is off by 1px and always regenerates correct image",
+          "url": "https://github.com/Automattic/regenerate-thumbnails/issues/148"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "wp_get_attachment_metadata() can report the -scaled image dimensions, while WordPress generates thumbnails from the original file.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "10up/safe-svg#387",
+      "repo": "10up/safe-svg",
+      "repo_stars": 350,
+      "repo_description": "Enable SVG uploads and sanitize them to stop XML/SVG vulnerabilities in your WordPress website.",
+      "number": 387,
+      "title": "Reject files that make the SVG sanitizer throw",
+      "url": "https://github.com/10up/safe-svg/pull/387",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 7,
+      "deletions": 1,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": "REVIEW_REQUIRED",
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 340,
+          "title": "Uncaught LogicException when a non-SVG file is uploaded with an .svg extension",
+          "url": "https://github.com/10up/safe-svg/issues/340"
+        }
+      ],
+      "category": "Security",
+      "approach": "A file named with an.svg extension that is not an SVG document can make the sanitizer throw a LogicException (for example, when the document has no single root <svg> element).",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
