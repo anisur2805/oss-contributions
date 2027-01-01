@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:58:53+00:00",
+  "generated_at": "2027-01-01T17:49:32+00:00",
   "updated_date": "2027-01-01",
   "author": {
     "github": "anisur2805",
@@ -11,13 +11,13 @@
     "location": "Dhaka, Bangladesh"
   },
   "summary": {
-    "total": 119,
+    "total": 145,
     "merged": 15,
-    "open": 85,
-    "closed": 19,
-    "repositories": 46,
-    "additions": 8686,
-    "deletions": 1875,
+    "open": 109,
+    "closed": 21,
+    "repositories": 51,
+    "additions": 9178,
+    "deletions": 1941,
     "merged_additions": 902,
     "merged_deletions": 440,
     "by_repo": [
@@ -48,9 +48,9 @@
       {
         "repo": "woocommerce/woocommerce-gateway-stripe",
         "stars": 294,
-        "total": 2,
+        "total": 4,
         "merged": 1,
-        "open": 1,
+        "open": 3,
         "closed": 0
       },
       {
@@ -71,7 +71,7 @@
       },
       {
         "repo": "woocommerce/woocommerce",
-        "stars": 10657,
+        "stars": 10658,
         "total": 4,
         "merged": 0,
         "open": 3,
@@ -87,7 +87,7 @@
       },
       {
         "repo": "WordPress/wordpress-develop",
-        "stars": 3543,
+        "stars": 3545,
         "total": 1,
         "merged": 0,
         "open": 0,
@@ -96,9 +96,9 @@
       {
         "repo": "Yoast/wordpress-seo",
         "stars": 2041,
-        "total": 1,
+        "total": 2,
         "merged": 0,
-        "open": 1,
+        "open": 2,
         "closed": 0
       },
       {
@@ -118,11 +118,27 @@
         "closed": 0
       },
       {
-        "repo": "awesomemotive/easy-digital-downloads",
-        "stars": 892,
+        "repo": "AdvancedCustomFields/acf",
+        "stars": 950,
         "total": 2,
         "merged": 0,
         "open": 2,
+        "closed": 0
+      },
+      {
+        "repo": "awesomemotive/easy-digital-downloads",
+        "stars": 892,
+        "total": 3,
+        "merged": 0,
+        "open": 3,
+        "closed": 0
+      },
+      {
+        "repo": "WordPress/two-factor",
+        "stars": 833,
+        "total": 1,
+        "merged": 0,
+        "open": 1,
         "closed": 0
       },
       {
@@ -152,9 +168,9 @@
       {
         "repo": "siteorigin/siteorigin-panels",
         "stars": 619,
-        "total": 1,
+        "total": 3,
         "merged": 0,
-        "open": 1,
+        "open": 3,
         "closed": 0
       },
       {
@@ -168,14 +184,14 @@
       {
         "repo": "WordPress/create-block-theme",
         "stars": 425,
-        "total": 1,
+        "total": 3,
         "merged": 0,
-        "open": 1,
+        "open": 3,
         "closed": 0
       },
       {
         "repo": "WordPress/ai",
-        "stars": 419,
+        "stars": 420,
         "total": 1,
         "merged": 0,
         "open": 1,
@@ -208,9 +224,9 @@
       {
         "repo": "WordPress/plugin-check",
         "stars": 371,
-        "total": 2,
+        "total": 3,
         "merged": 0,
-        "open": 2,
+        "open": 3,
         "closed": 0
       },
       {
@@ -226,8 +242,8 @@
         "stars": 351,
         "total": 3,
         "merged": 0,
-        "open": 3,
-        "closed": 0
+        "open": 2,
+        "closed": 1
       },
       {
         "repo": "10up/safe-svg",
@@ -240,9 +256,9 @@
       {
         "repo": "stellarwp/kadence-blocks",
         "stars": 324,
-        "total": 1,
+        "total": 2,
         "merged": 0,
-        "open": 1,
+        "open": 2,
         "closed": 0
       },
       {
@@ -270,6 +286,22 @@
         "closed": 0
       },
       {
+        "repo": "Codeinwp/otter-blocks",
+        "stars": 201,
+        "total": 1,
+        "merged": 0,
+        "open": 1,
+        "closed": 0
+      },
+      {
+        "repo": "WPManageNinja/fluent-smtp",
+        "stars": 168,
+        "total": 2,
+        "merged": 0,
+        "open": 2,
+        "closed": 0
+      },
+      {
         "repo": "Really-Simple-Plugins/really-simple-ssl",
         "stars": 163,
         "total": 2,
@@ -280,10 +312,10 @@
       {
         "repo": "WordPress/secure-custom-fields",
         "stars": 143,
-        "total": 1,
+        "total": 2,
         "merged": 0,
         "open": 1,
-        "closed": 0
+        "closed": 1
       },
       {
         "repo": "rankmath/seo-by-rank-math",
@@ -296,17 +328,17 @@
       {
         "repo": "Automattic/regenerate-thumbnails",
         "stars": 136,
-        "total": 1,
+        "total": 2,
         "merged": 0,
-        "open": 1,
+        "open": 2,
         "closed": 0
       },
       {
         "repo": "WPDevelopers/disable-comments",
         "stars": 132,
-        "total": 1,
+        "total": 2,
         "merged": 0,
-        "open": 1,
+        "open": 2,
         "closed": 0
       },
       {
@@ -320,17 +352,25 @@
       {
         "repo": "siteorigin/so-widgets-bundle",
         "stars": 98,
-        "total": 1,
+        "total": 2,
         "merged": 0,
-        "open": 1,
+        "open": 2,
+        "closed": 0
+      },
+      {
+        "repo": "WordPress/wordpress-importer",
+        "stars": 90,
+        "total": 3,
+        "merged": 0,
+        "open": 3,
         "closed": 0
       },
       {
         "repo": "woocommerce/woocommerce-paypal-payments",
         "stars": 81,
-        "total": 1,
+        "total": 3,
         "merged": 0,
-        "open": 1,
+        "open": 3,
         "closed": 0
       },
       {
@@ -384,30 +424,32 @@
       {
         "repo": "publishpress/publishpress-future",
         "stars": 9,
-        "total": 2,
+        "total": 3,
         "merged": 0,
-        "open": 2,
+        "open": 3,
         "closed": 0
       }
     ],
     "by_category": {
-      "Bug Fix": 48,
-      "Enhancement": 38,
-      "Performance": 13,
-      "Feature / Enhancement": 7,
+      "Enhancement": 54,
+      "Bug Fix": 53,
+      "Performance": 14,
+      "Feature / Enhancement": 9,
       "Security": 6,
       "Docs": 5,
-      "Accessibility": 1,
+      "Accessibility": 2,
+      "Testing / Tooling": 1,
       "Feature": 1
     },
     "open_review_states": {
-      "Awaiting Review": 52,
-      "Review Required": 30,
-      "Changes Requested": 2,
+      "Awaiting Review": 68,
+      "Review Required": 37,
+      "Changes Requested": 3,
       "Approved": 1
     },
     "closed_outcomes": {
       "Superseded": 8,
+      "Closed": 2,
       "Intentional / Won't Fix": 2,
       "Closed Without Merge": 2,
       "Stale / Closed": 2,
@@ -429,6 +471,74 @@
     "Automattic/jetpack#56645"
   ],
   "contributions": [
+    {
+      "id": "woocommerce/woocommerce-paypal-payments#4997",
+      "repo": "woocommerce/woocommerce-paypal-payments",
+      "repo_stars": 81,
+      "repo_description": "",
+      "number": 4997,
+      "title": "Declare lodash dependency for the Pay Later block inserter",
+      "url": "https://github.com/woocommerce/woocommerce-paypal-payments/pull/4997",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 1,
+      "deletions": 1,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": "REVIEW_REQUIRED",
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 4917,
+          "title": "Missing Lodash dependency in Pay Later block editor inserter — v4.2.2",
+          "url": "https://github.com/woocommerce/woocommerce-paypal-payments/issues/4917"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "The Pay Later cart block inserter script uses lodash.assign without listing lodash as a script dependency, causing Uncaught ReferenceError: lodash is not defined in the block editor. Add lodash to its dependencies.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "woocommerce/woocommerce-paypal-payments#4996",
+      "repo": "woocommerce/woocommerce-paypal-payments",
+      "repo_stars": 81,
+      "repo_description": "",
+      "number": 4996,
+      "title": "Add Switzerland to Save Payment Methods supported countries",
+      "url": "https://github.com/woocommerce/woocommerce-paypal-payments/pull/4996",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 1,
+      "deletions": 0,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": "REVIEW_REQUIRED",
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 4885,
+          "title": "Switzerland (CH) missing from save-payment-methods supported countries",
+          "url": "https://github.com/woocommerce/woocommerce-paypal-payments/issues/4885"
+        }
+      ],
+      "category": "Feature / Enhancement",
+      "approach": "Add CH to the supported countries list so Swiss merchants can enable saved payment methods. Testing: php -l modules/ppcp-save-payment-methods/services.php passes.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
     {
       "id": "woocommerce/woocommerce-paypal-payments#4995",
       "repo": "woocommerce/woocommerce-paypal-payments",
@@ -464,6 +574,108 @@
       "featured": false
     },
     {
+      "id": "woocommerce/woocommerce-gateway-stripe#6389",
+      "repo": "woocommerce/woocommerce-gateway-stripe",
+      "repo_stars": 294,
+      "repo_description": "The official Stripe Payment Gateway for WooCommerce",
+      "number": 6389,
+      "title": "Skip account cache refills during a Stripe outage",
+      "url": "https://github.com/woocommerce/woocommerce-gateway-stripe/pull/6389",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 41,
+      "deletions": 0,
+      "changed_files": 3,
+      "merged_by": null,
+      "review_decision": "REVIEW_REQUIRED",
+      "comments_count": 1,
+      "labels": [],
+      "issues": [
+        {
+          "number": 6282,
+          "title": "Outage flag is recorded but never consulted: during a Stripe outage each request re-fetches /v1/account up to ~46 times (70 s timeout each)",
+          "url": "https://github.com/woocommerce/woocommerce-gateway-stripe/issues/6282"
+        }
+      ],
+      "category": "Performance",
+      "approach": "WC_Stripe_API_Outage_Status records outages, but account cache misses kept calling /v1/account on every request. When the cache is empty and an outage is flagged, return an empty account without another request.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "woocommerce/woocommerce-gateway-stripe#6388",
+      "repo": "woocommerce/woocommerce-gateway-stripe",
+      "repo_stars": 294,
+      "repo_description": "The official Stripe Payment Gateway for WooCommerce",
+      "number": 6388,
+      "title": "Show card decline reasons on the Pay for Order page",
+      "url": "https://github.com/woocommerce/woocommerce-gateway-stripe/pull/6388",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 34,
+      "deletions": 16,
+      "changed_files": 4,
+      "merged_by": null,
+      "review_decision": "REVIEW_REQUIRED",
+      "comments_count": 1,
+      "labels": [],
+      "issues": [
+        {
+          "number": 6032,
+          "title": "Card declines on Pay for Order page show generic \"We're not able to process this payment. Please try again later.\" instead of the decline reason",
+          "url": "https://github.com/woocommerce/woocommerce-gateway-stripe/issues/6032"
+        }
+      ],
+      "category": "Feature / Enhancement",
+      "approach": "On the Pay for Order page, a failed intent replaced every error with a generic message, including issuer declines. For card_error responses, show the localized Stripe decline message from the existing error helper.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "stellarwp/kadence-blocks#1752",
+      "repo": "stellarwp/kadence-blocks",
+      "repo_stars": 324,
+      "repo_description": "Advanced Page Building Blocks for Gutenberg. Create custom column layouts, backgrounds, dual buttons, icons etc.",
+      "number": 1752,
+      "title": "Avoid array to string conversion in border style values",
+      "url": "https://github.com/stellarwp/kadence-blocks/pull/1752",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 4,
+      "deletions": 1,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 1,
+      "labels": [],
+      "issues": [
+        {
+          "number": 980,
+          "title": "PHP Warning: Array to string conversion in class-kadence-blocks-css.php:1980 (render_border_styles)",
+          "url": "https://github.com/stellarwp/kadence-blocks/issues/980"
+        }
+      ],
+      "category": "Bug Fix",
+      "approach": "get_border_value() can return an array when a border attribute has an unexpected shape, which causes Array to string conversion warnings in render_border_styles().",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
       "id": "stellarwp/kadence-blocks#1751",
       "repo": "stellarwp/kadence-blocks",
       "repo_stars": 324,
@@ -476,8 +688,8 @@
       "created_at": "2027-01-01",
       "merged_at": null,
       "closed_at": null,
-      "additions": 5,
-      "deletions": 3,
+      "additions": 6,
+      "deletions": 4,
       "changed_files": 1,
       "merged_by": null,
       "review_decision": null,
@@ -492,6 +704,40 @@
       ],
       "category": "Bug Fix",
       "approach": "In getReadableColor(), the palette check matched any trailing digits, so hex values like #fff8f7 were treated as palette indexes.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "siteorigin/so-widgets-bundle#2549",
+      "repo": "siteorigin/so-widgets-bundle",
+      "repo_stars": 98,
+      "repo_description": "The SiteOrigin Widgets Bundle gives you all the elements you need to build modern, responsive, and engaging website pages. Using the Widgets Bundle, you can quickly and effortlessly add buttons, sliders, heroes, maps, images, carousels, features, icons, and so much more.",
+      "number": 2549,
+      "title": "Keep Contact Form label settings when the label font is empty",
+      "url": "https://github.com/siteorigin/so-widgets-bundle/pull/2549",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 4,
+      "deletions": 1,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 2504,
+          "title": "Contact Form: label Color is lost when the label font is empty",
+          "url": "https://github.com/siteorigin/so-widgets-bundle/issues/2504"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "When design.labels.font is empty, get_less_variables() replaces the entire design.labels array, dropping the label color and other settings. Merge the font default into the existing label settings instead.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -532,6 +778,74 @@
       "featured": false
     },
     {
+      "id": "siteorigin/siteorigin-panels#1509",
+      "repo": "siteorigin/siteorigin-panels",
+      "repo_stars": 619,
+      "repo_description": "SiteOrigin Page Builder is a powerful content creation interface, instantly recognizable, astonishingly different. SiteOrigin Page Builder makes it easy to create responsive column-based content using the widgets you know and love. Your content will accurately adapt to all mobile devices, ensuring your site is mobile-ready.",
+      "number": 1509,
+      "title": "Avoid count and foreach errors when panels_data grids is a string",
+      "url": "https://github.com/siteorigin/siteorigin-panels/pull/1509",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 2,
+      "deletions": 2,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 1471,
+          "title": "Styles: sanitize_all() throws a fatal error when grids is a string",
+          "url": "https://github.com/siteorigin/siteorigin-panels/issues/1471"
+        }
+      ],
+      "category": "Bug Fix",
+      "approach": "panels_data_migrations() and sanitize_all() assume grids is an array. A string value reaches foreach() and count(). Add is_array() guards before iterating.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "siteorigin/siteorigin-panels#1508",
+      "repo": "siteorigin/siteorigin-panels",
+      "repo_stars": 619,
+      "repo_description": "SiteOrigin Page Builder is a powerful content creation interface, instantly recognizable, astonishingly different. SiteOrigin Page Builder makes it easy to create responsive column-based content using the widgets you know and love. Your content will accurately adapt to all mobile devices, ensuring your site is mobile-ready.",
+      "number": 1508,
+      "title": "Skip array values when building Gallery (PB) shortcode attributes",
+      "url": "https://github.com/siteorigin/siteorigin-panels/pull/1508",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 1,
+      "deletions": 1,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 1411,
+          "title": "Gallery (PB): Array to String Conversion Warning on Every Page View",
+          "url": "https://github.com/siteorigin/siteorigin-panels/issues/1411"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "Gallery (PB) passes every widget instance value to esc_attr(), including the panels_info array, which logs an Array to string conversion warning on every page view.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
       "id": "siteorigin/siteorigin-panels#1507",
       "repo": "siteorigin/siteorigin-panels",
       "repo_stars": 619,
@@ -566,6 +880,40 @@
       "featured": false
     },
     {
+      "id": "publishpress/publishpress-future#1847",
+      "repo": "publishpress/publishpress-future",
+      "repo_stars": 9,
+      "repo_description": "This plugin was known as \"Post Expirator\", and now it is called \"PublishPress Future\".",
+      "number": 1847,
+      "title": "Fill the past-due Action Scheduler notice placeholders",
+      "url": "https://github.com/publishpress/publishpress-future/pull/1847",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 9,
+      "deletions": 5,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 1788,
+          "title": "Past-due Action Scheduler notice shows raw \"%1$d\" and a broken link (bundled Action Scheduler 4.1.0)",
+          "url": "https://github.com/publishpress/publishpress-future/issues/1788"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "The bundled Action Scheduler notice passes the translated text to wp_kses() without sprintf(). The %1$d count and %2$s link stay literal. Fill both placeholders with the action count and the admin URL.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
       "id": "publishpress/publishpress-future#1846",
       "repo": "publishpress/publishpress-future",
       "repo_stars": 9,
@@ -578,8 +926,8 @@
       "created_at": "2027-01-01",
       "merged_at": null,
       "closed_at": null,
-      "additions": 12,
-      "deletions": 8,
+      "additions": 6,
+      "deletions": 2,
       "changed_files": 1,
       "merged_by": null,
       "review_decision": null,
@@ -612,8 +960,8 @@
       "created_at": "2027-01-01",
       "merged_at": null,
       "closed_at": null,
-      "additions": 10,
-      "deletions": 6,
+      "additions": 5,
+      "deletions": 1,
       "changed_files": 1,
       "merged_by": null,
       "review_decision": null,
@@ -675,17 +1023,17 @@
       "number": 696,
       "title": "Sort active flat-file snippets by priority on single sites",
       "url": "https://github.com/codesnippetspro/code-snippets/pull/696",
-      "state": "OPEN",
+      "state": "CLOSED",
       "is_draft": false,
       "created_at": "2027-01-01",
       "merged_at": null,
-      "closed_at": null,
+      "closed_at": "2027-01-01",
       "additions": 2,
       "deletions": 1,
       "changed_files": 1,
       "merged_by": null,
       "review_decision": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "labels": [],
       "issues": [
         {
@@ -770,6 +1118,40 @@
       "featured": false
     },
     {
+      "id": "awesomemotive/easy-digital-downloads#9864",
+      "repo": "awesomemotive/easy-digital-downloads",
+      "repo_stars": 892,
+      "repo_description": "Sell digital downloads through WordPress",
+      "number": 9864,
+      "title": "Match registration email input id with its label",
+      "url": "https://github.com/awesomemotive/easy-digital-downloads/pull/9864",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 1,
+      "deletions": 1,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 9854,
+          "title": "Register block: <label for=\"email\"> does not match the email input id",
+          "url": "https://github.com/awesomemotive/easy-digital-downloads/issues/9854"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "The registration email input hardcodes id=\"edd-user-email\", while its label uses for=\"email\" from get_id(). Use $this->get_id() for the input id, as the other registration fields do.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
       "id": "awesomemotive/all-in-one-seo-pack#3243",
       "repo": "awesomemotive/all-in-one-seo-pack",
       "repo_stars": 373,
@@ -804,6 +1186,42 @@
       "featured": false
     },
     {
+      "id": "Yoast/wordpress-seo#24001",
+      "repo": "Yoast/wordpress-seo",
+      "repo_stars": 2041,
+      "repo_description": "Yoast SEO for WordPress",
+      "number": 24001,
+      "title": "Avoid term warnings for non-term queried objects and invalid terms",
+      "url": "https://github.com/Yoast/wordpress-seo/pull/24001",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 6,
+      "deletions": 2,
+      "changed_files": 2,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [
+        "community-patch"
+      ],
+      "issues": [
+        {
+          "number": 23844,
+          "title": "Current_Page_Helper::get_term_id() warns on WP_Post_Type queried object; empty term indexables keep being created",
+          "url": "https://github.com/Yoast/wordpress-seo/issues/23844"
+        }
+      ],
+      "category": "Bug Fix",
+      "approach": "Current_Page_Helper::get_term_id() reads term_id from the queried object without checking its type, and add_ancestors_for_term() passes a WP_Error from get_term() into get_term_parents().",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
       "id": "Yoast/duplicate-post#617",
       "repo": "Yoast/duplicate-post",
       "repo_stars": 55,
@@ -832,6 +1250,283 @@
       ],
       "category": "Enhancement",
       "approach": "wp_update_post() unslashes its input. Passing the unslashed WP_Post object during Rewrite and Republish stripped escaping from block content, so HTML tags and newlines in saved block attributes were corrupted.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "WordPress/wordpress-importer#289",
+      "repo": "WordPress/wordpress-importer",
+      "repo_stars": 90,
+      "repo_description": "The WordPress Importer",
+      "number": 289,
+      "title": "Update wp-image classes to the new attachment IDs",
+      "url": "https://github.com/WordPress/wordpress-importer/pull/289",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 78,
+      "deletions": 0,
+      "changed_files": 2,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 2,
+      "labels": [],
+      "issues": [
+        {
+          "number": 129,
+          "title": "Newly imported images have the incorrect id in the class attribute",
+          "url": "https://github.com/WordPress/wordpress-importer/issues/129"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "Imported content kept the old attachment ID in wp-image-{id} classes after attachments got new IDs. Update those classes during the attachment URL backfill.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "WordPress/wordpress-importer#288",
+      "repo": "WordPress/wordpress-importer",
+      "repo_stars": 90,
+      "repo_description": "The WordPress Importer",
+      "number": 288,
+      "title": "Rewrite URLs in imported post meta",
+      "url": "https://github.com/WordPress/wordpress-importer/pull/288",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 33,
+      "deletions": 0,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 225,
+          "title": "URL replace does not work on Post Meta",
+          "url": "https://github.com/WordPress/wordpress-importer/issues/225"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "URL rewriting ran for post content and excerpts only. Apply the same old-site to new-site rewrite to imported post meta values, including serialized arrays.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "WordPress/wordpress-importer#287",
+      "repo": "WordPress/wordpress-importer",
+      "repo_stars": 90,
+      "repo_description": "The WordPress Importer",
+      "number": 287,
+      "title": "Replace deprecated variable-variable syntax in menu item import",
+      "url": "https://github.com/WordPress/wordpress-importer/pull/287",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 2,
+      "deletions": 1,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 154,
+          "title": "https://php.watch/versions/8.2/${var}-string-interpolation-deprecated",
+          "url": "https://github.com/WordPress/wordpress-importer/issues/154"
+        }
+      ],
+      "category": "Accessibility",
+      "approach": "${$meta['key']} triggers a PHP 8.2 deprecation notice. Use a temporary key variable and $$meta_key instead. Testing: php -l src/class-wp-import.php passes.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "WordPress/two-factor#1086",
+      "repo": "WordPress/two-factor",
+      "repo_stars": 833,
+      "repo_description": "Two-Factor Authentication for WordPress.",
+      "number": 1086,
+      "title": "Show an error when generating recovery codes or resetting TOTP fails",
+      "url": "https://github.com/WordPress/two-factor/pull/1086",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 78,
+      "deletions": 3,
+      "changed_files": 5,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 1,
+      "labels": [],
+      "issues": [
+        {
+          "number": 1062,
+          "title": "Adding another second factor after the first one fails (without reload)",
+          "url": "https://github.com/WordPress/two-factor/issues/1062"
+        },
+        {
+          "number": 1063,
+          "title": "Recovery codes and TOTP reset fail silently when revalidation is required",
+          "url": "https://github.com/WordPress/two-factor/issues/1063"
+        }
+      ],
+      "category": "Bug Fix",
+      "approach": "Add failure handlers for the recovery codes and TOTP reset requests. If revalidation is required, return a 403 with the revalidation URL, then show the message and link in the profile.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "WordPress/secure-custom-fields#682",
+      "repo": "WordPress/secure-custom-fields",
+      "repo_stars": 143,
+      "repo_description": "Secure Custom Fields",
+      "number": 682,
+      "title": "Return arrays from filtered list abilities",
+      "url": "https://github.com/WordPress/secure-custom-fields/pull/682",
+      "state": "CLOSED",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": "2027-01-01",
+      "additions": 2,
+      "deletions": 2,
+      "changed_files": 2,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 668,
+          "title": "Abilities: list abilities return an object instead of an array when filtering by active",
+          "url": "https://github.com/WordPress/secure-custom-fields/issues/668"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "filter_posts() keeps array keys from array_filter(), so list abilities return an object when the first item is filtered out. Wrap both list_callback() results in array_values().",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "WordPress/plugin-check#1626",
+      "repo": "WordPress/plugin-check",
+      "repo_stars": 371,
+      "repo_description": "A repository for the new Plugin Check plugin from the WordPress Performance and Plugins Team.",
+      "number": 1626,
+      "title": "Count characters without HTML entities in upgrade notices",
+      "url": "https://github.com/WordPress/plugin-check/pull/1626",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 4,
+      "deletions": 1,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": "REVIEW_REQUIRED",
+      "comments_count": 2,
+      "labels": [],
+      "issues": [
+        {
+          "number": 1597,
+          "title": "Readme: Upgrade notice length is counted in bytes, not characters",
+          "url": "https://github.com/WordPress/plugin-check/issues/1597"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "The upgrade notice length check used strlen() on escaped text, so apostrophes and accents counted as multiple bytes. Decode HTML entities and use mb_strlen(), as the readme parser does for the description.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "WordPress/create-block-theme#934",
+      "repo": "WordPress/create-block-theme",
+      "repo_stars": 425,
+      "repo_description": "A WordPress plugin to create block themes",
+      "number": 934,
+      "title": "Remove cleared theme metadata from the readme",
+      "url": "https://github.com/WordPress/create-block-theme/pull/934",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 20,
+      "deletions": 8,
+      "changed_files": 3,
+      "merged_by": null,
+      "review_decision": "REVIEW_REQUIRED",
+      "comments_count": 2,
+      "labels": [],
+      "issues": [
+        {
+          "number": 926,
+          "title": "Cleared theme metadata fields reappear after updating",
+          "url": "https://github.com/WordPress/create-block-theme/issues/926"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "When a metadata field is cleared, add_or_update_section() and add_or_update_prop() return the old readme content, so the cleared text stays in readme.txt.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "WordPress/create-block-theme#933",
+      "repo": "WordPress/create-block-theme",
+      "repo_stars": 425,
+      "repo_description": "A WordPress plugin to create block themes",
+      "number": 933,
+      "title": "Convert CRLF line endings to LF when sanitizing readme.txt",
+      "url": "https://github.com/WordPress/create-block-theme/pull/933",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 1,
+      "deletions": 1,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": "REVIEW_REQUIRED",
+      "comments_count": 1,
+      "labels": [],
+      "issues": [
+        {
+          "number": 916,
+          "title": "Readme: saving theme metadata joins all lines of a CRLF readme.txt together because sanitize() deletes \"\\r\\n\"",
+          "url": "https://github.com/WordPress/create-block-theme/issues/916"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "CBT_Theme_Readme::sanitize() removes ` instead of replacing it with , so CRLF readme files lose all line breaks. Replace Testing: php -l includes/create-theme/theme-readme.php passes.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -940,6 +1635,108 @@
       "featured": false
     },
     {
+      "id": "WPManageNinja/fluent-smtp#574",
+      "repo": "WPManageNinja/fluent-smtp",
+      "repo_stars": 168,
+      "repo_description": "FluentSMTP - WordPress SMTP & Email Service API connection Plugin",
+      "number": 574,
+      "title": "Retry emails when the Outlook token renewal fails",
+      "url": "https://github.com/WPManageNinja/fluent-smtp/pull/574",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 27,
+      "deletions": 2,
+      "changed_files": 2,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 558,
+          "title": "Automatic retry skips emails when the Outlook token renewal times out",
+          "url": "https://github.com/WPManageNinja/fluent-smtp/issues/558"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "A failed Microsoft token renewal happens before the Graph request, so the email was not sent. Mark that failure as safe to retry so cURL error 28 in the renewal message does not stop the retry.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "WPManageNinja/fluent-smtp#573",
+      "repo": "WPManageNinja/fluent-smtp",
+      "repo_stars": 168,
+      "repo_description": "FluentSMTP - WordPress SMTP & Email Service API connection Plugin",
+      "number": 573,
+      "title": "Use the selected connection for the test email",
+      "url": "https://github.com/WPManageNinja/fluent-smtp/pull/573",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 41,
+      "deletions": 17,
+      "changed_files": 5,
+      "merged_by": null,
+      "review_decision": "CHANGES_REQUESTED",
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 471,
+          "title": "[Bug] \"Send Test Email\" sends via default connection instead of selected connection",
+          "url": "https://github.com/WPManageNinja/fluent-smtp/issues/471"
+        }
+      ],
+      "category": "Testing / Tooling",
+      "approach": "The test form sent only the From address, so the connection lookup could fall back to the default connection. Send the selected connection ID with the test and use it while wp_mail() runs.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "WPDevelopers/disable-comments#175",
+      "repo": "WPDevelopers/disable-comments",
+      "repo_stars": 132,
+      "repo_description": "Disable Comments plugin for WordPress (development version - see wordpress.org for the latest stable)",
+      "number": 175,
+      "title": "Hide the comments column when only other comment types are allowed",
+      "url": "https://github.com/WPDevelopers/disable-comments/pull/175",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 2,
+      "deletions": 2,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 173,
+          "title": "Comments column still shown in posts list when comments are disabled everywhere*",
+          "url": "https://github.com/WPDevelopers/disable-comments/issues/173"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "Comments support is kept when any comment type is in the allowlist, so the Comments column stays visible when only Notes or Reactions are allowed. Keep support only when the standard comment type is allowed.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
       "id": "WPDevelopers/disable-comments#174",
       "repo": "WPDevelopers/disable-comments",
       "repo_stars": 132,
@@ -952,7 +1749,7 @@
       "created_at": "2027-01-01",
       "merged_at": null,
       "closed_at": null,
-      "additions": 4,
+      "additions": 3,
       "deletions": 0,
       "changed_files": 1,
       "merged_by": null,
@@ -1020,8 +1817,8 @@
       "created_at": "2027-01-01",
       "merged_at": null,
       "closed_at": null,
-      "additions": 5,
-      "deletions": 1,
+      "additions": 3,
+      "deletions": 0,
       "changed_files": 1,
       "merged_by": null,
       "review_decision": null,
@@ -1036,6 +1833,40 @@
       ],
       "category": "Bug Fix",
       "approach": "login_html() passes $error_msg to the login template, but the template never printed it. A wrong verification code, or a correct code rejected during the waiting period, only showed the general failed-login warning.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "Codeinwp/otter-blocks#3305",
+      "repo": "Codeinwp/otter-blocks",
+      "repo_stars": 201,
+      "repo_description": "Create beautiful and attracting posts, pages, and landing pages with Gutenberg Blocks and Template Library by Otter.",
+      "number": 3305,
+      "title": "Skip the activation redirect when running under WP-CLI",
+      "url": "https://github.com/Codeinwp/otter-blocks/pull/3305",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 4,
+      "deletions": 0,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 3238,
+          "title": "WP-CLI 3.0: the activation redirect silently ends the next `wp plugin` / `wp theme` command",
+          "url": "https://github.com/Codeinwp/otter-blocks/issues/3238"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "WP-CLI 3.0 runs plugin commands through wp-admin, so admin_init fires and maybe_redirect() calls wp_safe_redirect() followed by exit. The command then ends without doing its work. Return early when WP-CLI is active.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1110,6 +1941,40 @@
       "featured": false
     },
     {
+      "id": "Automattic/regenerate-thumbnails#164",
+      "repo": "Automattic/regenerate-thumbnails",
+      "repo_stars": 136,
+      "repo_description": "WordPress plugin for regenerating thumbnails of uploaded images. Over 1 million active users and counting.",
+      "number": 164,
+      "title": "Handle failed single attachment requests without a JavaScript error",
+      "url": "https://github.com/Automattic/regenerate-thumbnails/pull/164",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 6,
+      "deletions": 2,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 72,
+          "title": "Ensure that API errors are handled for single attachments",
+          "url": "https://github.com/Automattic/regenerate-thumbnails/issues/72"
+        }
+      ],
+      "category": "Bug Fix",
+      "approach": "The single-attachment screen read jqXHR.responseJSON.message without a check. An error response without that object caused a second JavaScript error.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
       "id": "Automattic/regenerate-thumbnails#163",
       "repo": "Automattic/regenerate-thumbnails",
       "repo_stars": 136,
@@ -1138,6 +2003,74 @@
       ],
       "category": "Enhancement",
       "approach": "wp_get_attachment_metadata() can report the -scaled image dimensions, while WordPress generates thumbnails from the original file.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "AdvancedCustomFields/acf#1066",
+      "repo": "AdvancedCustomFields/acf",
+      "repo_stars": 950,
+      "repo_description": "Advanced Custom Fields ",
+      "number": 1066,
+      "title": "Order relationship search results by relevance",
+      "url": "https://github.com/AdvancedCustomFields/acf/pull/1066",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 33,
+      "deletions": 4,
+      "changed_files": 2,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 1045,
+          "title": "Drop the \"group by post type\" in search results",
+          "url": "https://github.com/AdvancedCustomFields/acf/issues/1045"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "Relationship searches were grouped by post type and ordered by menu order, so weaker matches from an earlier post type could come before an exact title match.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "AdvancedCustomFields/acf#1065",
+      "repo": "AdvancedCustomFields/acf",
+      "repo_stars": 950,
+      "repo_description": "Advanced Custom Fields ",
+      "number": 1065,
+      "title": "Limit the styled true/false label width to its content",
+      "url": "https://github.com/AdvancedCustomFields/acf/pull/1065",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 3,
+      "deletions": 1,
+      "changed_files": 3,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 1058,
+          "title": "Fix checkbox click hitbox",
+          "url": "https://github.com/AdvancedCustomFields/acf/issues/1058"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "The label around a styled true/false toggle fills the whole field row, so clicks far from the switch change the value. Set the label width to fit-content.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -1462,8 +2395,8 @@
       "created_at": "2026-12-31",
       "merged_at": null,
       "closed_at": null,
-      "additions": 36,
-      "deletions": 35,
+      "additions": 75,
+      "deletions": 38,
       "changed_files": 2,
       "merged_by": null,
       "review_decision": null,
@@ -2177,7 +3110,7 @@
     {
       "id": "woocommerce/woocommerce#72757",
       "repo": "woocommerce/woocommerce",
-      "repo_stars": 10657,
+      "repo_stars": 10658,
       "repo_description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
       "number": 72757,
       "title": "Replace deprecated unload listeners with pagehide in CES and email editor",
@@ -2214,7 +3147,7 @@
     {
       "id": "woocommerce/woocommerce#72756",
       "repo": "woocommerce/woocommerce",
-      "repo_stars": 10657,
+      "repo_stars": 10658,
       "repo_description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
       "number": 72756,
       "title": "Bound FilterData product IDs object cache and hit empty results",
@@ -2703,7 +3636,7 @@
       "created_at": "2026-12-29",
       "merged_at": null,
       "closed_at": null,
-      "additions": 26,
+      "additions": 54,
       "deletions": 1,
       "changed_files": 4,
       "merged_by": null,
@@ -2784,7 +3717,7 @@
       "deletions": 8,
       "changed_files": 2,
       "merged_by": "triple0t",
-      "review_decision": "APPROVED",
+      "review_decision": null,
       "comments_count": 3,
       "labels": [
         "type: bug",
@@ -3136,7 +4069,7 @@
       "changed_files": 4,
       "merged_by": null,
       "review_decision": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "labels": [],
       "issues": [
         {
@@ -3291,7 +4224,7 @@
     {
       "id": "WordPress/ai#1602",
       "repo": "WordPress/ai",
-      "repo_stars": 419,
+      "repo_stars": 420,
       "repo_description": "AI features and experiments for WordPress. Modular framework for testing AI capabilities.",
       "number": 1602,
       "title": "Markdown Feeds: name the archive in the feed heading",
@@ -3799,7 +4732,7 @@
     {
       "id": "woocommerce/woocommerce#71979",
       "repo": "woocommerce/woocommerce",
-      "repo_stars": 10657,
+      "repo_stars": 10658,
       "repo_description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
       "number": 71979,
       "title": "Fix HPOS sync overwriting multi-value order meta",
@@ -3944,7 +4877,7 @@
     {
       "id": "woocommerce/woocommerce#71976",
       "repo": "woocommerce/woocommerce",
-      "repo_stars": 10657,
+      "repo_stars": 10658,
       "repo_description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
       "number": 71976,
       "title": "Fix vertical alignment of Checkout radio inputs",
@@ -4118,7 +5051,7 @@
     {
       "id": "WordPress/wordpress-develop#12419",
       "repo": "WordPress/wordpress-develop",
-      "repo_stars": 3543,
+      "repo_stars": 3545,
       "repo_description": "WordPress Develop, Git-ified. Synced from git://develop.git.wordpress.org/, including branches and tags! This repository is just a mirror of the WordPress subversion repository. Please include a link to a pre-existing ticket on https://core.trac.wordpress.org/ with every pull request.",
       "number": 12419,
       "title": "Formatting: Convert non-breaking spaces to hyphens in all contexts in sanitize_title_with_dashes()",

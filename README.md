@@ -2,7 +2,7 @@
 
 Curated, auto-synced engineering log of public open-source pull requests by **Anisur Rahman** ([Portfolio](https://portfolio.clandevs.cc/) · [GitHub](https://github.com/anisur2805) · [WordPress.org](https://profiles.wordpress.org/anisur8294/) · [Interactive Dashboard](https://anisur2805.github.io/oss-contributions/)).
 
-![Merged PRs](https://img.shields.io/badge/Merged-15-2da44e?style=flat-square) ![Open PRs](https://img.shields.io/badge/Open-85-d29922?style=flat-square) ![Closed PRs](https://img.shields.io/badge/Closed-19-6e7781?style=flat-square) ![Repositories](https://img.shields.io/badge/Repos-46-0969da?style=flat-square) ![Last Synced](https://img.shields.io/badge/Synced-2027-01-01-57606a?style=flat-square)
+![Merged PRs](https://img.shields.io/badge/Merged-15-2da44e?style=flat-square) ![Open PRs](https://img.shields.io/badge/Open-109-d29922?style=flat-square) ![Closed PRs](https://img.shields.io/badge/Closed-21-6e7781?style=flat-square) ![Repositories](https://img.shields.io/badge/Repos-51-0969da?style=flat-square) ![Last Synced](https://img.shields.io/badge/Synced-2027-01-01-57606a?style=flat-square)
 
 > **Scope & Transparency:** Only **public external repositories** are counted. Personal repos (`anisur2805/*`) and private repositories are excluded. Every PR status, diff stat, and issue link is synced directly from the GitHub GraphQL API. See [`APPROACH.md`](APPROACH.md) for engineering methodology and [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) for the complete ledger.
 
@@ -10,11 +10,11 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 
 | Metric | Value |
 | --- | ---: |
-| Total External Public PRs | **119** |
+| Total External Public PRs | **145** |
 | Merged | **15** |
-| Open (Pending Review) | **85** |
-| Closed (Not Merged) | **19** |
-| Repositories Contributed To | **46** |
+| Open (Pending Review) | **109** |
+| Closed (Not Merged) | **21** |
+| Repositories Contributed To | **51** |
 | Lines Changed (Merged) | `+902 / -440` |
 
 ## Highlighted Work
@@ -62,7 +62,7 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 - **Impact:** Stops silently swallowing `doing_it_wrong` warnings in API/AJAX debug logs.
 
 ### [Automattic/jetpack#56645](https://github.com/Automattic/jetpack/pull/56645) — Code Block: Prevent shortcodes in code examples from running
-🟡 Open · Changes Requested · Bug Fix · `+26/-1` · 2026-12-29 · Issue: [#56636](https://github.com/Automattic/jetpack/issues/56636)
+🟡 Open · Changes Requested · Bug Fix · `+54/-1` · 2026-12-29 · Issue: [#56636](https://github.com/Automattic/jetpack/issues/56636)
 
 - **Approach:** Encoded `[` as `&#091;` in rendered Code block content after normalization (matching Core saved HTML) and in the copy button's `data-copy-text` attribute, plus added a regression test and changelog entry.
 - **Impact:** Prevents shortcodes inside code examples from executing on published pages.
@@ -94,46 +94,47 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 | [WordPress/agent-guide](https://github.com/WordPress/agent-guide) | 10 | 8 | 8 | 0 | 0 |
 | [bootscore/bootscore](https://github.com/bootscore/bootscore) | 382 | 6 | 4 | 0 | 2 |
 | [wp-cli/wp-cli](https://github.com/wp-cli/wp-cli) | 5,195 | 1 | 1 | 0 | 0 |
-| [woocommerce/woocommerce-gateway-stripe](https://github.com/woocommerce/woocommerce-gateway-stripe) | 294 | 2 | 1 | 1 | 0 |
+| [woocommerce/woocommerce-gateway-stripe](https://github.com/woocommerce/woocommerce-gateway-stripe) | 294 | 4 | 1 | 3 | 0 |
 | [woocommerce/woocommerce-google-analytics-integration](https://github.com/woocommerce/woocommerce-google-analytics-integration) | 177 | 1 | 1 | 0 | 0 |
 | [WordPress/gutenberg](https://github.com/WordPress/gutenberg) | 11,813 | 14 | 0 | 7 | 7 |
-| [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce) | 10,657 | 4 | 0 | 3 | 1 |
+| [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce) | 10,658 | 4 | 0 | 3 | 1 |
 | [elementor/elementor](https://github.com/elementor/elementor) | 7,141 | 10 | 0 | 7 | 3 |
-| [WordPress/wordpress-develop](https://github.com/WordPress/wordpress-develop) | 3,543 | 1 | 0 | 0 | 1 |
-| [Yoast/wordpress-seo](https://github.com/Yoast/wordpress-seo) | 2,041 | 1 | 0 | 1 | 0 |
+| [WordPress/wordpress-develop](https://github.com/WordPress/wordpress-develop) | 3,545 | 1 | 0 | 0 | 1 |
+| [Yoast/wordpress-seo](https://github.com/Yoast/wordpress-seo) | 2,041 | 2 | 0 | 2 | 0 |
 | [Automattic/jetpack](https://github.com/Automattic/jetpack) | 1,867 | 1 | 0 | 1 | 0 |
 | [johnbillion/query-monitor](https://github.com/johnbillion/query-monitor) | 1,785 | 1 | 0 | 1 | 0 |
-| [awesomemotive/easy-digital-downloads](https://github.com/awesomemotive/easy-digital-downloads) | 892 | 2 | 0 | 2 | 0 |
+| [AdvancedCustomFields/acf](https://github.com/AdvancedCustomFields/acf) | 950 | 2 | 0 | 2 | 0 |
+| [awesomemotive/easy-digital-downloads](https://github.com/awesomemotive/easy-digital-downloads) | 892 | 3 | 0 | 3 | 0 |
+| [WordPress/two-factor](https://github.com/WordPress/two-factor) | 833 | 1 | 0 | 1 | 0 |
 | [woocommerce/action-scheduler](https://github.com/woocommerce/action-scheduler) | 729 | 1 | 0 | 0 | 1 |
 | [johngodley/redirection](https://github.com/johngodley/redirection) | 644 | 1 | 0 | 0 | 1 |
 | [WebDevStudios/custom-post-type-ui](https://github.com/WebDevStudios/custom-post-type-ui) | 640 | 3 | 0 | 3 | 0 |
-| [siteorigin/siteorigin-panels](https://github.com/siteorigin/siteorigin-panels) | 619 | 1 | 0 | 1 | 0 |
+| [siteorigin/siteorigin-panels](https://github.com/siteorigin/siteorigin-panels) | 619 | 3 | 0 | 3 | 0 |
 | [Automattic/wp-super-cache](https://github.com/Automattic/wp-super-cache) | 436 | 3 | 0 | 3 | 0 |
-| [WordPress/create-block-theme](https://github.com/WordPress/create-block-theme) | 425 | 1 | 0 | 1 | 0 |
-| [WordPress/ai](https://github.com/WordPress/ai) | 419 | 1 | 0 | 1 | 0 |
 
-*Showing top 20 of 46 repositories. Full breakdown in [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) and [`data/contributions.json`](data/contributions.json).*
+*Showing top 20 of 51 repositories. Full breakdown in [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) and [`data/contributions.json`](data/contributions.json).*
 
-## Open / Pending Review (85)
+## Open / Pending Review (109)
 
-Currently **85** open PRs across major WordPress & WooCommerce ecosystem repositories (including `WordPress/gutenberg`, `woocommerce/woocommerce`, `elementor/elementor`, `Automattic/jetpack`, `Yoast/wordpress-seo`, `johnbillion/query-monitor`, `johngodley/redirection`, `Automattic/wp-super-cache`, and more).
+Currently **109** open PRs across major WordPress & WooCommerce ecosystem repositories (including `WordPress/gutenberg`, `woocommerce/woocommerce`, `elementor/elementor`, `Automattic/jetpack`, `Yoast/wordpress-seo`, `johnbillion/query-monitor`, `johngodley/redirection`, `Automattic/wp-super-cache`, and more).
 
 | Review / Draft State | Count |
 | --- | ---: |
-| Awaiting Review | 52 |
-| Review Required | 30 |
-| Changes Requested | 2 |
+| Awaiting Review | 68 |
+| Review Required | 37 |
+| Changes Requested | 3 |
 | Approved | 1 |
 
 → Browse the full list with linked issues, diffs, review state, and approaches in **[`CONTRIBUTIONS.md`](CONTRIBUTIONS.md#open--pending-review)** or the **[interactive dashboard](https://anisur2805.github.io/oss-contributions/)**.
 
-## Closed / Not Merged (19)
+## Closed / Not Merged (21)
 
 Closed PRs are tracked transparently instead of hidden. Most were superseded by earlier/more complete PRs, addressed upstream, or closed as intentional behavior:
 
 | Outcome | Count |
 | --- | ---: |
 | Superseded | 8 |
+| Closed | 2 |
 | Intentional / Won't Fix | 2 |
 | Closed Without Merge | 2 |
 | Stale / Closed | 2 |
