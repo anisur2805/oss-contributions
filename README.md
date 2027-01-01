@@ -2,7 +2,7 @@
 
 Curated, auto-synced engineering log of public open-source pull requests by **Anisur Rahman** ([Portfolio](https://portfolio.clandevs.cc/) · [GitHub](https://github.com/anisur2805) · [WordPress.org](https://profiles.wordpress.org/anisur8294/) · [Interactive Dashboard](https://anisur2805.github.io/oss-contributions/)).
 
-![Merged PRs](https://img.shields.io/badge/Merged-15-2da44e?style=flat-square) ![Open PRs](https://img.shields.io/badge/Open-109-d29922?style=flat-square) ![Closed PRs](https://img.shields.io/badge/Closed-21-6e7781?style=flat-square) ![Repositories](https://img.shields.io/badge/Repos-51-0969da?style=flat-square) ![Last Synced](https://img.shields.io/badge/Synced-2027-01-01-57606a?style=flat-square)
+![Merged PRs](https://img.shields.io/badge/Merged-15-2da44e?style=flat-square) ![Open PRs](https://img.shields.io/badge/Open-108-d29922?style=flat-square) ![Closed PRs](https://img.shields.io/badge/Closed-22-6e7781?style=flat-square) ![Repositories](https://img.shields.io/badge/Repos-51-0969da?style=flat-square) ![Last Synced](https://img.shields.io/badge/Synced-2027-01-01-57606a?style=flat-square)
 
 > **Scope & Transparency:** Only **public external repositories** are counted. Personal repos (`anisur2805/*`) and private repositories are excluded. Every PR status, diff stat, and issue link is synced directly from the GitHub GraphQL API. See [`APPROACH.md`](APPROACH.md) for engineering methodology and [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) for the complete ledger.
 
@@ -12,8 +12,8 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 | --- | ---: |
 | Total External Public PRs | **145** |
 | Merged | **15** |
-| Open (Pending Review) | **109** |
-| Closed (Not Merged) | **21** |
+| Open (Pending Review) | **108** |
+| Closed (Not Merged) | **22** |
 | Repositories Contributed To | **51** |
 | Lines Changed (Merged) | `+902 / -440` |
 
@@ -50,7 +50,7 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 - **Impact:** Prevents leaking restricted SEO meta in REST autosave responses and stops spurious 403 save errors.
 
 ### [woocommerce/woocommerce#72756](https://github.com/woocommerce/woocommerce/pull/72756) — Bound FilterData product IDs object cache and hit empty results
-🟡 Open · Awaiting Review · Performance · `+807/-13` · 2026-12-29 · Issue: [#72697](https://github.com/woocommerce/woocommerce/issues/72697)
+🟡 Open · Awaiting Review · Performance · `+816/-16` · 2026-12-29 · Issue: [#72697](https://github.com/woocommerce/woocommerce/issues/72697)
 
 - **Approach:** Changed `FilterData::get_cached_product_ids()` to check `false !== $cache` so empty-string results hit the object cache, added `DAY_IN_SECONDS` TTLs, and capped cache entries via `woocommerce_product_filter_cache_max_entries` with unit tests.
 - **Impact:** Eliminates repeated empty-result DB queries and prevents unbounded object cache growth.
@@ -96,9 +96,9 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 | [wp-cli/wp-cli](https://github.com/wp-cli/wp-cli) | 5,195 | 1 | 1 | 0 | 0 |
 | [woocommerce/woocommerce-gateway-stripe](https://github.com/woocommerce/woocommerce-gateway-stripe) | 294 | 4 | 1 | 3 | 0 |
 | [woocommerce/woocommerce-google-analytics-integration](https://github.com/woocommerce/woocommerce-google-analytics-integration) | 177 | 1 | 1 | 0 | 0 |
-| [WordPress/gutenberg](https://github.com/WordPress/gutenberg) | 11,813 | 14 | 0 | 7 | 7 |
+| [WordPress/gutenberg](https://github.com/WordPress/gutenberg) | 11,814 | 14 | 0 | 7 | 7 |
 | [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce) | 10,658 | 4 | 0 | 3 | 1 |
-| [elementor/elementor](https://github.com/elementor/elementor) | 7,141 | 10 | 0 | 7 | 3 |
+| [elementor/elementor](https://github.com/elementor/elementor) | 7,142 | 10 | 0 | 7 | 3 |
 | [WordPress/wordpress-develop](https://github.com/WordPress/wordpress-develop) | 3,545 | 1 | 0 | 0 | 1 |
 | [Yoast/wordpress-seo](https://github.com/Yoast/wordpress-seo) | 2,041 | 2 | 0 | 2 | 0 |
 | [Automattic/jetpack](https://github.com/Automattic/jetpack) | 1,867 | 1 | 0 | 1 | 0 |
@@ -114,27 +114,27 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 
 *Showing top 20 of 51 repositories. Full breakdown in [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) and [`data/contributions.json`](data/contributions.json).*
 
-## Open / Pending Review (109)
+## Open / Pending Review (108)
 
-Currently **109** open PRs across major WordPress & WooCommerce ecosystem repositories (including `WordPress/gutenberg`, `woocommerce/woocommerce`, `elementor/elementor`, `Automattic/jetpack`, `Yoast/wordpress-seo`, `johnbillion/query-monitor`, `johngodley/redirection`, `Automattic/wp-super-cache`, and more).
+Currently **108** open PRs across major WordPress & WooCommerce ecosystem repositories (including `WordPress/gutenberg`, `woocommerce/woocommerce`, `elementor/elementor`, `Automattic/jetpack`, `Yoast/wordpress-seo`, `johnbillion/query-monitor`, `johngodley/redirection`, `Automattic/wp-super-cache`, and more).
 
 | Review / Draft State | Count |
 | --- | ---: |
-| Awaiting Review | 68 |
+| Awaiting Review | 67 |
 | Review Required | 37 |
 | Changes Requested | 3 |
 | Approved | 1 |
 
 → Browse the full list with linked issues, diffs, review state, and approaches in **[`CONTRIBUTIONS.md`](CONTRIBUTIONS.md#open--pending-review)** or the **[interactive dashboard](https://anisur2805.github.io/oss-contributions/)**.
 
-## Closed / Not Merged (21)
+## Closed / Not Merged (22)
 
 Closed PRs are tracked transparently instead of hidden. Most were superseded by earlier/more complete PRs, addressed upstream, or closed as intentional behavior:
 
 | Outcome | Count |
 | --- | ---: |
 | Superseded | 8 |
-| Closed | 2 |
+| Closed | 3 |
 | Intentional / Won't Fix | 2 |
 | Closed Without Merge | 2 |
 | Stale / Closed | 2 |

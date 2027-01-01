@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:49:32+00:00",
+  "generated_at": "2027-01-01T22:59:04+00:00",
   "updated_date": "2027-01-01",
   "author": {
     "github": "anisur2805",
@@ -13,11 +13,11 @@
   "summary": {
     "total": 145,
     "merged": 15,
-    "open": 109,
-    "closed": 21,
+    "open": 108,
+    "closed": 22,
     "repositories": 51,
-    "additions": 9178,
-    "deletions": 1941,
+    "additions": 9374,
+    "deletions": 1965,
     "merged_additions": 902,
     "merged_deletions": 440,
     "by_repo": [
@@ -63,7 +63,7 @@
       },
       {
         "repo": "WordPress/gutenberg",
-        "stars": 11813,
+        "stars": 11814,
         "total": 14,
         "merged": 0,
         "open": 7,
@@ -79,7 +79,7 @@
       },
       {
         "repo": "elementor/elementor",
-        "stars": 7141,
+        "stars": 7142,
         "total": 10,
         "merged": 0,
         "open": 7,
@@ -386,8 +386,8 @@
         "stars": 55,
         "total": 1,
         "merged": 0,
-        "open": 1,
-        "closed": 0
+        "open": 0,
+        "closed": 1
       },
       {
         "repo": "hasinhayder/wpvue",
@@ -442,14 +442,14 @@
       "Feature": 1
     },
     "open_review_states": {
-      "Awaiting Review": 68,
+      "Awaiting Review": 67,
       "Review Required": 37,
       "Changes Requested": 3,
       "Approved": 1
     },
     "closed_outcomes": {
       "Superseded": 8,
-      "Closed": 2,
+      "Closed": 3,
       "Intentional / Won't Fix": 2,
       "Closed Without Merge": 2,
       "Stale / Closed": 2,
@@ -586,9 +586,9 @@
       "created_at": "2027-01-01",
       "merged_at": null,
       "closed_at": null,
-      "additions": 41,
-      "deletions": 0,
-      "changed_files": 3,
+      "additions": 44,
+      "deletions": 2,
+      "changed_files": 5,
       "merged_by": null,
       "review_decision": "REVIEW_REQUIRED",
       "comments_count": 1,
@@ -654,12 +654,12 @@
       "created_at": "2027-01-01",
       "merged_at": null,
       "closed_at": null,
-      "additions": 4,
-      "deletions": 1,
-      "changed_files": 1,
+      "additions": 55,
+      "deletions": 2,
+      "changed_files": 2,
       "merged_by": null,
       "review_decision": null,
-      "comments_count": 1,
+      "comments_count": 3,
       "labels": [],
       "issues": [
         {
@@ -688,9 +688,9 @@
       "created_at": "2027-01-01",
       "merged_at": null,
       "closed_at": null,
-      "additions": 6,
-      "deletions": 4,
-      "changed_files": 1,
+      "additions": 41,
+      "deletions": 20,
+      "changed_files": 3,
       "merged_by": null,
       "review_decision": null,
       "comments_count": 1,
@@ -999,7 +999,7 @@
       "changed_files": 1,
       "merged_by": null,
       "review_decision": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "labels": [],
       "issues": [
         {
@@ -1229,11 +1229,11 @@
       "number": 617,
       "title": "Slash post data before wp_update_post during Rewrite and Republish",
       "url": "https://github.com/Yoast/duplicate-post/pull/617",
-      "state": "OPEN",
+      "state": "CLOSED",
       "is_draft": false,
       "created_at": "2027-01-01",
       "merged_at": null,
-      "closed_at": null,
+      "closed_at": "2027-01-01",
       "additions": 3,
       "deletions": 3,
       "changed_files": 2,
@@ -1443,12 +1443,12 @@
       "created_at": "2027-01-01",
       "merged_at": null,
       "closed_at": null,
-      "additions": 4,
+      "additions": 8,
       "deletions": 1,
-      "changed_files": 1,
+      "changed_files": 2,
       "merged_by": null,
       "review_decision": "REVIEW_REQUIRED",
-      "comments_count": 2,
+      "comments_count": 3,
       "labels": [],
       "issues": [
         {
@@ -1511,12 +1511,12 @@
       "created_at": "2027-01-01",
       "merged_at": null,
       "closed_at": null,
-      "additions": 1,
-      "deletions": 1,
-      "changed_files": 1,
+      "additions": 37,
+      "deletions": 2,
+      "changed_files": 3,
       "merged_by": null,
       "review_decision": "REVIEW_REQUIRED",
-      "comments_count": 1,
+      "comments_count": 2,
       "labels": [],
       "issues": [
         {
@@ -2434,7 +2434,7 @@
       "changed_files": 6,
       "merged_by": null,
       "review_decision": null,
-      "comments_count": 1,
+      "comments_count": 2,
       "labels": [],
       "issues": [
         {
@@ -2719,7 +2719,7 @@
     {
       "id": "elementor/elementor#39079",
       "repo": "elementor/elementor",
-      "repo_stars": 7141,
+      "repo_stars": 7142,
       "repo_description": "The most advanced frontend drag & drop page builder. Create high-end, pixel perfect websites at record speeds. Any theme, any page, any design.",
       "number": 39079,
       "title": "Fix: Slash all copied Elementor meta consistently",
@@ -2753,7 +2753,7 @@
     {
       "id": "elementor/elementor#39078",
       "repo": "elementor/elementor",
-      "repo_stars": 7141,
+      "repo_stars": 7142,
       "repo_description": "The most advanced frontend drag & drop page builder. Create high-end, pixel perfect websites at record speeds. Any theme, any page, any design.",
       "number": 39078,
       "title": "Fix: Avoid return type fatal in template_screenshot_failed",
@@ -2787,7 +2787,7 @@
     {
       "id": "elementor/elementor#39077",
       "repo": "elementor/elementor",
-      "repo_stars": 7141,
+      "repo_stars": 7142,
       "repo_description": "The most advanced frontend drag & drop page builder. Create high-end, pixel perfect websites at record speeds. Any theme, any page, any design.",
       "number": 39077,
       "title": "Fix: Do not store element cache from RSS feed requests",
@@ -2991,7 +2991,7 @@
     {
       "id": "WordPress/gutenberg#89188",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11813,
+      "repo_stars": 11814,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 89188,
       "title": "Block Patterns List: Defer and unmount offscreen pattern previews",
@@ -3030,7 +3030,7 @@
     {
       "id": "WordPress/gutenberg#89187",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11813,
+      "repo_stars": 11814,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 89187,
       "title": "Command Palette: Hide duplicate Transform to Group command",
@@ -3070,7 +3070,7 @@
     {
       "id": "WordPress/gutenberg#89176",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11813,
+      "repo_stars": 11814,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 89176,
       "title": "Code: Strip wrapping <code> tag when transforming from Paragraph",
@@ -3120,12 +3120,12 @@
       "created_at": "2026-12-29",
       "merged_at": null,
       "closed_at": null,
-      "additions": 501,
+      "additions": 558,
       "deletions": 46,
       "changed_files": 5,
       "merged_by": null,
       "review_decision": null,
-      "comments_count": 2,
+      "comments_count": 4,
       "labels": [
         "package: @woocommerce/customer-effort-score",
         "type: community contribution"
@@ -3157,8 +3157,8 @@
       "created_at": "2026-12-29",
       "merged_at": null,
       "closed_at": null,
-      "additions": 807,
-      "deletions": 13,
+      "additions": 816,
+      "deletions": 16,
       "changed_files": 4,
       "merged_by": null,
       "review_decision": null,
@@ -3808,7 +3808,7 @@
     {
       "id": "WordPress/gutenberg#89137",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11813,
+      "repo_stars": 11814,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 89137,
       "title": "Global Styles: keep style and layout changes in Dimensions panel",
@@ -3844,7 +3844,7 @@
     {
       "id": "WordPress/gutenberg#89136",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11813,
+      "repo_stars": 11814,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 89136,
       "title": "api-fetch: retry nonce refresh for unparsed 403 responses",
@@ -3881,7 +3881,7 @@
     {
       "id": "WordPress/gutenberg#87966",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11813,
+      "repo_stars": 11814,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 87966,
       "title": "Docs: Document registering custom entities in @wordpress/core-data",
@@ -3928,9 +3928,9 @@
       "created_at": "2026-12-28",
       "merged_at": null,
       "closed_at": null,
-      "additions": 1,
-      "deletions": 0,
-      "changed_files": 1,
+      "additions": 2,
+      "deletions": 1,
+      "changed_files": 2,
       "merged_by": null,
       "review_decision": "REVIEW_REQUIRED",
       "comments_count": 0,
@@ -4260,7 +4260,7 @@
     {
       "id": "elementor/elementor#38760",
       "repo": "elementor/elementor",
-      "repo_stars": 7141,
+      "repo_stars": 7142,
       "repo_description": "The most advanced frontend drag & drop page builder. Create high-end, pixel perfect websites at record speeds. Any theme, any page, any design.",
       "number": 38760,
       "title": "fix(CSS Converter): Map text-align left and right to start and end",
@@ -4294,7 +4294,7 @@
     {
       "id": "elementor/elementor#38759",
       "repo": "elementor/elementor",
-      "repo_stars": 7141,
+      "repo_stars": 7142,
       "repo_description": "The most advanced frontend drag & drop page builder. Create high-end, pixel perfect websites at record speeds. Any theme, any page, any design.",
       "number": 38759,
       "title": "fix(CSS Converter): Map linear-gradient direction keywords to angles",
@@ -4322,7 +4322,7 @@
     {
       "id": "elementor/elementor#38756",
       "repo": "elementor/elementor",
-      "repo_stars": 7141,
+      "repo_stars": 7142,
       "repo_description": "The most advanced frontend drag & drop page builder. Create high-end, pixel perfect websites at record speeds. Any theme, any page, any design.",
       "number": 38756,
       "title": "fix(CSS Converter): Keep sizing keywords as size props",
@@ -4384,7 +4384,7 @@
     {
       "id": "elementor/elementor#38785",
       "repo": "elementor/elementor",
-      "repo_stars": 7141,
+      "repo_stars": 7142,
       "repo_description": "The most advanced frontend drag & drop page builder. Create high-end, pixel perfect websites at record speeds. Any theme, any page, any design.",
       "number": 38785,
       "title": "fix(Styles Renderer): Format font stacks family by family",
@@ -4418,7 +4418,7 @@
     {
       "id": "elementor/elementor#38784",
       "repo": "elementor/elementor",
-      "repo_stars": 7141,
+      "repo_stars": 7142,
       "repo_description": "The most advanced frontend drag & drop page builder. Create high-end, pixel perfect websites at record speeds. Any theme, any page, any design.",
       "number": 38784,
       "title": "fix(CSS Converter): Map flex none, initial and two-number forms per spec",
@@ -4486,7 +4486,7 @@
     {
       "id": "elementor/elementor#38706",
       "repo": "elementor/elementor",
-      "repo_stars": 7141,
+      "repo_stars": 7142,
       "repo_description": "The most advanced frontend drag & drop page builder. Create high-end, pixel perfect websites at record speeds. Any theme, any page, any design.",
       "number": 38706,
       "title": "fix(Import Export): Keep query value encoding when migrating URLs",
@@ -4520,7 +4520,7 @@
     {
       "id": "elementor/elementor#38701",
       "repo": "elementor/elementor",
-      "repo_stars": 7141,
+      "repo_stars": 7142,
       "repo_description": "The most advanced frontend drag & drop page builder. Create high-end, pixel perfect websites at record speeds. Any theme, any page, any design.",
       "number": 38701,
       "title": "fix(Counter): Keep a zero ending number in Markdown output",
@@ -4624,7 +4624,7 @@
     {
       "id": "WordPress/gutenberg#88481",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11813,
+      "repo_stars": 11814,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 88481,
       "title": "Code block: Keep backticks as text",
@@ -4661,7 +4661,7 @@
     {
       "id": "WordPress/gutenberg#88476",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11813,
+      "repo_stars": 11814,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 88476,
       "title": "Block Supports: Allow CSS math functions in block gap values",
@@ -4803,7 +4803,7 @@
     {
       "id": "WordPress/gutenberg#88307",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11813,
+      "repo_stars": 11814,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 88307,
       "title": "Calendar: don't throw on unsupported timeZone values",
@@ -4840,7 +4840,7 @@
     {
       "id": "WordPress/gutenberg#88217",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11813,
+      "repo_stars": 11814,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 88217,
       "title": "Comments block: don't render for password-protected posts",
@@ -4914,7 +4914,7 @@
     {
       "id": "WordPress/gutenberg#88056",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11813,
+      "repo_stars": 11814,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 88056,
       "title": "Docs: Split the Interactivity API reference into focused pages",
@@ -4951,7 +4951,7 @@
     {
       "id": "WordPress/gutenberg#87968",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11813,
+      "repo_stars": 11814,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 87968,
       "title": "Docs: Import createRoot from @wordpress/element in guides",
@@ -4981,7 +4981,7 @@
     {
       "id": "WordPress/gutenberg#87967",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11813,
+      "repo_stars": 11814,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 87967,
       "title": "Docs: Add a guide for moving away from meta boxes",
@@ -5113,7 +5113,7 @@
     {
       "id": "WordPress/gutenberg#61724",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11813,
+      "repo_stars": 11814,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 61724,
       "title": "Make the DOM ready before executing the Script",
