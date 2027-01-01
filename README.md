@@ -2,7 +2,7 @@
 
 Curated, auto-synced engineering log of public open-source pull requests by **Anisur Rahman** ([Portfolio](https://portfolio.clandevs.cc/) · [GitHub](https://github.com/anisur2805) · [WordPress.org](https://profiles.wordpress.org/anisur8294/) · [Interactive Dashboard](https://anisur2805.github.io/oss-contributions/)).
 
-![Merged PRs](https://img.shields.io/badge/Merged-15-2da44e?style=flat-square) ![Open PRs](https://img.shields.io/badge/Open-65-d29922?style=flat-square) ![Closed PRs](https://img.shields.io/badge/Closed-19-6e7781?style=flat-square) ![Repositories](https://img.shields.io/badge/Repos-35-0969da?style=flat-square) ![Last Synced](https://img.shields.io/badge/Synced-2027-01-01-57606a?style=flat-square)
+![Merged PRs](https://img.shields.io/badge/Merged-15-2da44e?style=flat-square) ![Open PRs](https://img.shields.io/badge/Open-68-d29922?style=flat-square) ![Closed PRs](https://img.shields.io/badge/Closed-19-6e7781?style=flat-square) ![Repositories](https://img.shields.io/badge/Repos-37-0969da?style=flat-square) ![Last Synced](https://img.shields.io/badge/Synced-2027-01-01-57606a?style=flat-square)
 
 > **Scope & Transparency:** Only **public external repositories** are counted. Personal repos (`anisur2805/*`) and private repositories are excluded. Every PR status, diff stat, and issue link is synced directly from the GitHub GraphQL API. See [`APPROACH.md`](APPROACH.md) for engineering methodology and [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) for the complete ledger.
 
@@ -10,11 +10,11 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 
 | Metric | Value |
 | --- | ---: |
-| Total External Public PRs | **99** |
+| Total External Public PRs | **102** |
 | Merged | **15** |
-| Open (Pending Review) | **65** |
+| Open (Pending Review) | **68** |
 | Closed (Not Merged) | **19** |
-| Repositories Contributed To | **35** |
+| Repositories Contributed To | **37** |
 | Lines Changed (Merged) | `+902 / -440` |
 
 ## Highlighted Work
@@ -112,16 +112,16 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 | [WordPress/ai](https://github.com/WordPress/ai) | 419 | 1 | 0 | 1 | 0 |
 | [polylang/polylang](https://github.com/polylang/polylang) | 394 | 3 | 0 | 3 | 0 |
 
-*Showing top 20 of 35 repositories. Full breakdown in [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) and [`data/contributions.json`](data/contributions.json).*
+*Showing top 20 of 37 repositories. Full breakdown in [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) and [`data/contributions.json`](data/contributions.json).*
 
-## Open / Pending Review (65)
+## Open / Pending Review (68)
 
-Currently **65** open PRs across major WordPress & WooCommerce ecosystem repositories (including `WordPress/gutenberg`, `woocommerce/woocommerce`, `elementor/elementor`, `Automattic/jetpack`, `Yoast/wordpress-seo`, `johnbillion/query-monitor`, `johngodley/redirection`, `Automattic/wp-super-cache`, and more).
+Currently **68** open PRs across major WordPress & WooCommerce ecosystem repositories (including `WordPress/gutenberg`, `woocommerce/woocommerce`, `elementor/elementor`, `Automattic/jetpack`, `Yoast/wordpress-seo`, `johnbillion/query-monitor`, `johngodley/redirection`, `Automattic/wp-super-cache`, and more).
 
 | Review / Draft State | Count |
 | --- | ---: |
-| Awaiting Review | 37 |
-| Review Required | 25 |
+| Awaiting Review | 39 |
+| Review Required | 26 |
 | Changes Requested | 2 |
 | Approved | 1 |
 

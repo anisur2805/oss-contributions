@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:18:36+00:00",
+  "generated_at": "2027-01-01T09:27:22+00:00",
   "updated_date": "2027-01-01",
   "author": {
     "github": "anisur2805",
@@ -11,12 +11,12 @@
     "location": "Dhaka, Bangladesh"
   },
   "summary": {
-    "total": 99,
+    "total": 102,
     "merged": 15,
-    "open": 65,
+    "open": 68,
     "closed": 19,
-    "repositories": 35,
-    "additions": 8586,
+    "repositories": 37,
+    "additions": 8593,
     "deletions": 1828,
     "merged_additions": 902,
     "merged_deletions": 440,
@@ -192,9 +192,9 @@
       {
         "repo": "awesomemotive/all-in-one-seo-pack",
         "stars": 373,
-        "total": 2,
+        "total": 3,
         "merged": 0,
-        "open": 2,
+        "open": 3,
         "closed": 0
       },
       {
@@ -219,6 +219,22 @@
         "total": 2,
         "merged": 0,
         "open": 2,
+        "closed": 0
+      },
+      {
+        "repo": "10up/safe-svg",
+        "stars": 350,
+        "total": 1,
+        "merged": 0,
+        "open": 1,
+        "closed": 0
+      },
+      {
+        "repo": "TablePress/TablePress",
+        "stars": 295,
+        "total": 1,
+        "merged": 0,
+        "open": 1,
         "closed": 0
       },
       {
@@ -304,17 +320,17 @@
     ],
     "by_category": {
       "Bug Fix": 44,
-      "Enhancement": 28,
+      "Enhancement": 30,
       "Performance": 10,
-      "Feature / Enhancement": 5,
+      "Feature / Enhancement": 6,
       "Security": 5,
       "Docs": 5,
       "Accessibility": 1,
       "Feature": 1
     },
     "open_review_states": {
-      "Awaiting Review": 37,
-      "Review Required": 25,
+      "Awaiting Review": 39,
+      "Review Required": 26,
       "Changes Requested": 2,
       "Approved": 1
     },
@@ -341,6 +357,40 @@
     "Automattic/jetpack#56645"
   ],
   "contributions": [
+    {
+      "id": "awesomemotive/all-in-one-seo-pack#3243",
+      "repo": "awesomemotive/all-in-one-seo-pack",
+      "repo_stars": 373,
+      "repo_description": "All in One SEO plugin for WordPress SEO",
+      "number": 3243,
+      "title": "Add Nano (XNO) to the currency list",
+      "url": "https://github.com/awesomemotive/all-in-one-seo-pack/pull/3243",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 1,
+      "deletions": 0,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 3240,
+          "title": "Add Nano (XNO) to CURRENCY_LIST",
+          "url": "https://github.com/awesomemotive/all-in-one-seo-pack/issues/3240"
+        }
+      ],
+      "category": "Feature / Enhancement",
+      "approach": "Adds Nano (XNO) to CURRENCY_LIST, in alphabetical order between Myanma Kyat and Namibian Dollar.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
     {
       "id": "WordPress/agent-guide#27",
       "repo": "WordPress/agent-guide",
@@ -438,6 +488,74 @@
       ],
       "category": "Enhancement",
       "approach": "Update the Playground CLI Node.js requirement from 20.18+ to 24.18+ in guide/skill.md, guide/core/testing.md, and guide/sites/index.md, plus MAINTAINING.md and README.md.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "TablePress/TablePress#233",
+      "repo": "TablePress/TablePress",
+      "repo_stars": 295,
+      "repo_description": "TablePress is the most popular and highest-rated table plugin for WordPress. Create and embed attractive and interactive tables on your website!",
+      "number": 233,
+      "title": "Declare TablePress to the WP Consent API",
+      "url": "https://github.com/TablePress/TablePress/pull/233",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 3,
+      "deletions": 0,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": null,
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 232,
+          "title": "Declare TablePress to the WP Consent API",
+          "url": "https://github.com/TablePress/TablePress/issues/232"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "TablePress does not set cookies or collect visitor data. This adds the WP Consent API registration filter so Site Health stops listing the plugin as not conforming when the WP Consent API is active.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "10up/safe-svg#386",
+      "repo": "10up/safe-svg",
+      "repo_stars": 350,
+      "repo_description": "Enable SVG uploads and sanitize them to stop XML/SVG vulnerabilities in your WordPress website.",
+      "number": 386,
+      "title": "Declare Safe SVG to the WP Consent API",
+      "url": "https://github.com/10up/safe-svg/pull/386",
+      "state": "OPEN",
+      "is_draft": false,
+      "created_at": "2027-01-01",
+      "merged_at": null,
+      "closed_at": null,
+      "additions": 3,
+      "deletions": 0,
+      "changed_files": 1,
+      "merged_by": null,
+      "review_decision": "REVIEW_REQUIRED",
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 384,
+          "title": "Declare Safe SVG to the WP Consent API",
+          "url": "https://github.com/10up/safe-svg/issues/384"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "Safe SVG does not set cookies or collect visitor data. This adds the WP Consent API registration filter so Site Health stops listing the plugin as not conforming when the WP Consent API is active.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,

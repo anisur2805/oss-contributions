@@ -2,7 +2,7 @@
 
 Auto-synced on **2027-01-01** for [`anisur2805`](https://github.com/anisur2805). Excludes personal and private repositories.
 
-- **Merged:** 15 · **Open:** 65 · **Closed:** 19 · **Total:** 99 across 35 repositories
+- **Merged:** 15 · **Open:** 68 · **Closed:** 19 · **Total:** 102 across 37 repositories
 
 ## Merged (15)
 
@@ -26,10 +26,13 @@ Auto-synced on **2027-01-01** for [`anisur2805`](https://github.com/anisur2805).
 
 ## Open / Pending Review
 
-Total open: **65** (sorted by newest first).
+Total open: **68** (sorted by newest first).
 
 | Opened | Repository | PR | Review | Issue | Category | Diff | Approach |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2027-01-01 | [awesomemotive/all-in-one-seo-pack](https://github.com/awesomemotive/all-in-one-seo-pack) | [#3243](https://github.com/awesomemotive/all-in-one-seo-pack/pull/3243) Add Nano (XNO) to the currency list | Awaiting Review | [#3240](https://github.com/awesomemotive/all-in-one-seo-pack/issues/3240) | Feature / Enhancement | `+1/-0` | Adds Nano (XNO) to CURRENCY_LIST, in alphabetical order between Myanma Kyat and Namibian Dollar. |
+| 2027-01-01 | [TablePress/TablePress](https://github.com/TablePress/TablePress) | [#233](https://github.com/TablePress/TablePress/pull/233) Declare TablePress to the WP Consent API | Awaiting Review | [#232](https://github.com/TablePress/TablePress/issues/232) | Enhancement | `+3/-0` | TablePress does not set cookies or collect visitor data. This adds the WP Consent API registration filter so Site Health stops listing the plugin as not conforming when the WP Consent API is active. |
+| 2027-01-01 | [10up/safe-svg](https://github.com/10up/safe-svg) | [#386](https://github.com/10up/safe-svg/pull/386) Declare Safe SVG to the WP Consent API | Review Required | [#384](https://github.com/10up/safe-svg/issues/384) | Enhancement | `+3/-0` | Safe SVG does not set cookies or collect visitor data. This adds the WP Consent API registration filter so Site Health stops listing the plugin as not conforming when the WP Consent API is active. |
 | 2026-12-31 | [WebDevStudios/custom-post-type-ui](https://github.com/WebDevStudios/custom-post-type-ui) | [#1061](https://github.com/WebDevStudios/custom-post-type-ui/pull/1061) Support {{singular}} and {{plural}} placeholders in label autofill | Awaiting Review | [#921](https://github.com/WebDevStudios/custom-post-type-ui/issues/921) | Feature / Enhancement | `+102/-58` | Adds support for {{singular}} and {{plural}} placeholders when the label autofill runs, alongside the existing placeholders. |
 | 2026-12-31 | [WebDevStudios/custom-post-type-ui](https://github.com/WebDevStudios/custom-post-type-ui) | [#1060](https://github.com/WebDevStudios/custom-post-type-ui/pull/1060) Prevent post type and taxonomy slug collisions | Awaiting Review | [#808](https://github.com/WebDevStudios/custom-post-type-ui/issues/808) | Bug Fix | `+36/-35` | Validates post type slugs against CPTUI-saved and registered taxonomies, and taxonomy slugs against CPTUI-saved and registered post types. This includes built-in, public, and private registrations. |
 | 2026-12-31 | [WebDevStudios/custom-post-type-ui](https://github.com/WebDevStudios/custom-post-type-ui) | [#1059](https://github.com/WebDevStudios/custom-post-type-ui/pull/1059) Add active status toggle for post types and taxonomies | Awaiting Review | [#987](https://github.com/WebDevStudios/custom-post-type-ui/issues/987) | Feature / Enhancement | `+248/-7` | Adds an Active selector on the CPTUI add/edit forms so post types and taxonomies can be paused without deleting their saved settings. |
