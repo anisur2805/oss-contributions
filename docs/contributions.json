@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T13:43:34+00:00",
-  "updated_date": "2026-12-31",
+  "generated_at": "2027-01-01T09:18:36+00:00",
+  "updated_date": "2027-01-01",
   "author": {
     "github": "anisur2805",
     "wordpress_org": "anisur8294",
@@ -12,15 +12,23 @@
   },
   "summary": {
     "total": 99,
-    "merged": 7,
-    "open": 73,
+    "merged": 15,
+    "open": 65,
     "closed": 19,
     "repositories": 35,
-    "additions": 8454,
-    "deletions": 1696,
-    "merged_additions": 651,
-    "merged_deletions": 199,
+    "additions": 8586,
+    "deletions": 1828,
+    "merged_additions": 902,
+    "merged_deletions": 440,
     "by_repo": [
+      {
+        "repo": "WordPress/agent-guide",
+        "stars": 10,
+        "total": 8,
+        "merged": 8,
+        "open": 0,
+        "closed": 0
+      },
       {
         "repo": "bootscore/bootscore",
         "stars": 382,
@@ -55,7 +63,7 @@
       },
       {
         "repo": "WordPress/gutenberg",
-        "stars": 11812,
+        "stars": 11813,
         "total": 14,
         "merged": 0,
         "open": 7,
@@ -63,7 +71,7 @@
       },
       {
         "repo": "woocommerce/woocommerce",
-        "stars": 10656,
+        "stars": 10657,
         "total": 4,
         "merged": 0,
         "open": 3,
@@ -79,7 +87,7 @@
       },
       {
         "repo": "WordPress/wordpress-develop",
-        "stars": 3540,
+        "stars": 3543,
         "total": 1,
         "merged": 0,
         "open": 0,
@@ -87,7 +95,7 @@
       },
       {
         "repo": "Yoast/wordpress-seo",
-        "stars": 2040,
+        "stars": 2041,
         "total": 1,
         "merged": 0,
         "open": 1,
@@ -215,7 +223,7 @@
       },
       {
         "repo": "WordPress/openstation",
-        "stars": 283,
+        "stars": 284,
         "total": 4,
         "merged": 0,
         "open": 4,
@@ -239,7 +247,7 @@
       },
       {
         "repo": "WordPress/secure-custom-fields",
-        "stars": 142,
+        "stars": 143,
         "total": 1,
         "merged": 0,
         "open": 1,
@@ -292,14 +300,6 @@
         "merged": 0,
         "open": 0,
         "closed": 1
-      },
-      {
-        "repo": "WordPress/agent-guide",
-        "stars": 10,
-        "total": 8,
-        "merged": 0,
-        "open": 8,
-        "closed": 0
       }
     ],
     "by_category": {
@@ -314,7 +314,7 @@
     },
     "open_review_states": {
       "Awaiting Review": 37,
-      "Review Required": 33,
+      "Review Required": 25,
       "Changes Requested": 2,
       "Approved": 1
     },
@@ -341,6 +341,108 @@
     "Automattic/jetpack#56645"
   ],
   "contributions": [
+    {
+      "id": "WordPress/agent-guide#27",
+      "repo": "WordPress/agent-guide",
+      "repo_stars": 10,
+      "repo_description": "AI Agent Guide for WordPress",
+      "number": 27,
+      "title": "Add page caching must-haves and cached-site WP-Cron note",
+      "url": "https://github.com/WordPress/agent-guide/pull/27",
+      "state": "MERGED",
+      "is_draft": false,
+      "created_at": "2026-12-30",
+      "merged_at": "2027-01-01",
+      "closed_at": "2027-01-01",
+      "additions": 10,
+      "deletions": 10,
+      "changed_files": 4,
+      "merged_by": "griersongithub",
+      "review_decision": "APPROVED",
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 8,
+          "title": "Make it fast: say what to look for in a page caching plugin",
+          "url": "https://github.com/WordPress/agent-guide/issues/8"
+        }
+      ],
+      "category": "Performance",
+      "approach": "guide/intents.md: Add page caching must-haves and a “page cache” search term, and point to Tools → Site Health for detection.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "WordPress/agent-guide#26",
+      "repo": "WordPress/agent-guide",
+      "repo_stars": 10,
+      "repo_description": "AI Agent Guide for WordPress",
+      "number": 26,
+      "title": "Drop 404 logs and news sitemaps from plugin must-haves",
+      "url": "https://github.com/WordPress/agent-guide/pull/26",
+      "state": "MERGED",
+      "is_draft": false,
+      "created_at": "2026-12-30",
+      "merged_at": "2027-01-01",
+      "closed_at": "2027-01-01",
+      "additions": 17,
+      "deletions": 17,
+      "changed_files": 5,
+      "merged_by": "griersongithub",
+      "review_decision": "APPROVED",
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 6,
+          "title": "SEO plugin jobs: a 404 log and a news sitemap shouldn't be must-haves",
+          "url": "https://github.com/WordPress/agent-guide/issues/6"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "guide/intents.md: Remove the 404 log from the redirects answer and mention the old sitemap, server logs, Search Console and 404 logs as ways to find old URLs.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "WordPress/agent-guide#25",
+      "repo": "WordPress/agent-guide",
+      "repo_stars": 10,
+      "repo_description": "AI Agent Guide for WordPress",
+      "number": 25,
+      "title": "Update Playground CLI Node.js requirement to 24.18+",
+      "url": "https://github.com/WordPress/agent-guide/pull/25",
+      "state": "MERGED",
+      "is_draft": false,
+      "created_at": "2026-12-30",
+      "merged_at": "2027-01-01",
+      "closed_at": "2027-01-01",
+      "additions": 18,
+      "deletions": 18,
+      "changed_files": 9,
+      "merged_by": "griersongithub",
+      "review_decision": "APPROVED",
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 24,
+          "title": "Node.js requirement for the Playground CLI is out of date",
+          "url": "https://github.com/WordPress/agent-guide/issues/24"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "Update the Playground CLI Node.js requirement from 20.18+ to 24.18+ in guide/skill.md, guide/core/testing.md, and guide/sites/index.md, plus MAINTAINING.md and README.md.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
     {
       "id": "woocommerce/woocommerce-gateway-stripe#6368",
       "repo": "woocommerce/woocommerce-gateway-stripe",
@@ -376,6 +478,176 @@
       "featured": false
     },
     {
+      "id": "WordPress/agent-guide#23",
+      "repo": "WordPress/agent-guide",
+      "repo_stars": 10,
+      "repo_description": "AI Agent Guide for WordPress",
+      "number": 23,
+      "title": "Correct outdated schema claims in site profiles",
+      "url": "https://github.com/WordPress/agent-guide/pull/23",
+      "state": "MERGED",
+      "is_draft": false,
+      "created_at": "2026-12-29",
+      "merged_at": "2026-12-31",
+      "closed_at": "2026-12-31",
+      "additions": 42,
+      "deletions": 42,
+      "changed_files": 8,
+      "merged_by": "griersongithub",
+      "review_decision": "APPROVED",
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 7,
+          "title": "Schema advice: three claims that are wrong or out of date",
+          "url": "https://github.com/WordPress/agent-guide/issues/7"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "guide/sites/recipes.md: Recipe schema makes the site eligible for rich search results. It does not guarantee them, and Google says its AI features do not require structured data.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "WordPress/agent-guide#22",
+      "repo": "WordPress/agent-guide",
+      "repo_stars": 10,
+      "repo_description": "AI Agent Guide for WordPress",
+      "number": 22,
+      "title": "Intents: add privacy requests and point to core export and erase tools",
+      "url": "https://github.com/WordPress/agent-guide/pull/22",
+      "state": "MERGED",
+      "is_draft": false,
+      "created_at": "2026-12-29",
+      "merged_at": "2026-12-31",
+      "closed_at": "2026-12-31",
+      "additions": 66,
+      "deletions": 58,
+      "changed_files": 11,
+      "merged_by": "griersongithub",
+      "review_decision": "APPROVED",
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 5,
+          "title": "Intents: add privacy requests, core already has the tools",
+          "url": "https://github.com/WordPress/agent-guide/issues/5"
+        }
+      ],
+      "category": "Feature / Enhancement",
+      "approach": "Adds a \"Handle privacy requests\" entry under Site essentials in guide/intents.md. It names the core privacy policy page and the export and erase tools, asks the agent to check that plugins add their data to them, and…",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "WordPress/agent-guide#21",
+      "repo": "WordPress/agent-guide",
+      "repo_stars": 10,
+      "repo_description": "AI Agent Guide for WordPress",
+      "number": 21,
+      "title": "Troubleshooting: Playground allows alert, confirm and prompt",
+      "url": "https://github.com/WordPress/agent-guide/pull/21",
+      "state": "MERGED",
+      "is_draft": false,
+      "created_at": "2026-12-29",
+      "merged_at": "2026-12-31",
+      "closed_at": "2026-12-31",
+      "additions": 24,
+      "deletions": 24,
+      "changed_files": 5,
+      "merged_by": "griersongithub",
+      "review_decision": "APPROVED",
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 3,
+          "title": "Troubleshooting: WordPress Playground doesn't block alert(), confirm() or prompt()",
+          "url": "https://github.com/WordPress/agent-guide/issues/3"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "WordPress Playground includes allow-modals in its WordPress iframe, so it does not block alert(), confirm() or prompt(). Habit 1 now says some sandboxed frames block them unless they set allow-modals.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "WordPress/agent-guide#20",
+      "repo": "WordPress/agent-guide",
+      "repo_stars": 10,
+      "repo_description": "AI Agent Guide for WordPress",
+      "number": 20,
+      "title": "Performance and PWA: update Core Web Vitals, Lighthouse and Performance Lab facts",
+      "url": "https://github.com/WordPress/agent-guide/pull/20",
+      "state": "MERGED",
+      "is_draft": false,
+      "created_at": "2026-12-29",
+      "merged_at": "2026-12-31",
+      "closed_at": "2026-12-31",
+      "additions": 18,
+      "deletions": 18,
+      "changed_files": 4,
+      "merged_by": "griersongithub",
+      "review_decision": "APPROVED",
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 9,
+          "title": "Performance and PWA: four tool and core facts to update",
+          "url": "https://github.com/WordPress/agent-guide/issues/9"
+        }
+      ],
+      "category": "Performance",
+      "approach": "guide/core/performance.md: block styles load on demand in classic themes since WordPress 6.9; PageSpeed Insights shows real-user data and Lighthouse does not measure INP; Performance Lab features are separate plugins.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
+      "id": "WordPress/agent-guide#19",
+      "repo": "WordPress/agent-guide",
+      "repo_stars": 10,
+      "repo_description": "AI Agent Guide for WordPress",
+      "number": 19,
+      "title": "Security: say wp_kses_post filters HTML and does not escape it",
+      "url": "https://github.com/WordPress/agent-guide/pull/19",
+      "state": "MERGED",
+      "is_draft": false,
+      "created_at": "2026-12-29",
+      "merged_at": "2026-12-31",
+      "closed_at": "2026-12-31",
+      "additions": 56,
+      "deletions": 54,
+      "changed_files": 10,
+      "merged_by": "griersongithub",
+      "review_decision": "APPROVED",
+      "comments_count": 0,
+      "labels": [],
+      "issues": [
+        {
+          "number": 4,
+          "title": "Security: wp_kses_post() filters HTML, it doesn't escape it",
+          "url": "https://github.com/WordPress/agent-guide/issues/4"
+        }
+      ],
+      "category": "Security",
+      "approach": "Rule 4 in guide/core/security.md listed wp_kses_post() next to the escaping functions. It keeps HTML, including id, class, style and data-*, so it is not safe for text from visitors or customers.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
       "id": "WebDevStudios/custom-post-type-ui#1061",
       "repo": "WebDevStudios/custom-post-type-ui",
       "repo_stars": 640,
@@ -393,7 +665,7 @@
       "changed_files": 4,
       "merged_by": null,
       "review_decision": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "labels": [],
       "issues": [
         {
@@ -461,7 +733,7 @@
       "changed_files": 6,
       "merged_by": null,
       "review_decision": null,
-      "comments_count": 0,
+      "comments_count": 1,
       "labels": [],
       "issues": [
         {
@@ -1018,7 +1290,7 @@
     {
       "id": "WordPress/gutenberg#89188",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11812,
+      "repo_stars": 11813,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 89188,
       "title": "Block Patterns List: Defer and unmount offscreen pattern previews",
@@ -1057,7 +1329,7 @@
     {
       "id": "WordPress/gutenberg#89187",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11812,
+      "repo_stars": 11813,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 89187,
       "title": "Command Palette: Hide duplicate Transform to Group command",
@@ -1097,7 +1369,7 @@
     {
       "id": "WordPress/gutenberg#89176",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11812,
+      "repo_stars": 11813,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 89176,
       "title": "Code: Strip wrapping <code> tag when transforming from Paragraph",
@@ -1135,111 +1407,9 @@
       "featured": false
     },
     {
-      "id": "WordPress/agent-guide#27",
-      "repo": "WordPress/agent-guide",
-      "repo_stars": 10,
-      "repo_description": "AI Agent Guide for WordPress",
-      "number": 27,
-      "title": "Add page caching must-haves and cached-site WP-Cron note",
-      "url": "https://github.com/WordPress/agent-guide/pull/27",
-      "state": "OPEN",
-      "is_draft": false,
-      "created_at": "2026-12-30",
-      "merged_at": null,
-      "closed_at": null,
-      "additions": 14,
-      "deletions": 14,
-      "changed_files": 4,
-      "merged_by": null,
-      "review_decision": "REVIEW_REQUIRED",
-      "comments_count": 0,
-      "labels": [],
-      "issues": [
-        {
-          "number": 8,
-          "title": "Make it fast: say what to look for in a page caching plugin",
-          "url": "https://github.com/WordPress/agent-guide/issues/8"
-        }
-      ],
-      "category": "Performance",
-      "approach": "guide/intents.md: Add page caching must-haves and a “page cache” search term, and point to Tools → Site Health for detection.",
-      "impact": null,
-      "outcome": null,
-      "outcome_note": null,
-      "featured": false
-    },
-    {
-      "id": "WordPress/agent-guide#26",
-      "repo": "WordPress/agent-guide",
-      "repo_stars": 10,
-      "repo_description": "AI Agent Guide for WordPress",
-      "number": 26,
-      "title": "Drop 404 logs and news sitemaps from plugin must-haves",
-      "url": "https://github.com/WordPress/agent-guide/pull/26",
-      "state": "OPEN",
-      "is_draft": false,
-      "created_at": "2026-12-30",
-      "merged_at": null,
-      "closed_at": null,
-      "additions": 19,
-      "deletions": 19,
-      "changed_files": 5,
-      "merged_by": null,
-      "review_decision": "REVIEW_REQUIRED",
-      "comments_count": 0,
-      "labels": [],
-      "issues": [
-        {
-          "number": 6,
-          "title": "SEO plugin jobs: a 404 log and a news sitemap shouldn't be must-haves",
-          "url": "https://github.com/WordPress/agent-guide/issues/6"
-        }
-      ],
-      "category": "Enhancement",
-      "approach": "guide/intents.md: Remove the 404 log from the redirects answer and mention the old sitemap, server logs, Search Console and 404 logs as ways to find old URLs.",
-      "impact": null,
-      "outcome": null,
-      "outcome_note": null,
-      "featured": false
-    },
-    {
-      "id": "WordPress/agent-guide#25",
-      "repo": "WordPress/agent-guide",
-      "repo_stars": 10,
-      "repo_description": "AI Agent Guide for WordPress",
-      "number": 25,
-      "title": "Update Playground CLI Node.js requirement to 24.18+",
-      "url": "https://github.com/WordPress/agent-guide/pull/25",
-      "state": "OPEN",
-      "is_draft": false,
-      "created_at": "2026-12-30",
-      "merged_at": null,
-      "closed_at": null,
-      "additions": 16,
-      "deletions": 16,
-      "changed_files": 7,
-      "merged_by": null,
-      "review_decision": "REVIEW_REQUIRED",
-      "comments_count": 0,
-      "labels": [],
-      "issues": [
-        {
-          "number": 24,
-          "title": "Node.js requirement for the Playground CLI is out of date",
-          "url": "https://github.com/WordPress/agent-guide/issues/24"
-        }
-      ],
-      "category": "Enhancement",
-      "approach": "Update the Playground CLI Node.js requirement from 20.18+ to 24.18+ in guide/skill.md, guide/core/testing.md, and guide/sites/index.md, plus MAINTAINING.md and README.md.",
-      "impact": null,
-      "outcome": null,
-      "outcome_note": null,
-      "featured": false
-    },
-    {
       "id": "woocommerce/woocommerce#72757",
       "repo": "woocommerce/woocommerce",
-      "repo_stars": 10656,
+      "repo_stars": 10657,
       "repo_description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
       "number": 72757,
       "title": "Replace deprecated unload listeners with pagehide in CES and email editor",
@@ -1276,7 +1446,7 @@
     {
       "id": "woocommerce/woocommerce#72756",
       "repo": "woocommerce/woocommerce",
-      "repo_stars": 10656,
+      "repo_stars": 10657,
       "repo_description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
       "number": 72756,
       "title": "Bound FilterData product IDs object cache and hit empty results",
@@ -1653,7 +1823,7 @@
     {
       "id": "WordPress/secure-custom-fields#679",
       "repo": "WordPress/secure-custom-fields",
-      "repo_stars": 142,
+      "repo_stars": 143,
       "repo_description": "Secure Custom Fields",
       "number": 679,
       "title": "Preserve backslashes when importing, duplicating and toggling settings",
@@ -1679,176 +1849,6 @@
       ],
       "category": "Enhancement",
       "approach": "Settings that contain a backslash (date formats like j F Y \\a\\t H:i, regular expressions, namespaced callbacks) were damaged when a field group or field was duplicated or imported, when an internal post type was…",
-      "impact": null,
-      "outcome": null,
-      "outcome_note": null,
-      "featured": false
-    },
-    {
-      "id": "WordPress/agent-guide#23",
-      "repo": "WordPress/agent-guide",
-      "repo_stars": 10,
-      "repo_description": "AI Agent Guide for WordPress",
-      "number": 23,
-      "title": "Correct outdated schema claims in site profiles",
-      "url": "https://github.com/WordPress/agent-guide/pull/23",
-      "state": "OPEN",
-      "is_draft": false,
-      "created_at": "2026-12-29",
-      "merged_at": null,
-      "closed_at": null,
-      "additions": 20,
-      "deletions": 20,
-      "changed_files": 5,
-      "merged_by": null,
-      "review_decision": "REVIEW_REQUIRED",
-      "comments_count": 0,
-      "labels": [],
-      "issues": [
-        {
-          "number": 7,
-          "title": "Schema advice: three claims that are wrong or out of date",
-          "url": "https://github.com/WordPress/agent-guide/issues/7"
-        }
-      ],
-      "category": "Enhancement",
-      "approach": "guide/sites/recipes.md: Recipe schema makes the site eligible for rich search results. It does not guarantee them, and Google says its AI features do not require structured data.",
-      "impact": null,
-      "outcome": null,
-      "outcome_note": null,
-      "featured": false
-    },
-    {
-      "id": "WordPress/agent-guide#22",
-      "repo": "WordPress/agent-guide",
-      "repo_stars": 10,
-      "repo_description": "AI Agent Guide for WordPress",
-      "number": 22,
-      "title": "Intents: add privacy requests and point to core export and erase tools",
-      "url": "https://github.com/WordPress/agent-guide/pull/22",
-      "state": "OPEN",
-      "is_draft": false,
-      "created_at": "2026-12-29",
-      "merged_at": null,
-      "closed_at": null,
-      "additions": 12,
-      "deletions": 6,
-      "changed_files": 3,
-      "merged_by": null,
-      "review_decision": "REVIEW_REQUIRED",
-      "comments_count": 0,
-      "labels": [],
-      "issues": [
-        {
-          "number": 5,
-          "title": "Intents: add privacy requests, core already has the tools",
-          "url": "https://github.com/WordPress/agent-guide/issues/5"
-        }
-      ],
-      "category": "Feature / Enhancement",
-      "approach": "Adds a \"Handle privacy requests\" entry under Site essentials in guide/intents.md. It names the core privacy policy page and the export and erase tools, asks the agent to check that plugins add their data to them, and…",
-      "impact": null,
-      "outcome": null,
-      "outcome_note": null,
-      "featured": false
-    },
-    {
-      "id": "WordPress/agent-guide#21",
-      "repo": "WordPress/agent-guide",
-      "repo_stars": 10,
-      "repo_description": "AI Agent Guide for WordPress",
-      "number": 21,
-      "title": "Troubleshooting: Playground allows alert, confirm and prompt",
-      "url": "https://github.com/WordPress/agent-guide/pull/21",
-      "state": "OPEN",
-      "is_draft": false,
-      "created_at": "2026-12-29",
-      "merged_at": null,
-      "closed_at": null,
-      "additions": 8,
-      "deletions": 8,
-      "changed_files": 3,
-      "merged_by": null,
-      "review_decision": "REVIEW_REQUIRED",
-      "comments_count": 0,
-      "labels": [],
-      "issues": [
-        {
-          "number": 3,
-          "title": "Troubleshooting: WordPress Playground doesn't block alert(), confirm() or prompt()",
-          "url": "https://github.com/WordPress/agent-guide/issues/3"
-        }
-      ],
-      "category": "Enhancement",
-      "approach": "WordPress Playground includes allow-modals in its WordPress iframe, so it does not block alert(), confirm() or prompt(). Habit 1 now says some sandboxed frames block them unless they set allow-modals.",
-      "impact": null,
-      "outcome": null,
-      "outcome_note": null,
-      "featured": false
-    },
-    {
-      "id": "WordPress/agent-guide#20",
-      "repo": "WordPress/agent-guide",
-      "repo_stars": 10,
-      "repo_description": "AI Agent Guide for WordPress",
-      "number": 20,
-      "title": "Performance and PWA: update Core Web Vitals, Lighthouse and Performance Lab facts",
-      "url": "https://github.com/WordPress/agent-guide/pull/20",
-      "state": "OPEN",
-      "is_draft": false,
-      "created_at": "2026-12-29",
-      "merged_at": null,
-      "closed_at": null,
-      "additions": 18,
-      "deletions": 18,
-      "changed_files": 4,
-      "merged_by": null,
-      "review_decision": "REVIEW_REQUIRED",
-      "comments_count": 0,
-      "labels": [],
-      "issues": [
-        {
-          "number": 9,
-          "title": "Performance and PWA: four tool and core facts to update",
-          "url": "https://github.com/WordPress/agent-guide/issues/9"
-        }
-      ],
-      "category": "Performance",
-      "approach": "guide/core/performance.md: block styles load on demand in classic themes since WordPress 6.9; PageSpeed Insights shows real-user data and Lighthouse does not measure INP; Performance Lab features are separate plugins.",
-      "impact": null,
-      "outcome": null,
-      "outcome_note": null,
-      "featured": false
-    },
-    {
-      "id": "WordPress/agent-guide#19",
-      "repo": "WordPress/agent-guide",
-      "repo_stars": 10,
-      "repo_description": "AI Agent Guide for WordPress",
-      "number": 19,
-      "title": "Security: say wp_kses_post filters HTML and does not escape it",
-      "url": "https://github.com/WordPress/agent-guide/pull/19",
-      "state": "OPEN",
-      "is_draft": false,
-      "created_at": "2026-12-29",
-      "merged_at": null,
-      "closed_at": null,
-      "additions": 12,
-      "deletions": 8,
-      "changed_files": 3,
-      "merged_by": null,
-      "review_decision": "REVIEW_REQUIRED",
-      "comments_count": 0,
-      "labels": [],
-      "issues": [
-        {
-          "number": 4,
-          "title": "Security: wp_kses_post() filters HTML, it doesn't escape it",
-          "url": "https://github.com/WordPress/agent-guide/issues/4"
-        }
-      ],
-      "category": "Security",
-      "approach": "Rule 4 in guide/core/security.md listed wp_kses_post() next to the escaping functions. It keeps HTML, including id, class, style and data-*, so it is not safe for text from visitors or customers.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -2039,7 +2039,7 @@
     {
       "id": "WordPress/openstation#1206",
       "repo": "WordPress/openstation",
-      "repo_stars": 283,
+      "repo_stars": 284,
       "repo_description": "OpenStation is a WordPress plugin that turns /wp-admin into a desktop-style interface with movable windows and a dock menu. It’s opt-in per user, doesn’t change core, and fully reverts on deactivation.",
       "number": 1206,
       "title": "Games: return newest challenges first in the inbox",
@@ -2073,7 +2073,7 @@
     {
       "id": "WordPress/openstation#1205",
       "repo": "WordPress/openstation",
-      "repo_stars": 283,
+      "repo_stars": 284,
       "repo_description": "OpenStation is a WordPress plugin that turns /wp-admin into a desktop-style interface with movable windows and a dock menu. It’s opt-in per user, doesn’t change core, and fully reverts on deactivation.",
       "number": 1205,
       "title": "Use filterable default wallpaper in OS settings defaults",
@@ -2107,7 +2107,7 @@
     {
       "id": "WordPress/gutenberg#89137",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11812,
+      "repo_stars": 11813,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 89137,
       "title": "Global Styles: keep style and layout changes in Dimensions panel",
@@ -2143,7 +2143,7 @@
     {
       "id": "WordPress/gutenberg#89136",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11812,
+      "repo_stars": 11813,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 89136,
       "title": "api-fetch: retry nonce refresh for unparsed 403 responses",
@@ -2180,7 +2180,7 @@
     {
       "id": "WordPress/gutenberg#87966",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11812,
+      "repo_stars": 11813,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 87966,
       "title": "Docs: Document registering custom entities in @wordpress/core-data",
@@ -2455,7 +2455,7 @@
     {
       "id": "WordPress/openstation#1203",
       "repo": "WordPress/openstation",
-      "repo_stars": 283,
+      "repo_stars": 284,
       "repo_description": "OpenStation is a WordPress plugin that turns /wp-admin into a desktop-style interface with movable windows and a dock menu. It’s opt-in per user, doesn’t change core, and fully reverts on deactivation.",
       "number": 1203,
       "title": "PWA: narrow navigation interception and retry failed asset fetches",
@@ -2489,7 +2489,7 @@
     {
       "id": "WordPress/openstation#1202",
       "repo": "WordPress/openstation",
-      "repo_stars": 283,
+      "repo_stars": 284,
       "repo_description": "OpenStation is a WordPress plugin that turns /wp-admin into a desktop-style interface with movable windows and a dock menu. It’s opt-in per user, doesn’t change core, and fully reverts on deactivation.",
       "number": 1202,
       "title": "Desktop themes: keep the installed theme when an update fails",
@@ -2853,7 +2853,7 @@
     {
       "id": "Yoast/wordpress-seo#23935",
       "repo": "Yoast/wordpress-seo",
-      "repo_stars": 2040,
+      "repo_stars": 2041,
       "repo_description": "Yoast SEO for WordPress",
       "number": 23935,
       "title": "fix: hide restricted meta from autosave REST responses",
@@ -2923,7 +2923,7 @@
     {
       "id": "WordPress/gutenberg#88481",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11812,
+      "repo_stars": 11813,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 88481,
       "title": "Code block: Keep backticks as text",
@@ -2960,7 +2960,7 @@
     {
       "id": "WordPress/gutenberg#88476",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11812,
+      "repo_stars": 11813,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 88476,
       "title": "Block Supports: Allow CSS math functions in block gap values",
@@ -3031,7 +3031,7 @@
     {
       "id": "woocommerce/woocommerce#71979",
       "repo": "woocommerce/woocommerce",
-      "repo_stars": 10656,
+      "repo_stars": 10657,
       "repo_description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
       "number": 71979,
       "title": "Fix HPOS sync overwriting multi-value order meta",
@@ -3102,7 +3102,7 @@
     {
       "id": "WordPress/gutenberg#88307",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11812,
+      "repo_stars": 11813,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 88307,
       "title": "Calendar: don't throw on unsupported timeZone values",
@@ -3139,7 +3139,7 @@
     {
       "id": "WordPress/gutenberg#88217",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11812,
+      "repo_stars": 11813,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 88217,
       "title": "Comments block: don't render for password-protected posts",
@@ -3176,7 +3176,7 @@
     {
       "id": "woocommerce/woocommerce#71976",
       "repo": "woocommerce/woocommerce",
-      "repo_stars": 10656,
+      "repo_stars": 10657,
       "repo_description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
       "number": 71976,
       "title": "Fix vertical alignment of Checkout radio inputs",
@@ -3213,7 +3213,7 @@
     {
       "id": "WordPress/gutenberg#88056",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11812,
+      "repo_stars": 11813,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 88056,
       "title": "Docs: Split the Interactivity API reference into focused pages",
@@ -3250,7 +3250,7 @@
     {
       "id": "WordPress/gutenberg#87968",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11812,
+      "repo_stars": 11813,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 87968,
       "title": "Docs: Import createRoot from @wordpress/element in guides",
@@ -3280,7 +3280,7 @@
     {
       "id": "WordPress/gutenberg#87967",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11812,
+      "repo_stars": 11813,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 87967,
       "title": "Docs: Add a guide for moving away from meta boxes",
@@ -3350,7 +3350,7 @@
     {
       "id": "WordPress/wordpress-develop#12419",
       "repo": "WordPress/wordpress-develop",
-      "repo_stars": 3540,
+      "repo_stars": 3543,
       "repo_description": "WordPress Develop, Git-ified. Synced from git://develop.git.wordpress.org/, including branches and tags! This repository is just a mirror of the WordPress subversion repository. Please include a link to a pre-existing ticket on https://core.trac.wordpress.org/ with every pull request.",
       "number": 12419,
       "title": "Formatting: Convert non-breaking spaces to hyphens in all contexts in sanitize_title_with_dashes()",
@@ -3412,7 +3412,7 @@
     {
       "id": "WordPress/gutenberg#61724",
       "repo": "WordPress/gutenberg",
-      "repo_stars": 11812,
+      "repo_stars": 11813,
       "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
       "number": 61724,
       "title": "Make the DOM ready before executing the Script",

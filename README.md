@@ -2,7 +2,7 @@
 
 Curated, auto-synced engineering log of public open-source pull requests by **Anisur Rahman** ([Portfolio](https://portfolio.clandevs.cc/) · [GitHub](https://github.com/anisur2805) · [WordPress.org](https://profiles.wordpress.org/anisur8294/) · [Interactive Dashboard](https://anisur2805.github.io/oss-contributions/)).
 
-![Merged PRs](https://img.shields.io/badge/Merged-7-2da44e?style=flat-square) ![Open PRs](https://img.shields.io/badge/Open-73-d29922?style=flat-square) ![Closed PRs](https://img.shields.io/badge/Closed-19-6e7781?style=flat-square) ![Repositories](https://img.shields.io/badge/Repos-35-0969da?style=flat-square) ![Last Synced](https://img.shields.io/badge/Synced-2026-12-31-57606a?style=flat-square)
+![Merged PRs](https://img.shields.io/badge/Merged-15-2da44e?style=flat-square) ![Open PRs](https://img.shields.io/badge/Open-65-d29922?style=flat-square) ![Closed PRs](https://img.shields.io/badge/Closed-19-6e7781?style=flat-square) ![Repositories](https://img.shields.io/badge/Repos-35-0969da?style=flat-square) ![Last Synced](https://img.shields.io/badge/Synced-2027-01-01-57606a?style=flat-square)
 
 > **Scope & Transparency:** Only **public external repositories** are counted. Personal repos (`anisur2805/*`) and private repositories are excluded. Every PR status, diff stat, and issue link is synced directly from the GitHub GraphQL API. See [`APPROACH.md`](APPROACH.md) for engineering methodology and [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) for the complete ledger.
 
@@ -11,11 +11,11 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 | Metric | Value |
 | --- | ---: |
 | Total External Public PRs | **99** |
-| Merged | **7** |
-| Open (Pending Review) | **73** |
+| Merged | **15** |
+| Open (Pending Review) | **65** |
 | Closed (Not Merged) | **19** |
 | Repositories Contributed To | **35** |
-| Lines Changed (Merged) | `+651 / -199` |
+| Lines Changed (Merged) | `+902 / -440` |
 
 ## Highlighted Work
 
@@ -67,11 +67,19 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 - **Approach:** Encoded `[` as `&#091;` in rendered Code block content after normalization (matching Core saved HTML) and in the copy button's `data-copy-text` attribute, plus added a regression test and changelog entry.
 - **Impact:** Prevents shortcodes inside code examples from executing on published pages.
 
-## Merged Pull Requests (7)
+## Merged Pull Requests (15)
 
 | Repository | PR | Issue | Category | Diff | Merged | Approach |
 | --- | --- | --- | --- | --- | --- | --- |
+| [WordPress/agent-guide](https://github.com/WordPress/agent-guide) | [#27](https://github.com/WordPress/agent-guide/pull/27) Add page caching must-haves and cached-site WP-Cron note | [#8](https://github.com/WordPress/agent-guide/issues/8) | Performance | `+10/-10` | 2027-01-01 | guide/intents.md: Add page caching must-haves and a “page cache” search term, and point to Tools → Site Health for detection. |
+| [WordPress/agent-guide](https://github.com/WordPress/agent-guide) | [#26](https://github.com/WordPress/agent-guide/pull/26) Drop 404 logs and news sitemaps from plugin must-haves | [#6](https://github.com/WordPress/agent-guide/issues/6) | Enhancement | `+17/-17` | 2027-01-01 | guide/intents.md: Remove the 404 log from the redirects answer and mention the old sitemap, server logs, Search Console and 404 logs as ways to find old URLs. |
+| [WordPress/agent-guide](https://github.com/WordPress/agent-guide) | [#25](https://github.com/WordPress/agent-guide/pull/25) Update Playground CLI Node.js requirement to 24.18+ | [#24](https://github.com/WordPress/agent-guide/issues/24) | Enhancement | `+18/-18` | 2027-01-01 | Update the Playground CLI Node.js requirement from 20.18+ to 24.18+ in guide/skill.md, guide/core/testing.md, and guide/sites/index.md, plus MAINTAINING.md and README.md. |
 | [woocommerce/woocommerce-gateway-stripe](https://github.com/woocommerce/woocommerce-gateway-stripe) | [#6368](https://github.com/woocommerce/woocommerce-gateway-stripe/pull/6368) Use currency decimal places for Stripe Dashboard refund amounts | [#6366](https://github.com/woocommerce/woocommerce-gateway-stripe/issues/6366) | Enhancement | `+108/-27` | 2026-12-31 | WC_Stripe_Webhook_Handler divided refund amounts by 100 for every currency that is not zero-decimal. Three-decimal currencies (BHD, JOD, KWD, OMR, TND) use 1000 minor units, so a KWD refund of 5.000 was recorded as 50. |
+| [WordPress/agent-guide](https://github.com/WordPress/agent-guide) | [#23](https://github.com/WordPress/agent-guide/pull/23) Correct outdated schema claims in site profiles | [#7](https://github.com/WordPress/agent-guide/issues/7) | Enhancement | `+42/-42` | 2026-12-31 | guide/sites/recipes.md: Recipe schema makes the site eligible for rich search results. It does not guarantee them, and Google says its AI features do not require structured data. |
+| [WordPress/agent-guide](https://github.com/WordPress/agent-guide) | [#22](https://github.com/WordPress/agent-guide/pull/22) Intents: add privacy requests and point to core export and erase tools | [#5](https://github.com/WordPress/agent-guide/issues/5) | Feature / Enhancement | `+66/-58` | 2026-12-31 | Adds a "Handle privacy requests" entry under Site essentials in guide/intents.md. It names the core privacy policy page and the export and erase tools, asks the agent to check that plugins add their data to them, and… |
+| [WordPress/agent-guide](https://github.com/WordPress/agent-guide) | [#21](https://github.com/WordPress/agent-guide/pull/21) Troubleshooting: Playground allows alert, confirm and prompt | [#3](https://github.com/WordPress/agent-guide/issues/3) | Enhancement | `+24/-24` | 2026-12-31 | WordPress Playground includes allow-modals in its WordPress iframe, so it does not block alert(), confirm() or prompt(). Habit 1 now says some sandboxed frames block them unless they set allow-modals. |
+| [WordPress/agent-guide](https://github.com/WordPress/agent-guide) | [#20](https://github.com/WordPress/agent-guide/pull/20) Performance and PWA: update Core Web Vitals, Lighthouse and Performance Lab facts | [#9](https://github.com/WordPress/agent-guide/issues/9) | Performance | `+18/-18` | 2026-12-31 | guide/core/performance.md: block styles load on demand in classic themes since WordPress 6.9; PageSpeed Insights shows real-user data and Lighthouse does not measure INP; Performance Lab features are separate plugins. |
+| [WordPress/agent-guide](https://github.com/WordPress/agent-guide) | [#19](https://github.com/WordPress/agent-guide/pull/19) Security: say wp_kses_post filters HTML and does not escape it | [#4](https://github.com/WordPress/agent-guide/issues/4) | Security | `+56/-54` | 2026-12-31 | Rule 4 in guide/core/security.md listed wp_kses_post() next to the escaping functions. It keeps HTML, including id, class, style and data-*, so it is not safe for text from visitors or customers. |
 | [wp-cli/wp-cli](https://github.com/wp-cli/wp-cli) | [#6572](https://github.com/wp-cli/wp-cli/pull/6572) Fix alias regex character range | [#6570](https://github.com/wp-cli/wp-cli/issues/6570) | Bug Fix | `+30/-1` | 2026-12-28 | Root-caused an unescaped hyphen in `Configurator::ALIAS_REGEX` (`[A-Za-z0-9-_\.\-]`) where PCRE interpreted `9-_` as an ASCII range allowing invalid chars (`:`, `@`, `?`, `[`). Moved the hyphen to the end (`^@[A-Za-z0-9._-]+$`) and added focused unit tests (`ConfiguratorTest::testAliasRegex`). |
 | [woocommerce/woocommerce-google-analytics-integration](https://github.com/woocommerce/woocommerce-google-analytics-integration) | [#774](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/774) Print gtag.js as async by not depending on it from main.js | [#771](https://github.com/woocommerce/woocommerce-google-analytics-integration/issues/771) | Performance | `+11/-8` | 2026-12-28 | Identified that `main.js` listed `google-tag-manager` (`gtag.js`) as a dependency without a loading strategy, causing WordPress to strip the `async` attribute and block rendering. Because the tracker only invokes the inline stub on `gtag_script_handle`, removed the hard dependency so `gtag.js` loads asynchronously. |
 | [bootscore/bootscore](https://github.com/bootscore/bootscore) | [#737](https://github.com/bootscore/bootscore/pull/737) Fix: Tax include and exclude subtotal in WC Mini Cart. | — | Bug Fix | `+9/-2` | 2024-03-22 | Fixed tax-inclusive vs tax-exclusive subtotal display inside the WooCommerce mini-cart to respect store tax settings. |
@@ -83,15 +91,16 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 
 | Repository | Stars | Total | Merged | Open | Closed |
 | --- | ---: | ---: | ---: | ---: | ---: |
+| [WordPress/agent-guide](https://github.com/WordPress/agent-guide) | 10 | 8 | 8 | 0 | 0 |
 | [bootscore/bootscore](https://github.com/bootscore/bootscore) | 382 | 6 | 4 | 0 | 2 |
 | [wp-cli/wp-cli](https://github.com/wp-cli/wp-cli) | 5,195 | 1 | 1 | 0 | 0 |
 | [woocommerce/woocommerce-gateway-stripe](https://github.com/woocommerce/woocommerce-gateway-stripe) | 294 | 2 | 1 | 1 | 0 |
 | [woocommerce/woocommerce-google-analytics-integration](https://github.com/woocommerce/woocommerce-google-analytics-integration) | 177 | 1 | 1 | 0 | 0 |
-| [WordPress/gutenberg](https://github.com/WordPress/gutenberg) | 11,812 | 14 | 0 | 7 | 7 |
-| [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce) | 10,656 | 4 | 0 | 3 | 1 |
+| [WordPress/gutenberg](https://github.com/WordPress/gutenberg) | 11,813 | 14 | 0 | 7 | 7 |
+| [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce) | 10,657 | 4 | 0 | 3 | 1 |
 | [elementor/elementor](https://github.com/elementor/elementor) | 7,141 | 10 | 0 | 7 | 3 |
-| [WordPress/wordpress-develop](https://github.com/WordPress/wordpress-develop) | 3,540 | 1 | 0 | 0 | 1 |
-| [Yoast/wordpress-seo](https://github.com/Yoast/wordpress-seo) | 2,040 | 1 | 0 | 1 | 0 |
+| [WordPress/wordpress-develop](https://github.com/WordPress/wordpress-develop) | 3,543 | 1 | 0 | 0 | 1 |
+| [Yoast/wordpress-seo](https://github.com/Yoast/wordpress-seo) | 2,041 | 1 | 0 | 1 | 0 |
 | [Automattic/jetpack](https://github.com/Automattic/jetpack) | 1,867 | 1 | 0 | 1 | 0 |
 | [johnbillion/query-monitor](https://github.com/johnbillion/query-monitor) | 1,785 | 1 | 0 | 1 | 0 |
 | [awesomemotive/easy-digital-downloads](https://github.com/awesomemotive/easy-digital-downloads) | 892 | 2 | 0 | 2 | 0 |
@@ -102,18 +111,17 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 | [WordPress/create-block-theme](https://github.com/WordPress/create-block-theme) | 425 | 1 | 0 | 1 | 0 |
 | [WordPress/ai](https://github.com/WordPress/ai) | 419 | 1 | 0 | 1 | 0 |
 | [polylang/polylang](https://github.com/polylang/polylang) | 394 | 3 | 0 | 3 | 0 |
-| [WordPress/sqlite-database-integration](https://github.com/WordPress/sqlite-database-integration) | 374 | 3 | 0 | 3 | 0 |
 
 *Showing top 20 of 35 repositories. Full breakdown in [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) and [`data/contributions.json`](data/contributions.json).*
 
-## Open / Pending Review (73)
+## Open / Pending Review (65)
 
-Currently **73** open PRs across major WordPress & WooCommerce ecosystem repositories (including `WordPress/gutenberg`, `woocommerce/woocommerce`, `elementor/elementor`, `Automattic/jetpack`, `Yoast/wordpress-seo`, `johnbillion/query-monitor`, `johngodley/redirection`, `Automattic/wp-super-cache`, and more).
+Currently **65** open PRs across major WordPress & WooCommerce ecosystem repositories (including `WordPress/gutenberg`, `woocommerce/woocommerce`, `elementor/elementor`, `Automattic/jetpack`, `Yoast/wordpress-seo`, `johnbillion/query-monitor`, `johngodley/redirection`, `Automattic/wp-super-cache`, and more).
 
 | Review / Draft State | Count |
 | --- | ---: |
 | Awaiting Review | 37 |
-| Review Required | 33 |
+| Review Required | 25 |
 | Changes Requested | 2 |
 | Approved | 1 |
 
@@ -147,4 +155,4 @@ Closed PRs are tracked transparently instead of hidden. Most were superseded by 
 - [`docs/index.html`](docs/index.html) — Filterable GitHub Pages dashboard
 
 ---
-*Last synced from GitHub API on **2026-12-31** · Source: [https://github.com/anisur2805/oss-contributions](https://github.com/anisur2805/oss-contributions)*
+*Last synced from GitHub API on **2027-01-01** · Source: [https://github.com/anisur2805/oss-contributions](https://github.com/anisur2805/oss-contributions)*
