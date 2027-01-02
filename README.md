@@ -97,10 +97,10 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 | [woocommerce/woocommerce-gateway-stripe](https://github.com/woocommerce/woocommerce-gateway-stripe) | 294 | 4 | 1 | 3 | 0 |
 | [woocommerce/woocommerce-google-analytics-integration](https://github.com/woocommerce/woocommerce-google-analytics-integration) | 177 | 1 | 1 | 0 | 0 |
 | [WordPress/gutenberg](https://github.com/WordPress/gutenberg) | 11,814 | 14 | 0 | 6 | 8 |
-| [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce) | 10,658 | 4 | 0 | 3 | 1 |
+| [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce) | 10,659 | 4 | 0 | 3 | 1 |
 | [elementor/elementor](https://github.com/elementor/elementor) | 7,142 | 10 | 0 | 7 | 3 |
 | [WordPress/wordpress-develop](https://github.com/WordPress/wordpress-develop) | 3,545 | 1 | 0 | 0 | 1 |
-| [Yoast/wordpress-seo](https://github.com/Yoast/wordpress-seo) | 2,041 | 2 | 0 | 2 | 0 |
+| [Yoast/wordpress-seo](https://github.com/Yoast/wordpress-seo) | 2,042 | 2 | 0 | 2 | 0 |
 | [Automattic/jetpack](https://github.com/Automattic/jetpack) | 1,867 | 1 | 0 | 1 | 0 |
 | [johnbillion/query-monitor](https://github.com/johnbillion/query-monitor) | 1,785 | 1 | 0 | 1 | 0 |
 | [AdvancedCustomFields/acf](https://github.com/AdvancedCustomFields/acf) | 950 | 2 | 0 | 2 | 0 |
@@ -122,8 +122,8 @@ Currently **107** open PRs across major WordPress & WooCommerce ecosystem reposi
 | --- | ---: |
 | Awaiting Review | 67 |
 | Review Required | 36 |
-| Changes Requested | 3 |
-| Approved | 1 |
+| Approved | 2 |
+| Changes Requested | 2 |
 
 → Browse the full list with linked issues, diffs, review state, and approaches in **[`CONTRIBUTIONS.md`](CONTRIBUTIONS.md#open--pending-review)** or the **[interactive dashboard](https://anisur2805.github.io/oss-contributions/)**.
 

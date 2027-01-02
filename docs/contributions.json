@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:05:09+00:00",
+  "generated_at": "2027-01-02T10:57:35+00:00",
   "updated_date": "2027-01-02",
   "author": {
     "github": "anisur2805",
@@ -16,8 +16,8 @@
     "open": 107,
     "closed": 23,
     "repositories": 51,
-    "additions": 9374,
-    "deletions": 1965,
+    "additions": 9541,
+    "deletions": 1988,
     "merged_additions": 902,
     "merged_deletions": 440,
     "by_repo": [
@@ -71,7 +71,7 @@
       },
       {
         "repo": "woocommerce/woocommerce",
-        "stars": 10658,
+        "stars": 10659,
         "total": 4,
         "merged": 0,
         "open": 3,
@@ -95,7 +95,7 @@
       },
       {
         "repo": "Yoast/wordpress-seo",
-        "stars": 2041,
+        "stars": 2042,
         "total": 2,
         "merged": 0,
         "open": 2,
@@ -444,8 +444,8 @@
     "open_review_states": {
       "Awaiting Review": 67,
       "Review Required": 36,
-      "Changes Requested": 3,
-      "Approved": 1
+      "Approved": 2,
+      "Changes Requested": 2
     },
     "closed_outcomes": {
       "Superseded": 8,
@@ -994,8 +994,8 @@
       "created_at": "2027-01-01",
       "merged_at": null,
       "closed_at": null,
-      "additions": 5,
-      "deletions": 1,
+      "additions": 7,
+      "deletions": 3,
       "changed_files": 1,
       "merged_by": null,
       "review_decision": null,
@@ -1188,7 +1188,7 @@
     {
       "id": "Yoast/wordpress-seo#24001",
       "repo": "Yoast/wordpress-seo",
-      "repo_stars": 2041,
+      "repo_stars": 2042,
       "repo_description": "Yoast SEO for WordPress",
       "number": 24001,
       "title": "Avoid term warnings for non-term queried objects and invalid terms",
@@ -1718,12 +1718,12 @@
       "created_at": "2027-01-01",
       "merged_at": null,
       "closed_at": null,
-      "additions": 41,
-      "deletions": 17,
-      "changed_files": 5,
+      "additions": 152,
+      "deletions": 32,
+      "changed_files": 6,
       "merged_by": null,
-      "review_decision": "CHANGES_REQUESTED",
-      "comments_count": 0,
+      "review_decision": "APPROVED",
+      "comments_count": 9,
       "labels": [],
       "issues": [
         {
@@ -1733,7 +1733,7 @@
         }
       ],
       "category": "Testing / Tooling",
-      "approach": "The test form sent only the From address, so the connection lookup could fall back to the default connection. Send the selected connection ID with the test and use it while wp_mail() runs.",
+      "approach": "The test form sent only the From address, so the connection lookup could fall back to the default connection.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,
@@ -2466,12 +2466,12 @@
       "created_at": "2026-12-31",
       "merged_at": null,
       "closed_at": null,
-      "additions": 248,
-      "deletions": 7,
-      "changed_files": 6,
+      "additions": 302,
+      "deletions": 13,
+      "changed_files": 7,
       "merged_by": null,
       "review_decision": null,
-      "comments_count": 3,
+      "comments_count": 4,
       "labels": [],
       "issues": [
         {
@@ -3147,7 +3147,7 @@
     {
       "id": "woocommerce/woocommerce#72757",
       "repo": "woocommerce/woocommerce",
-      "repo_stars": 10658,
+      "repo_stars": 10659,
       "repo_description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
       "number": 72757,
       "title": "Replace deprecated unload listeners with pagehide in CES and email editor",
@@ -3184,7 +3184,7 @@
     {
       "id": "woocommerce/woocommerce#72756",
       "repo": "woocommerce/woocommerce",
-      "repo_stars": 10658,
+      "repo_stars": 10659,
       "repo_description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
       "number": 72756,
       "title": "Bound FilterData product IDs object cache and hit empty results",
@@ -3678,7 +3678,7 @@
       "changed_files": 4,
       "merged_by": null,
       "review_decision": "CHANGES_REQUESTED",
-      "comments_count": 1,
+      "comments_count": 2,
       "labels": [
         "[Status] Needs Author Reply",
         "OSS Citizen",
@@ -3860,7 +3860,7 @@
       "changed_files": 2,
       "merged_by": null,
       "review_decision": "REVIEW_REQUIRED",
-      "comments_count": 1,
+      "comments_count": 2,
       "labels": [
         "First-time Contributor"
       ],
@@ -4069,7 +4069,7 @@
       "changed_files": 4,
       "merged_by": null,
       "review_decision": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "labels": [],
       "issues": [
         {
@@ -4554,7 +4554,7 @@
     {
       "id": "Yoast/wordpress-seo#23935",
       "repo": "Yoast/wordpress-seo",
-      "repo_stars": 2041,
+      "repo_stars": 2042,
       "repo_description": "Yoast SEO for WordPress",
       "number": 23935,
       "title": "fix: hide restricted meta from autosave REST responses",
@@ -4676,7 +4676,7 @@
       "changed_files": 2,
       "merged_by": null,
       "review_decision": "CHANGES_REQUESTED",
-      "comments_count": 4,
+      "comments_count": 5,
       "labels": [
         "[Type] Enhancement",
         "First-time Contributor"
@@ -4732,7 +4732,7 @@
     {
       "id": "woocommerce/woocommerce#71979",
       "repo": "woocommerce/woocommerce",
-      "repo_stars": 10658,
+      "repo_stars": 10659,
       "repo_description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
       "number": 71979,
       "title": "Fix HPOS sync overwriting multi-value order meta",
@@ -4877,7 +4877,7 @@
     {
       "id": "woocommerce/woocommerce#71976",
       "repo": "woocommerce/woocommerce",
-      "repo_stars": 10658,
+      "repo_stars": 10659,
       "repo_description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
       "number": 71976,
       "title": "Fix vertical alignment of Checkout radio inputs",
