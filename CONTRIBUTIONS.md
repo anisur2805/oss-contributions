@@ -1,8 +1,8 @@
 # Complete Open Source Contributions Ledger
 
-Auto-synced on **2027-01-01** for [`anisur2805`](https://github.com/anisur2805). Excludes personal and private repositories.
+Auto-synced on **2027-01-02** for [`anisur2805`](https://github.com/anisur2805). Excludes personal and private repositories.
 
-- **Merged:** 15 · **Open:** 108 · **Closed:** 22 · **Total:** 145 across 51 repositories
+- **Merged:** 15 · **Open:** 107 · **Closed:** 23 · **Total:** 145 across 51 repositories
 
 ## Merged (15)
 
@@ -26,7 +26,7 @@ Auto-synced on **2027-01-01** for [`anisur2805`](https://github.com/anisur2805).
 
 ## Open / Pending Review
 
-Total open: **108** (sorted by newest first).
+Total open: **107** (sorted by newest first).
 
 | Opened | Repository | PR | Review | Issue | Category | Diff | Approach |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -111,7 +111,6 @@ Total open: **108** (sorted by newest first).
 | 2026-12-28 | [WordPress/openstation](https://github.com/WordPress/openstation) | [#1206](https://github.com/WordPress/openstation/pull/1206) Games: return newest challenges first in the inbox | Awaiting Review | [#1176](https://github.com/WordPress/openstation/issues/1176) | Enhancement | `+88/-12` | openstation_games_rest_list_challenges() reused openstation_games_get_challenges_for_user( $user_id, 0, 100 ), which is the Heartbeat delta query that fetches the 100 oldest changes and reverses them in PHP. |
 | 2026-12-28 | [WordPress/openstation](https://github.com/WordPress/openstation) | [#1205](https://github.com/WordPress/openstation/pull/1205) Use filterable default wallpaper in OS settings defaults | Awaiting Review | [#1173](https://github.com/WordPress/openstation/issues/1173) | Enhancement | `+18/-1` | openstation_default_os_settings() hard-coded 'wallpaper' => 'galaxy', bypassing openstation_get_default_wallpaper(). |
 | 2026-12-28 | [WordPress/gutenberg](https://github.com/WordPress/gutenberg) | [#89137](https://github.com/WordPress/gutenberg/pull/89137) Global Styles: keep style and layout changes in Dimensions panel | Review Required | [#88882](https://github.com/WordPress/gutenberg/issues/88882) | Enhancement | `+153/-16` | DimensionsPanel called setStyle() and setSettings() separately, both from the same user config. |
-| 2026-12-28 | [WordPress/gutenberg](https://github.com/WordPress/gutenberg) | [#89136](https://github.com/WordPress/gutenberg/pull/89136) api-fetch: retry nonce refresh for unparsed 403 responses | Review Required | [#88879](https://github.com/WordPress/gutenberg/issues/88879) | Enhancement | `+89/-3` | When a request uses parse: false, parseAndThrowError() rejects with the raw Response. The nonce-refresh catch block only checked error.code, so a stale-nonce 403 was never retried. |
 | 2026-12-28 | [WordPress/create-block-theme](https://github.com/WordPress/create-block-theme) | [#930](https://github.com/WordPress/create-block-theme/pull/930) Skip file copy for directories when cloning a theme | Review Required | [#819](https://github.com/WordPress/create-block-theme/issues/819) | Enhancement | `+2/-1` | In CBT_Theme_Utils::clone_theme_to_folder(), the directory branch called wp_mkdir_p() and then fell through to file_get_contents() / file_put_contents(), which raised file_put_contents(.../parts): Is a directory for… |
 | 2026-12-27 | [woocommerce/woocommerce-gateway-stripe](https://github.com/woocommerce/woocommerce-gateway-stripe) | [#6369](https://github.com/woocommerce/woocommerce-gateway-stripe/pull/6369) Keep the raw payment intent out of the logged error message | Review Required | [#6367](https://github.com/woocommerce/woocommerce-gateway-stripe/issues/6367) | Security | `+71/-1` | When creating or updating a payment intent fails, the WC_Stripe_Exception message was print_r( $payment_intent, true ). |
 | 2026-12-27 | [rankmath/seo-by-rank-math](https://github.com/rankmath/seo-by-rank-math) | [#372](https://github.com/rankmath/seo-by-rank-math/pull/372) Fix term description escaping when saving on WordPress 7.2 | Review Required | [#369](https://github.com/rankmath/seo-by-rank-math/issues/369) | Security | `+2/-1` | pre_term_description receives slashed data, but wp_kses_post() expects unslashed data. On WordPress 7.2 the HTML API based wp_kses() reads href=\"/page/\" as an unquoted value, so saving a term description removed style… |
@@ -141,13 +140,14 @@ Total open: **108** (sorted by newest first).
 
 ## Closed / Not Merged
 
-Total closed: **22**.
+Total closed: **23**.
 
 | Closed | Repository | PR | Issue | Outcome | Notes |
 | --- | --- | --- | --- | --- | --- |
 | 2027-01-01 | [codesnippetspro/code-snippets](https://github.com/codesnippetspro/code-snippets) | [#696](https://github.com/codesnippetspro/code-snippets/pull/696) Sort active flat-file snippets by priority on single sites | [#662](https://github.com/codesnippetspro/code-snippets/issues/662) | Closed | With file-based execution enabled on a single site, active snippets ran in ID order and ignored their priority. Database mode runs them in priority order. |
 | 2027-01-01 | [Yoast/duplicate-post](https://github.com/Yoast/duplicate-post) | [#617](https://github.com/Yoast/duplicate-post/pull/617) Slash post data before wp_update_post during Rewrite and Republish | [#537](https://github.com/Yoast/duplicate-post/issues/537) | Closed | wp_update_post() unslashes its input. Passing the unslashed WP_Post object during Rewrite and Republish stripped escaping from block content, so HTML tags and newlines in saved block attributes were corrupted. |
 | 2027-01-01 | [WordPress/secure-custom-fields](https://github.com/WordPress/secure-custom-fields) | [#682](https://github.com/WordPress/secure-custom-fields/pull/682) Return arrays from filtered list abilities | [#668](https://github.com/WordPress/secure-custom-fields/issues/668) | Closed | filter_posts() keeps array keys from array_filter(), so list abilities return an object when the first item is filtered out. Wrap both list_callback() results in array_values(). |
+| 2027-01-01 | [WordPress/gutenberg](https://github.com/WordPress/gutenberg) | [#89136](https://github.com/WordPress/gutenberg/pull/89136) api-fetch: retry nonce refresh for unparsed 403 responses | [#88879](https://github.com/WordPress/gutenberg/issues/88879) | Closed | When a request uses parse: false, parseAndThrowError() rejects with the raw Response. The nonce-refresh catch block only checked error.code, so a stale-nonce 403 was never retried. |
 | 2026-12-30 | [johngodley/redirection](https://github.com/johngodley/redirection) | [#4323](https://github.com/johngodley/redirection/pull/4323) Fix .htaccess rules for error actions without a target | [#4322](https://github.com/johngodley/redirection/issues/4322) | Repo Disabled PRs | Closed by @johngodley on 2026-12-30 after disabling PRs on the repository due to high volume of agent-generated PRs; asked contributors to open issues instead. |
 | 2026-12-30 | [WordPress/gutenberg](https://github.com/WordPress/gutenberg) | [#89188](https://github.com/WordPress/gutenberg/pull/89188) Block Patterns List: Defer and unmount offscreen pattern previews | [#75019](https://github.com/WordPress/gutenberg/issues/75019) | Needs Repro / Existing PR | Maintainers noted an existing pagination PR (#85233) and requested confirming whether the reported iOS crash still reproduces on latest Gutenberg. |
 | 2026-12-30 | [WordPress/gutenberg](https://github.com/WordPress/gutenberg) | [#89176](https://github.com/WordPress/gutenberg/pull/89176) Code: Strip wrapping <code> tag when transforming from Paragraph | [#46219](https://github.com/WordPress/gutenberg/issues/46219) | Intentional / Won't Fix | Closed following maintainer consensus on #46219 to treat nested `<code>` markup as valid and leave it unchanged. |

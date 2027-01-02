@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T22:59:04+00:00",
-  "updated_date": "2027-01-01",
+  "generated_at": "2027-01-02T03:05:09+00:00",
+  "updated_date": "2027-01-02",
   "author": {
     "github": "anisur2805",
     "wordpress_org": "anisur8294",
@@ -13,8 +13,8 @@
   "summary": {
     "total": 145,
     "merged": 15,
-    "open": 108,
-    "closed": 22,
+    "open": 107,
+    "closed": 23,
     "repositories": 51,
     "additions": 9374,
     "deletions": 1965,
@@ -66,8 +66,8 @@
         "stars": 11814,
         "total": 14,
         "merged": 0,
-        "open": 7,
-        "closed": 7
+        "open": 6,
+        "closed": 8
       },
       {
         "repo": "woocommerce/woocommerce",
@@ -443,13 +443,13 @@
     },
     "open_review_states": {
       "Awaiting Review": 67,
-      "Review Required": 37,
+      "Review Required": 36,
       "Changes Requested": 3,
       "Approved": 1
     },
     "closed_outcomes": {
       "Superseded": 8,
-      "Closed": 3,
+      "Closed": 4,
       "Intentional / Won't Fix": 2,
       "Closed Without Merge": 2,
       "Stale / Closed": 2,
@@ -1465,6 +1465,43 @@
       "featured": false
     },
     {
+      "id": "WordPress/gutenberg#89136",
+      "repo": "WordPress/gutenberg",
+      "repo_stars": 11814,
+      "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
+      "number": 89136,
+      "title": "api-fetch: retry nonce refresh for unparsed 403 responses",
+      "url": "https://github.com/WordPress/gutenberg/pull/89136",
+      "state": "CLOSED",
+      "is_draft": false,
+      "created_at": "2026-12-28",
+      "merged_at": null,
+      "closed_at": "2027-01-01",
+      "additions": 89,
+      "deletions": 3,
+      "changed_files": 2,
+      "merged_by": null,
+      "review_decision": "REVIEW_REQUIRED",
+      "comments_count": 2,
+      "labels": [
+        "[Package] API fetch",
+        "First-time Contributor"
+      ],
+      "issues": [
+        {
+          "number": 88879,
+          "title": "API Fetch: Expired nonce isn't refreshed for requests made with `parse: false`",
+          "url": "https://github.com/WordPress/gutenberg/issues/88879"
+        }
+      ],
+      "category": "Enhancement",
+      "approach": "When a request uses parse: false, parseAndThrowError() rejects with the raw Response. The nonce-refresh catch block only checked error.code, so a stale-nonce 403 was never retried.",
+      "impact": null,
+      "outcome": null,
+      "outcome_note": null,
+      "featured": false
+    },
+    {
       "id": "WordPress/create-block-theme#934",
       "repo": "WordPress/create-block-theme",
       "repo_stars": 425,
@@ -2434,7 +2471,7 @@
       "changed_files": 6,
       "merged_by": null,
       "review_decision": null,
-      "comments_count": 2,
+      "comments_count": 3,
       "labels": [],
       "issues": [
         {
@@ -3836,43 +3873,6 @@
       ],
       "category": "Enhancement",
       "approach": "DimensionsPanel called setStyle() and setSettings() separately, both from the same user config.",
-      "impact": null,
-      "outcome": null,
-      "outcome_note": null,
-      "featured": false
-    },
-    {
-      "id": "WordPress/gutenberg#89136",
-      "repo": "WordPress/gutenberg",
-      "repo_stars": 11814,
-      "repo_description": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
-      "number": 89136,
-      "title": "api-fetch: retry nonce refresh for unparsed 403 responses",
-      "url": "https://github.com/WordPress/gutenberg/pull/89136",
-      "state": "OPEN",
-      "is_draft": false,
-      "created_at": "2026-12-28",
-      "merged_at": null,
-      "closed_at": null,
-      "additions": 89,
-      "deletions": 3,
-      "changed_files": 2,
-      "merged_by": null,
-      "review_decision": "REVIEW_REQUIRED",
-      "comments_count": 1,
-      "labels": [
-        "[Package] API fetch",
-        "First-time Contributor"
-      ],
-      "issues": [
-        {
-          "number": 88879,
-          "title": "API Fetch: Expired nonce isn't refreshed for requests made with `parse: false`",
-          "url": "https://github.com/WordPress/gutenberg/issues/88879"
-        }
-      ],
-      "category": "Enhancement",
-      "approach": "When a request uses parse: false, parseAndThrowError() rejects with the raw Response. The nonce-refresh catch block only checked error.code, so a stale-nonce 403 was never retried.",
       "impact": null,
       "outcome": null,
       "outcome_note": null,

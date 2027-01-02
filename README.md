@@ -2,7 +2,7 @@
 
 Curated, auto-synced engineering log of public open-source pull requests by **Anisur Rahman** ([Portfolio](https://portfolio.clandevs.cc/) · [GitHub](https://github.com/anisur2805) · [WordPress.org](https://profiles.wordpress.org/anisur8294/) · [Interactive Dashboard](https://anisur2805.github.io/oss-contributions/)).
 
-![Merged PRs](https://img.shields.io/badge/Merged-15-2da44e?style=flat-square) ![Open PRs](https://img.shields.io/badge/Open-108-d29922?style=flat-square) ![Closed PRs](https://img.shields.io/badge/Closed-22-6e7781?style=flat-square) ![Repositories](https://img.shields.io/badge/Repos-51-0969da?style=flat-square) ![Last Synced](https://img.shields.io/badge/Synced-2027-01-01-57606a?style=flat-square)
+![Merged PRs](https://img.shields.io/badge/Merged-15-2da44e?style=flat-square) ![Open PRs](https://img.shields.io/badge/Open-107-d29922?style=flat-square) ![Closed PRs](https://img.shields.io/badge/Closed-23-6e7781?style=flat-square) ![Repositories](https://img.shields.io/badge/Repos-51-0969da?style=flat-square) ![Last Synced](https://img.shields.io/badge/Synced-2027-01-02-57606a?style=flat-square)
 
 > **Scope & Transparency:** Only **public external repositories** are counted. Personal repos (`anisur2805/*`) and private repositories are excluded. Every PR status, diff stat, and issue link is synced directly from the GitHub GraphQL API. See [`APPROACH.md`](APPROACH.md) for engineering methodology and [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) for the complete ledger.
 
@@ -12,8 +12,8 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 | --- | ---: |
 | Total External Public PRs | **145** |
 | Merged | **15** |
-| Open (Pending Review) | **108** |
-| Closed (Not Merged) | **22** |
+| Open (Pending Review) | **107** |
+| Closed (Not Merged) | **23** |
 | Repositories Contributed To | **51** |
 | Lines Changed (Merged) | `+902 / -440` |
 
@@ -96,7 +96,7 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 | [wp-cli/wp-cli](https://github.com/wp-cli/wp-cli) | 5,195 | 1 | 1 | 0 | 0 |
 | [woocommerce/woocommerce-gateway-stripe](https://github.com/woocommerce/woocommerce-gateway-stripe) | 294 | 4 | 1 | 3 | 0 |
 | [woocommerce/woocommerce-google-analytics-integration](https://github.com/woocommerce/woocommerce-google-analytics-integration) | 177 | 1 | 1 | 0 | 0 |
-| [WordPress/gutenberg](https://github.com/WordPress/gutenberg) | 11,814 | 14 | 0 | 7 | 7 |
+| [WordPress/gutenberg](https://github.com/WordPress/gutenberg) | 11,814 | 14 | 0 | 6 | 8 |
 | [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce) | 10,658 | 4 | 0 | 3 | 1 |
 | [elementor/elementor](https://github.com/elementor/elementor) | 7,142 | 10 | 0 | 7 | 3 |
 | [WordPress/wordpress-develop](https://github.com/WordPress/wordpress-develop) | 3,545 | 1 | 0 | 0 | 1 |
@@ -114,27 +114,27 @@ Curated, auto-synced engineering log of public open-source pull requests by **An
 
 *Showing top 20 of 51 repositories. Full breakdown in [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) and [`data/contributions.json`](data/contributions.json).*
 
-## Open / Pending Review (108)
+## Open / Pending Review (107)
 
-Currently **108** open PRs across major WordPress & WooCommerce ecosystem repositories (including `WordPress/gutenberg`, `woocommerce/woocommerce`, `elementor/elementor`, `Automattic/jetpack`, `Yoast/wordpress-seo`, `johnbillion/query-monitor`, `johngodley/redirection`, `Automattic/wp-super-cache`, and more).
+Currently **107** open PRs across major WordPress & WooCommerce ecosystem repositories (including `WordPress/gutenberg`, `woocommerce/woocommerce`, `elementor/elementor`, `Automattic/jetpack`, `Yoast/wordpress-seo`, `johnbillion/query-monitor`, `johngodley/redirection`, `Automattic/wp-super-cache`, and more).
 
 | Review / Draft State | Count |
 | --- | ---: |
 | Awaiting Review | 67 |
-| Review Required | 37 |
+| Review Required | 36 |
 | Changes Requested | 3 |
 | Approved | 1 |
 
 → Browse the full list with linked issues, diffs, review state, and approaches in **[`CONTRIBUTIONS.md`](CONTRIBUTIONS.md#open--pending-review)** or the **[interactive dashboard](https://anisur2805.github.io/oss-contributions/)**.
 
-## Closed / Not Merged (22)
+## Closed / Not Merged (23)
 
 Closed PRs are tracked transparently instead of hidden. Most were superseded by earlier/more complete PRs, addressed upstream, or closed as intentional behavior:
 
 | Outcome | Count |
 | --- | ---: |
 | Superseded | 8 |
-| Closed | 3 |
+| Closed | 4 |
 | Intentional / Won't Fix | 2 |
 | Closed Without Merge | 2 |
 | Stale / Closed | 2 |
@@ -156,4 +156,4 @@ Closed PRs are tracked transparently instead of hidden. Most were superseded by 
 - [`docs/index.html`](docs/index.html) — Filterable GitHub Pages dashboard
 
 ---
-*Last synced from GitHub API on **2027-01-01** · Source: [https://github.com/anisur2805/oss-contributions](https://github.com/anisur2805/oss-contributions)*
+*Last synced from GitHub API on **2027-01-02** · Source: [https://github.com/anisur2805/oss-contributions](https://github.com/anisur2805/oss-contributions)*
